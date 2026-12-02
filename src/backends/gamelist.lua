@@ -1,4 +1,5 @@
 local catalog = require("core.catalog")
+local entities = require("core.entities")
 
 local gamelist = {}
 
@@ -12,30 +13,6 @@ for _, field in ipairs({
   FIELDS[field] = true
 end
 local MEDIA = { image = true, thumbnail = true, marquee = true, video = true }
-
-local ENTITIES = { amp = "&", lt = "<", gt = ">", quot = '"', apos = "'" }
-
-local function utf8char(code)
-  if code < 0x80 then
-    return string.char(code)
-  elseif code < 0x800 then
-    return string.char(0xC0 + math.floor(code / 0x40), 0x80 + code % 0x40)
-  elseif code < 0x10000 then
-    return string.char(0xE0 + math.floor(code / 0x1000), 0x80 + math.floor(code / 0x40) % 0x40, 0x80 + code % 0x40)
-  end
-  return string.char(0xF0 + math.floor(code / 0x40000), 0x80 + math.floor(code / 0x1000) % 0x40,
-    0x80 + math.floor(code / 0x40) % 0x40, 0x80 + code % 0x40)
-end
-
-local function decode(text)
-  return (text:gsub("&(#?)([xX]?)(%w+);", function(hash, hex, name)
-    if hash == "#" then
-      local code = tonumber(name, hex ~= "" and 16 or 10)
-      return code and utf8char(code)
-    end
-    return ENTITIES[hex .. name]
-  end))
-end
 
 local function resolve(systemDir, path)
   if path:sub(1, 2) == "./" then
@@ -54,7 +31,7 @@ function gamelist.parse(xml, systemId, systemDir)
     for field, value in body:gmatch("<([%w_]+)>(.-)</%1>") do
       if FIELDS[field] then
         if value:find("&", 1, true) then
-          value = decode(value)
+          value = entities.decode(value)
         end
         game[field] = MEDIA[field] and resolve(systemDir, value) or value
       end

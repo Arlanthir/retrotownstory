@@ -1,509 +1,570 @@
-gotm	2020-08-01	No theme				Chrono Trigger		{"Super Nintendo"}	1995	2143	{JRPG}	23.0
-gotm	2020-08-01	No theme				Super Mario 64		{"Nintendo 64"}	1996	5396	{"3D Platformer"}	12.0
-gotm	2020-08-01	No theme	Advanced Wars 2: Black Hole Rising					{"Nintendo Gameboy Advance"}	2001	3773	{"Turn-Based Strategy"}	27.0
-gotm	2020-09-01	No theme				Policenauts		{PlayStation}	1994	19887	{"Visual Novel"}	11.0
-gotm	2020-09-01	No theme				Wild Arms		{PlayStation}	1996	19330	{RPG}	29.0
-gotm	2020-09-01	No theme	The Legend of Zelda: Oracle of Seasons		Zelda no Densetsu - Fushigi no Kinomi - Daichi no Shou			{"Game Boy Color"}	2001	82379	{Action-adventure}	15.0
-gotm	2020-10-01	Spooky	Castlevania: Aria of Sorrow					{"Game Boy Advance"}	2003	3776	{Metroidvania}	7.0
-gotm	2020-10-01	Spooky				Parasite Eve		{PlayStation}	1998	19308	{"Action RPG"}	9.0
-gotm	2020-10-01	Spooky			Clock Tower			{SNES}	1995	2197	{"Point-and-click adventure"}	2.0
-gotm	2020-11-01	Female Protagonist				Metroid Fusion		{GBA}	2002	3767	{Metroidvania}	5.0
-gotm	2020-11-01	Female Protagonist	Donkey Kong Country 3: Dixie Kong's Double Trouble		Super Donkey Kong 3: Nazo no Kremis-tou			{SNES}	1996	2181	{Platformer}	5.0
-gotm	2020-11-01	Female Protagonist	Streets of Rage		Bare Knuckle: Ikari no Tekken			{"Mega Drive"}	1991	7	{"Beat 'em up"}	1.0
-goty	2020-12-01	GotY 2020	Donkey Kong Country 3: Dixie Kong's Double Trouble		Super Donkey Kong 3: Nazo no Kremis-tou			{SNES}	1996	2181	{Platformer}	5.0
-gotm	2021-01-01	Critically Terrible	Silver Surfer					{NES}	1990	1546	{"Scrolling Shooter"}	1.0
-gotm	2021-01-01	Critically Terrible	Earthworm Jim 3D					{N64}	1999	5497	{Platformer}	9.0
-gotm	2021-01-01	Critically Terrible	Spongebob Squarepants - Revenge of the Flying Dutchman					{GBA}	2002	4315	{Platformer}	5.0
-gotm	2021-02-01	Love Story / Romance	Super Mario World		Super Mario World: Super Mario Bros. 4			{SNES}	1990	2144	{Platformer}	5.0
-gotm	2021-02-01	Love Story / Romance				Final Fantasy VIII		{PS1}	1999	19253	{RPG}	41.0
-gotm	2021-02-01	Love Story / Romance	Shin Megami Tensei: Persona 3 Portable		Persona 3 portable			{PSP}	2009	27886	{Role-Playing}	66.0
-gotm	2021-03-01	New Life	Harvest Moon		Bokujou Monogatari			{SNES}	1997	38622	{Simulation}	25.0
-gotm	2021-03-01	New Life				ActRaiser		{SNES}	1991	2212	{"Platformer/City Sim"}	5.0
-gotm	2021-03-01	New Life				Stardew Valley		{Android}	2016	341554	{Simulation}	53.0
-gotm	2021-04-01	Dinosaurs				Diddy Kong Racing		{N64}	1997	5409	{Racing}	14.0
-gotm	2021-04-01	Dinosaurs				Dino Crisis 2		{PS1}	2000	19291	{Action-Adventure}	6.0
-gotm	2021-04-01	Dinosaurs	Super Mario World 2: Yoshi's Island		Super Mario: Yoshi Island			{SNES}	1995	2163	{Platformer}	8.0
-gotm	2021-05-01	Romhack	Super Mario Bros. 3Mix					{NES}	1988	84140383838	{Platformer}	10.0
-gotm	2021-05-01	Romhack	The Legend of Zelda: The Missing Link					{N64}	1998		{Action-Adventure}	3.0
-gotm	2021-05-01	Romhack	Pokémon Unbound					{GBA}	2004	8008135	{RPG}	20.0
-gotm	2021-06-01	Fan Translation	Dr. Slump					{PS1}	1999	130197	{Action-Adventure}	9.0
-gotm	2021-06-01	Fan Translation			Mother 3			{GBA}	2006	3774	{RPG}	27.0
-gotm	2021-06-01	Fan Translation			Sweet Home			{NES}	1989	1993	{RPG}	8.0
-gotm	2021-07-01	Rockin' Soundtracks	Parappa the Rapper	Parappa the Rapper: The Hip Hop Hero				{PS1}	1996	19798	{"Music Rhythm"}	2.0
-gotm	2021-07-01	Rockin' Soundtracks				Sonic the Hedgehog 2		{Genesis}	1992	3	{Platformer}	3.0
-gotm	2021-07-01	Rockin' Soundtracks	Jet Grind Radio	Jet Set Radio				{Dreamcast}	2000	13498	{"3D Action Platformer"}	7.0
-gotm	2021-08-01	Aquatic Adventures				Pirates! Gold		{Genesis/Megadrive}	1993	753	{ARPG}	20.0
-gotm	2021-08-01	Aquatic Adventures				Legend of the River King GB		{GBC}	1997	37106	{Fishing/RPG}	6.0
-gotm	2021-08-01	Aquatic Adventures				Dive Alert		{NGPC}	2000	47031	{RPG}	6.0
-gotm	2021-09-01	Spin-off September	Pokémon Mystery Dungeon: Red Rescue Team		Pokémon Fushigi no Dungeon			{GBA}	2005	84394	{Roguelite}	20.0
-gotm	2021-09-01	Spin-off September	Mega Man X		Rockman X			{SNES}	1993	2159	{Platformer}	4.0
-gotm	2021-09-01	Spin-off September	Final Fantasy Tactics					{PS1}	1997	19301	{SRPG}	40.0
-gotm	2021-10-01	Demonic October	Gargoyle's Quest		Red Arremer: Makaimura Gaiden			{GB}	1990	3029	{Platformer}	4.0
-gotm	2021-10-01	Demonic October	DoomRPG					{Mobile}	2005	60051399	{RPG}	5.0
-gotm	2021-10-01	Demonic October				Silent Hill		{PS1}	1999	19265	{"Survival Horror"}	7.0
-gotm	2021-11-01	Vehicular Ventures	Star Fox 64	Lylat Wars				{N64}	1997	9255	{"Rail Shooter"}	2.0
-gotm	2021-11-01	Vehicular Ventures				Metal Slug 3		{"Neo Geo"}	2000	13852	{"Run 'n Gun"}	2.0
-gotm	2021-11-01	Vehicular Ventures			Front Mission			{SNES}	1995	2271	{SRPG}	22.0
-gotm	2021-12-01	Ice, Ice, Baby			Star Ocean			{SNES/PSP}	1996	2233	{RPG}	21.0
-gotm	2021-12-01	Ice, Ice, Baby	Paper Mario		Mario Story			{N64}	2000	5400	{RPG}	23.0
-gotm	2021-12-01	Ice, Ice, Baby	Sonic & Knuckles + Sonic the Hedgehog 3				Sonic 3 & Knuckles	{Genesis/MD}	1994	1185	{Platformer}	5.0
-goty	2021-12-01	GotY 2021	Super Mario World		Super Mario World: Super Mario Bros. 4			{SNES}	1990	2144	{Platformer}	5.0
-gotm	2022-01-01	Resolutions	Brave Fencer Musashi		Brave Fencer Musashiden			{PS1}	1998	19598	{ARPG}	15.0
-gotm	2022-01-01	Resolutions	Golden Sun					{GBA}	2001	3753	{RPG}	22.0
-gotm	2022-01-01	Resolutions	Crusader of Centy	Soleil				{Genesis/MD}	1994	13	{"Action Adventure"}	8.0
-gotm	2022-02-01	It Takes Two	The Legend of Zelda: The Minish Cap		Zelda no Densetsu: Fushigi no Boushi			{GBA}	2005	3751	{"Action Adventure"}	16.0
-gotm	2022-02-01	It Takes Two				Gunstar Heroes		{Genesis/MD}	1993	89	{"Action Platformer"}	2.0
-gotm	2022-02-01	It Takes Two	Kirby Super Star	Kirby's Fun Pak	Hoshi no Kirby Super Deluxe			{SNES/DS}	1996	2216	{Platformer}	4.0
-gotm	2022-03-01	Mecha March	Snatcher					{"Sega CD/PS1"}	1988	12726	{"Graphic Adventure"}	8.0
-gotm	2022-03-01	Mecha March				Rayman 2: The Great Escape		{PS1/N64}	1999	19346	{Platformer}	8.0
-gotm	2022-03-01	Mecha March	Drill Dozer		Screw Breaker: Goushin DoriRureRo			{"Game Boy Advance"}	2005	4173	{Action/Platform}	5.0
-retro	2022-03-26	Retro Bits 2022-03-26	Bomberman					{TG-16/PCE}	1990	59777	{puzzle}	2.0
-gotm	2022-04-01	Chill April				OutRun		{Arcade}	1986	162	{Racing}	1.0
-gotm	2022-04-01	Chill April			Choro Q 3			{PS1}	1998	20580	{Racing}	4.0
-gotm	2022-04-01	Chill April	Phoenix Wright: Ace Attorney		Gyakuten Saiban - Yomigaeru Gyakuten			{DS}	2005	5772	{"Visual Novel"}	18.0
-retro	2022-04-02	Retro Bits 2022-04-02	Pahalanx The Enforce Fighter A-144					{SNES," GBA"}	1992	2555	{"Shoot'em Up"}	2.0
-retro	2022-04-09	Retro Bits 2022-04-09	Alien Storm					{Arcade/Genesis}	1990	106	{"Beat'em Up"}	1.0
-retro	2022-04-16	Retro Bits 2022-04-16	The Last Blade					{"Neo Geo"}	1997	37599	{Fighting}	1.0
-retro	2022-04-23	Retro Bits 2022-04-23	Night Striker					{Arcade/PS1}	1989	79131	{"Shoot'em Up"}	0.0
-retro	2022-04-30	Retro Bits 2022-04-30	Rocket Knight Adventures					{"Sega Genesis/MD"}	1993		{Action-Platformer}	1.0
-gotm	2022-05-01	Mini May	WarioWare, Inc.: Mega Microgame$!	WarioWare, Inc.: Minigame Mania	Made in Wario			{GBA}	2003	4007	{"Mini-Game Collection"}	2.0
-gotm	2022-05-01	Mini May	Super Mario Land 2: 6 Golden Coins		Super Mario Land 2: 6 Tsu no Kinka			{GB}	1992	2964	{Platformer}	3.0
-gotm	2022-05-01	Mini May			Custom Robo			{N64}	1999	5647	{ARPG}	
-retro	2022-05-07	Retro Bits 2022-05-07	Friday the 13th					{NES}	1993	1456	{"Survival Horror"}	1.0
-retro	2022-05-14	Retro Bits 2022-05-14	Cannon Spike					{Arcade," Dreamcast"}	2000	13600	{"Top-Down Shooter"}	1.0
-retro	2022-05-21	Retro Bits 2022-05-21	Sonic Advance					{GBA}	2001	3845	{Platformer}	2.0
-retro	2022-05-28	Retro Bits 2022-05-28	Aero Fighters		Sonic Wings			{Arcade," SNES"}	1992	39947	{"Shoot'em Up"}	1.0
-gotm	2022-06-01	Japan-Only June			Ganpuru: Gunman's Proof			{SFC}	1997	18951	{"Action Adventure"}	4.0
-gotm	2022-06-01	Japan-Only June			Kaeru no Tame ni Kane wa Naru		For the Frog the Bell Tolls	{GB}	1992	68765	{ARPG}	6.0
-gotm	2022-06-01	Japan-Only June			Pokémon Card GB2 - GR Dan Sanjou!		Pokémon TCG 2: The Invasion of Team GR!	{GBC}	2001	82594	{Card}	13.0
-retro	2022-06-04	Retro Bits 2022-06-04	Solstice: The Quest for the Staff of Demnos					{NES}	1990	1301	{Puzzle/Adventure}	1.0
-retro	2022-06-11	Retro Bits 2022-06-11	Super R.C. Pro Am					{"Game Boy"}	1991	3213	{Racing}	1.0
-retro	2022-06-18	Retro Bits 2022-06-18	Crossed Swords					{"Neo Geo"," NGCD"}	1991	13924	{"Hack 'n Slash"}	2.0
-retro	2022-06-25	Retro Bits 2022-06-25			SD Hero Soukessen: Taose! Aku no Gundam			{Famicom}	1991	71505	{"Action Platformer"}	1.0
-gotm	2022-07-01	Defunct Developer			Tomato Adventure			{GBA}	2002	84858	{RPG}	12.0
-gotm	2022-07-01	Defunct Developer		Terranigma	Tenchi Souzou			{SNES}	1995	2160	{ARPG}	16.0
-gotm	2022-07-01	Defunct Developer	MediEvil		MediEvil: Yomigaetta Garomea no Yuusha			{PlayStation}	1998	19281	{Action-adventure}	6.0
-retro	2022-07-02	Retro Bits 2022-07-02	Dead Moon					{TG-16/PCE}	1991	59792	{"Shoot'em Up"}	1.0
-retro	2022-07-09	Retro Bits 2022-07-09	Alisia Dragoon					{"Sega Genesis/MD"}	1992	53	{"Action Platformer"}	2.0
-retro	2022-07-16	Retro Bits 2022-07-16	Star Gladiator - Episode 1: Final Crusade					{Arcade," PS1"}	1996	43351	{Fighting}	0.0
-retro	2022-07-23	Retro Bits 2022-07-23	Krazy Kreatures					{NES}	1990	18726	{Puzzle}	1.0
-retro	2022-07-30	Retro Bits 2022-07-30	Bonk's Adventure					{TG-16/PCE}	1989	59780	{Platformer}	2.0
-gotm	2022-08-01	Another Chance August	Nine Hours, Nine Persons, Nine Doors (999)					{"Nintendo DS"}	2009	5831	{"Visual Novel"}	9.0
-gotm	2022-08-01	Another Chance August			Ihatovo Monogatari			{SNES}	1993	19080	{Adventure}	4.0
-gotm	2022-08-01	Another Chance August	Klonoa: Door to Phantomile		Kaze no Klonoa: Door to Phantomile			{PS1}	1997	19468	{Platformer}	4.0
-retro	2022-08-06	Retro Bits 2022-08-06	Cotton: Fantastic Night Dreams					{Arcade," TG-CD"}	1991	40689	{"Shoot'em Up"}	1.0
-retro	2022-08-13	Retro Bits 2022-08-13	Mighty Morphin Power Rangers: The Fighting Edition					{"Super Nintendo"}	1995	2453	{Fighting}	0.0
-retro	2022-08-20	Retro Bits 2022-08-20	Valis		Mugen Senshi Valis		Valis: The Fantasm Soldier	{"Sega Genesis/MD"}	1991	585	{"Action Platformer"}	1.0
-retro	2022-08-27	Retro Bits 2022-08-27				Pu Li Ru La		{Arcade," PS1"," PS2"}	1991	42546	{"Beat'em Up"}	0.0
-gotm	2022-09-01	Sword and Shield September	Ys Book 1 & 2		Ys 1 & 2			{TG-CD/PCE-CD}	1989	14489	{ARPG}	15.0
-gotm	2022-09-01	Sword and Shield September	Castlevania: Symphony of the Night		Akumajo Dracula X: Gekka no Yasokyoku			{PS1," Saturn"," PSP"," Android"}	1997	19269	{Metroidvania}	9.0
-gotm	2022-09-01	Sword and Shield September	The Legend of Zelda: Oracle of Ages		Zelda no Densetsu - Fushigi no Kinomi - Jikuu no Shou			{GBC}	2001	82377	{"Action Adventure"}	17.0
-retro	2022-09-03	Retro Bits 2022-09-03	Magical Chase					{TG16/PCE," GBC"}	1991	59810	{"Shoot'em Up"}	1.0
-retro	2022-09-10	Retro Bits 2022-09-10	Sonic CD					{"Sega CD"," Android"}	1993	12702	{Platformer}	2.0
-retro	2022-09-17	Retro Bits 2022-09-17	Cadash					{Arcade," TG-16"}	1989	40426	{Action-Adventure}	1.0
-retro	2022-09-24	Retro Bits 2022-09-24	Digimon: Rumble Arena					{PS1}	2001	19383	{"Platform Fighter"}	2.0
-gotm	2022-10-01	Spectober	Avenging Spirit		Phantasm			{GB}	1992	3359	{Platformer}	1.0
-gotm	2022-10-01	Spectober	Echo Night					{PS1}	1998	103475	{Adventure}	5.0
-gotm	2022-10-01	Spectober	Luigi's Mansion		Luigi Mansion			{Gamecube," 3DS"}	2001	4751	{Action-Adventure}	7.0
-retro	2022-10-01	Retro Bits 2022-10-01	Devil's Crush					{TG-16," Genesis"}	1990	78626	{Pinball}	2.0
-retro	2022-10-08	Retro Bits 2022-10-08	Splatterhouse					{Arcade," TG-16"}	1988	78775	{"Beat'em Up"}	1.0
-retro	2022-10-15	Retro Bits 2022-10-15	Castlevania II: Belmont's Revenge					{Gameboy," GBC"}	1991	3048	{Action-Platformer}	2.0
-retro	2022-10-22	Retro Bits 2022-10-22	Haunting: Starring Polterguy					{Genesis/MD," PSP"}	1993	364	{Action}	2.0
-retro	2022-10-29	Retro Bits 2022-10-29	Darkstalkers: The Night Warriors					{Arcade," PS1"," PS2"}	1994	44387	{Fighting}	1.0
-gotm	2022-11-01	Nighttime November	Breath of Fire		Breath of Fire: Ryuu no Senshi			{SNES}	1993	2217	{RPG}	28.0
-gotm	2022-11-01	Nighttime November	Survival Kids	Stranded Kids	Survival Kids: Kotou no Boukensha			{GBC}	1999	37003	{Survival}	5.0
-gotm	2022-11-01	Nighttime November				Wario Land 3		{"Game Boy Color"}	2000	37229	{Platform}	11.0
-retro	2022-11-05	Retro Bits 2022-11-05	Hagane The Final Conflict					{SNES}	1994	2283	{Action-Platformer}	1.0
-retro	2022-11-12	Retro Bits 2022-11-12	Metal Slug: 1st Mission					{NGPC," Switch"," PC"}	1999	47040	{"Run'n Gun"}	1.0
-retro	2022-11-19	Retro Bits 2022-11-19	Blazing Star					{"Neo Geo"}	1998	13893	{"Shoot'em Up"}	1.0
-retro	2022-11-26	Retro Bits 2022-11-26			Cocoron			{Famicom}	1991	65457	{Action-Platformer}	1.0
-gotm	2022-12-01	Christmas List				Enduro		{"Atari 2600"," GBA"," Android"}	1983	37728	{Racing}	0.0
-gotm	2022-12-01	Christmas List	Banjo-Kazooie		Banjo to Kazooie no Daibouken			{N64}	1998	5405	{Platformer}	11.0
-gotm	2022-12-01	Christmas List	Klonoa: Empire of Dreams		Kaze no Klonoa: Yumemiru Teikoku			{GBA}	2001	4000	{Platformer}	6.0
-goty	2022-12-01	GotY 2022	Golden Sun					{GBA}	2001	3753	{RPG}	22.0
-gotwoty	2022-12-01	GotWotY 2022	Bomberman					{TG-16/PCE}	1990	59777	{puzzle}	2.0
-goty	2022-12-01	GotY 2022	Snatcher					{"Sega CD/PS1"}	1988	12726	{"Graphic Adventure"}	8.0
-goty	2022-12-01	GotY 2022	Castlevania: Symphony of the Night		Akumajo Dracula X: Gekka no Yasokyoku			{PS1," Saturn"," PSP"," Android"}	1997	19269	{Metroidvania}	9.0
-goty	2022-12-01	GotY 2022	The Legend of Zelda: The Minish Cap		Zelda no Densetsu: Fushigi no Boushi			{GBA}	2005	3751	{"Action Adventure"}	16.0
-retro	2022-12-03	Retro Bits 2022-12-03	Snow Bros					{Arcade," NES"," GB"}	1990	43162	{Action}	1.0
-retro	2022-12-10	Retro Bits 2022-12-10	Elf Bowling					{PC," GBA"," DS"}	1998	83555	{Sports}	5.0
-retro	2022-12-17	Retro Bits 2022-12-17	Santa Claus Junior					{"Game Boy Color"}	2001	36996	{Platformer}	1.0
-retro	2022-12-24	Retro Bits 2022-12-24	Kickle Cubicle					{Arcade," NES"}	1998	1368	{Puzzle}	2.0
-retro	2022-12-31	Retro Bits 2022-12-31	Unholy Night: The Darkness Hunter					{SNES}	2017	152233	{Fighting}	0.0
-gotm	2023-01-01	New Year, New GotM	Mystical Ninja Starring Goemon		Ganbare Goemon: Neo Momoyama Bakufu no Odori			{N64}	1997	5526	{"Action Platformer"}	10.0
-gotm	2023-01-01	New Year, New GotM	Beyond Oasis	The Story of Thor				{Genesis/MD}	1994	24	{ARPG}	6.0
-gotm	2023-01-01	New Year, New GotM				Perfect Dark		{N64}	2000	5403	{"First-Person shooter"}	9.0
-rpg	2023-01-01	RPGotQ 1	Persona 3					{PS2," PSP"}	2009	22044	{RPG}	66.0
-retro	2023-01-07	Retro Bits 2023-01-07	Teenage Mutant Ninja Turtles: Fall of the Foot Clan					{"Game Boy"}	1990	3014	{Action-Platformer}	0.0
-retro	2023-01-14	Retro Bits 2023-01-14	Shock Troopers					{"Neo Geo"}	1997	37639	{"Run'n Gun"}	1.0
-retro	2023-01-21	Retro Bits 2023-01-21	Um Jammer Lammy					{PS1," Arcade"}	1999	20028	{Music-Rhythm}	2.0
-retro	2023-01-28	Retro Bits 2023-01-28			SD the Great Battle: Aratanaru Chousen			{"Super Famicom"}	1990	64963	{Action}	1.0
-gotm	2023-02-01	Futuristic February	Elemental Gimmick Gear		Elemental Gimmick Gear: E.G.G.			{DC}	1999	13747	{Action-Adventure}	14.0
-gotm	2023-02-01	Futuristic February	Mega Man 2		Rockman 2: Dr. Wily no Nazo			{NES}	1988	1255	{Action-Platformer}	3.0
-gotm	2023-02-01	Futuristic February				Metroid: Zero Mission		{GBA}	2004	3769	{Metroidvania}	5.0
-retro	2023-02-04	Retro Bits 2023-02-04	Contra	Probotector		Gryzor		{Arcade," NES"}	1986	18624	{"Run'n Gun"}	1.0
-retro	2023-02-11	Retro Bits 2023-02-11	Balloon Kid					{"Game Boy"}	1990	3321	{"Flying Platformer"}	1.0
-retro	2023-02-18	Retro Bits 2023-02-18	Chocobo Racing					{Playstation}	1999	19700	{Racing}	1.0
-retro	2023-02-25	Retro Bits 2023-02-25			Magical Taruruuto-Kun			{"Sega Game Gear"}	1991	65685	{"Shoot'em Up"}	1.0
-gotm	2023-03-01	Multimedia March	World of Illusion Starring Mickey Mouse and Donald Duck		I Love Mickey & Donald: Fushigi na Magic Box			{Genesis/MD}	1992	46	{Platformer}	2.0
-gotm	2023-03-01	Multimedia March				Dragon Ball: Advanced Adventure		{GBA}	2004	3784	{"Beat 'em Up"}	4.0
-gotm	2023-03-01	Multimedia March			Choro Q Wonderful!			{PS1}	1999	20691	{"Racing RPG"}	
-retro	2023-03-04	Retro Bits 2023-03-04	Gaiaopolis					{Arcade}	1993	41324	{"AARPG/Beat'em Up"}	1.0
-retro	2023-03-11	Retro Bits 2023-03-11	Spanky's Quest					{SNES}	1991	2586	{Action}	1.0
-retro	2023-03-18	Retro Bits 2023-03-18	Space Channel 5					{"Sega Dreamcast"}	1999	13594	{Music/Rhythm}	1.0
-retro	2023-03-25	Retro Bits 2023-03-25	Prehistoric Isle in 1930					{Arcade}	1989	42501	{"Shoot'em Up"}	5.0
-gotm	2023-04-01	Ancient April				Teenage Mutant Ninja Turtles: Turtles in Time		{SNES," Arcade"}	1992	2183	{"Beat 'em Up"}	1.0
-gotm	2023-04-01	Ancient April				Pokémon Conquest		{DS}	2012	5823	{TRPG}	14.0
-gotm	2023-04-01	Ancient April	R4: Ridge Racer Type 4	Ridge Racer Type 4				{PS1}	1999	19537	{Racing}	2.0
-retro	2023-04-01	Retro Bits 2023-04-01	Sonic Chaos					{"Master System"}	1993	775	{Platformer}	1.0
-rpg	2023-04-01	RPGotQ 2	Pokémon Black and White					{"Nintendo DS"}	2010	5744	{RPG}	32.0
-retro	2023-04-08	Retro Bits 2023-04-08	The Last Blade: Beyond the Destiny					{NGPC}	2000	47064	{Fighting}	5.0
-retro	2023-04-15	Retro Bits 2023-04-15	Deadeus					{"Game boy"}	2019	368376	{Horror}	1.0
-retro	2023-04-22	Retro Bits 2023-04-22	Mystic Riders					{Arcade}	1992	79052	{"Shoot'em Up"}	5.0
-retro	2023-04-29	Retro Bits 2023-04-29	Inspector Gadget					{SNES}	1993	2482	{Platformer}	1.0
-gotm	2023-05-01	Macbre May			Akumajou Dracula X: Chi no Rondo		Castlevania: Rondo of Blood	{TG-CD/PCE-CD," PSP"}	1993	14466	{Action-Platformer}	4.0
-gotm	2023-05-01	Macbre May				Parasite Eve II		{PS1}	1999	19283	{"ARPG/Survival Horror"}	12.0
-gotm	2023-05-01	Macbre May				Vagrant Story		{PS1}	2000	19278	{ARPG}	24.0
-retro	2023-05-06	Retro Bits 2023-05-06	River City Ransom		Street Gangs			{NES}	1989	1329	{"Beat'em Up/ARPG"}	2.0
-retro	2023-05-13	Retro Bits 2023-05-13	NARC					{Arcade," NES"}	1988	60805	{"Run'n Gun"}	0.0
-retro	2023-05-20	Retro Bits 2023-05-20	REZ					{Dreamcast," PS2"}	2001	13577	{"Rail Shooter"}	2.0
-retro	2023-05-27	Retro Bits 2023-05-27	Power Blade					{NES}	1990	1407	{Action-Platformer}	1.0
-gotm	2023-06-01	Judge a Game by its Cover June	Astal		Kisuishou Densetsu Astal			{Saturn}	1995	13116	{Platformer}	1.0
-gotm	2023-06-01	Judge a Game by its Cover June			Harmful Park			{PS1}	1997	104921	{"Shoot 'em Up"}	1.0
-gotm	2023-06-01	Judge a Game by its Cover June	Sin & Punishment		Tsumi to Batsu: Hoshi no Keishousha			{N64}	2000	5461	{"Rail Shooter"}	2.0
-retro	2023-06-03	Retro Bits 2023-06-03	Fatal Fury: First Contact					{NGPC," Switch"}	1999	47035	{Fighting}	0.0
-retro	2023-06-10	Retro Bits 2023-06-10	Boogie Wings		The Great Ragtime Show			{Arcade}	1992	40333	{"Shoot'em Up"}	1.0
-retro	2023-06-17	Retro Bits 2023-06-17	Disney's Goof Troop					{SNES}	1993	2210	{Action-Adventure}	2.0
-retro	2023-06-24	Retro Bits 2023-06-24			Ghost Sweeper Mikami: Joreishi wa Nice Body			{"Super Nintendo"}	1993	88760	{Action-Platformer}	1.0
-gotm	2023-07-01	Joyful July	Kirby's Adventure		Hoshi no Kirby: Yume no Izumi no Monogatari			{NES," GBA"}	1993	1279	{Platformer}	4.0
-gotm	2023-07-01	Joyful July				Spyro the Dragon		{PS1}	1998	19288	{"3D Platformer"}	6.0
-gotm	2023-07-01	Joyful July	Mario & Luigi: Superstar Saga		Mario & Luigi RPG			{GBA}	2003	3762	{RPG}	19.0
-retro	2023-07-01	Retro Bits 2023-07-01	Psychic Force					{Arcade," PS1"}	1996	42534	{Fighting}	0.0
-rpg	2023-07-01	RPGotQ 3	Valkyrie Profile					{PS1}	1999	19292	{JRPG}	31.0
-retro	2023-07-08	Retro Bits 2023-07-08			Bulk Slash			{"Sega Saturn"}	1997	102130	{Action}	1.0
-retro	2023-07-15	Retro Bits 2023-07-15	Kid Klown in Night Mayor World		Mickey Mouse III: Yume Fuusen			{NES}	1992	1754	{Platformer}	1.0
-retro	2023-07-22	Retro Bits 2023-07-22	Twin Cobra II		Kyukyoku Tiger II			{Arcade," Saturn"}	1995	43532	{Shmup}	1.0
-retro	2023-07-29	Retro Bits 2023-07-29	Blaster Master Boy	Blaster Master Jr.	Bomber King: Scenario 2			{"Game Boy"}	1991	3569	{Action}	1.0
-gotm	2023-08-01	Ambitious August	Legend of the River King 2		Kawa no Nushi Tsuri 4			{"Game Boy Color"}	1999	37105	{Adventure," Roleplaying"}	8.0
-gotm	2023-08-01	Ambitious August	Mario Tennis: Power Tour	Mario Power Tennis	Mario Tennis Advance			{GBA}	2005	3819	{"Sports RPG"}	8.0
-gotm	2023-08-01	Ambitious August	Popful Mail					{SegaCD}	1994	12807	{Action}	9.0
-retro	2023-08-05	Retro Bits 2023-08-05	Battle Arena Toshinden		Toushinden			{PS1," Saturn"}	1995	19551	{Fighting}	5.0
-retro	2023-08-12	Retro Bits 2023-08-12				Cyber-Lip		{"Neo Geo"," NGCD"}	1991	13931	{"Run 'n Gun"}	1.0
-retro	2023-08-19	Retro Bits 2023-08-19	Double Dare					{DOS," NES"," C64"}	1988	1927	{"Mini-Game Collection"}	0.0
-retro	2023-08-26	Retro Bits 2023-08-26				The King of Fighters EX: Neo Blood		{GBA}	2002	4072	{Fighting}	0.0
-gotm	2023-09-01	Standalone September	Bully	Canis Canem Edit				{"Playstation 2"," Wii"}	2006	128846	{Action-adventure}	15.0
-gotm	2023-09-01	Standalone September	Mischief Makers		Yuke Yuke!! Trouble Makers			{N64}	1997	5488	{Platformer}	5.0
-gotm	2023-09-01	Standalone September				Wild Guns		{SNES}	1994	2252	{"Shooting Gallery"}	1.0
-retro	2023-09-02	Retro Bits 2023-09-02				Fantasy Zone		{Arcade," MS"," NES"," TG16"}	1986	41172	{"Scrolling Shooter"}	1.0
-retro	2023-09-09	Retro Bits 2023-09-09	Kirby's Dream Land		Hoshi no Kirby			{"Game Boy"}	1992		{Platformer}	1.0
-retro	2023-09-17	Retro Bits 2023-09-17	Gundam Battle Assault	Gundam Battle Assault			Gundam Battle Assault	{Playstation}	1998	19952	{Fight}	
-retro	2023-09-24	Retro Bits 2023-09-24			Bishoujo Senshi Sailor Moon		Bishoujo Senshi Sailor Moon	{Megadrive}	1994	273	{Action}	
-gotm	2023-10-01	Zombified October				DOOM	Doom	{"PC Dos"}	1993	106236	{"Shooter / 1st person"}	12.0
-gotm	2023-10-01	Zombified October			Biohazard	Resident Evil	Resident Evil (1997)	{"PC Windows"}	1997	360172	{"Adventure / Survival Horror"}	7.0
-gotm	2023-10-01	Zombified October	Fire Emblem : The Sacred Stones	Fire Emblem : The Sacred Stones	Fire Emblem : Seima no Kouseki		Fire Emblem - The Sacred Stones	{"Game Boy Advance"}	2004	3759	{"Tactical RPG"}	25.0
-rpg	2023-10-01	RPGotQ 4	Final Fantasy : The 4 Heroes of Light	Final Fantasy : The 4 Heroes of Light	Hikari no 4 Senshi -Final Fantasy Gaiden-		Final Fantasy - The 4 Heroes Of Light	{"Nintendo DS"}	2009	5857	{"Role playing games"}	33.0
-retro	2023-10-01	Retro Bits 2023-10-01			Magical Pop'n		Magical Pop'n	{"Super Nintendo"}	1995	19125	{Platform}	
-retro	2023-10-08	Retro Bits 2023-10-08				Nitro Ball	Nitro Ball	{"Data East Classics"}	1992	79141	{Shooter}	
-retro	2023-10-15	Retro Bits 2023-10-15	Ghost in the Shell	Ghost in the Shell	Koukaku Kidoutai : Ghost in the Shell		Ghost In The Shell	{Playstation}	1997	19336	{Action}	
-retro	2023-10-22	Retro Bits 2023-10-22	Sonic The Hedgehog	Sonic The Hedgehog	Sonic The Hedgehog	Sonic the Hedgehog	Sonic The Hedgehog	{Megadrive}	1991	5	{Platform}	
-retro	2023-10-29	Retro Bits 2023-10-29			Kowai Syasin Shinrei Syasin Kitan		Kowai Syasin Shinrei Syasin Kitan	{Playstation}	2002	195025	{Action}	
-gotm	2023-11-01	Neon Genesis Novemgelion			Armored Core 3 Portable		Armored Core 3 Portable	{PSP}	2009	28478	{"Shooter / Vehicle"," 3rd person"}	
-gotm	2023-11-01	Neon Genesis Novemgelion	Tail Concerto	Tail Concerto	Tail Concerto		Tail Concerto	{Playstation}	1998	19438	{Adventure}	
-gotm	2023-11-01	Neon Genesis Novemgelion	Cybernator	Cybernator	Juusou Kihei Valken		Assault Suits Valken	{"Super Nintendo MSU-1"}	1992	172356	{"Shoot'em Up"}	1.0
-retro	2023-11-05	Retro Bits 2023-11-05			Neugier : Umi to Kaze no Kodou		Neugier - Umi To Kaze No Kodo	{"Super Nintendo"}	1993	19150	{"Role playing games"}	
-retro	2023-11-12	Retro Bits 2023-11-12	Digimon Racing	Digimon Racing		Digimon Racing	Digimon Racing	{"Game Boy Advance"}	2004	4002	{Fight}	
-retro	2023-11-18	Retro Bits 2023-11-18				Metal Slug - Super Vehicle-001	Metal Slug - Super Vehicle-001	{Neo-Geo}	1996	37604	{"Platform / Shooter Scrolling"}	
-retro	2023-11-25	Retro Bits 2023-11-25	Sonic the Hedgehog : Triple Trouble	Sonic the Hedgehog : Triple Trouble	Sonic & Tails 2		Sonic The Hedgehog - Triple Trouble	{"Game Gear"}	1994	12878	{Platform}	
-gotm	2023-12-01	Wish List December 2023	Mega Man Battle Network	Mega Man Battle Network	Battle Network Rockman EXE		Mega Man Battle Network	{"Game Boy Advance"}	2001	3907	{"Role playing games"}	
-gotm	2023-12-01	Wish List December 2023	Metal Gear Solid	Metal Gear Solid	Metal Gear Solid		Metal Gear Solid	{Playstation}	1998	19260	{Action}	
-gotm	2023-12-01	Wish List December 2023	Super Mario Bros. 3	Super Mario Bros. 3	Super Mario Bros. 3		Super Mario Bros. 3	{NES}	1988	1246	{Platform}	
-goty	2023-12-01	GotY 2023				Metroid: Zero Mission		{GBA}	2004	3769	{Metroidvania}	5.0
-gotwoty	2023-12-01	GotWotY 2023	Deadeus					{"Game boy"}	2019	368376	{Horror}	1.0
-goty	2023-12-01	GotY 2023	R4: Ridge Racer Type 4	Ridge Racer Type 4				{PS1}	1999	19537	{Racing}	2.0
-goty	2023-12-01	GotY 2023			Harmful Park			{PS1}	1997	104921	{"Shoot 'em Up"}	1.0
-goty	2023-12-01	GotY 2023				DOOM	Doom	{"PC Dos"}	1993	106236	{"Shooter / 1st person"}	12.0
-goty	2023-12-01	GotY 2023	Metal Gear Solid	Metal Gear Solid	Metal Gear Solid		Metal Gear Solid	{Playstation}	1998	19260	{Action}	
-goty	2023-12-01	GotY 2023	Fire Emblem : The Sacred Stones	Fire Emblem : The Sacred Stones	Fire Emblem : Seima no Kouseki		Fire Emblem - The Sacred Stones	{"Game Boy Advance"}	2004	3759	{"Tactical RPG"}	25.0
-retro	2023-12-02	Retro Bits 2023-12-02	FireStriker		Holy Striker		Firestriker	{"Super Nintendo"}	1993	18943	{Action}	
-retro	2023-12-09	Retro Bits 2023-12-09				Alien vs. Predator	Aliens Versus Predator	{"Capcom Play System 2"}	1994	37388	{"Beat'em Up"}	
-retro	2023-12-16	Retro Bits 2023-12-16				SNK Gals Fighters	Snk Gals Fighters	{"Neo-Geo Pocket Color"}	2000	47050	{Action}	
-retro	2023-12-23	Retro Bits 2023-12-23		Daze Before Christmas			Daze Before Christmas	{"Super Nintendo"}	1994	2583	{Platform}	
-retro	2023-12-30	Retro Bits 2023-12-30	Cruis'n USA	Cruis'n USA			Cruis'n Usa	{"Nintendo 64"}	1996	5537	{Race," Driving"}	1.0
-gotm	2024-01-01	Japanuary			Medarot : Kabuto Version		Medarot - Kabuto Version	{"Game Boy"}	1997	69203	{"Role playing games"}	
-gotm	2024-01-01	Japanuary			Cave Noire		Cave Noire	{"Game Boy"}	1991	66209	{"Role playing games"}	
-gotm	2024-01-01	Japanuary			Densetsu no Stafy		Densetsu No Stafy	{"Game Boy Advance"}	2002	83420	{"Platform / Run Jump"}	
-rpg	2024-01-01	RPGotQ 5			Dragon Quest V : Tenkuu no Hanayome		Dragon Quest 5 - Tenkuu No Hanayome	{"Super Nintendo"}	1992	2172	{"Role playing games"}	31.0
-goty	2024-01-01	GotY 2024	The Legend of Zelda: A Link to the Past		Zelda no Densetsu: Kamigami no Triforce			{SNES}	1991	2138	{"Action Adventure"}	15.0
-goty	2024-01-01	GotY 2024	Advance Wars					{GBA}	2001	3782	{Strategy}	15.0
-gotwoty	2024-01-01	GotWotY 2024	Cruis'n USA	Cruis'n USA			Cruis'n Usa	{"Nintendo 64"}	1996	5537	{Race," Driving"}	1.0
-goty	2024-01-01	GotY 2024	Super Metroid	Super Metroid	Super Metroid		Super Metroid	{"Super Nintendo"}	1994	2147	{Adventure}	7.0
-goty	2024-01-01	GotY 2024				Star Ocean: The Second Story		{PS1}	1999	19255	{RPG}	39.0
-goty	2024-01-01	GotY 2024	Metroid Prime	Metroid Prime			Metroid Prime	{Gamecube}	2002	4767	{"Shooter / 1st person"}	15.0
-goty	2024-01-01	GotY 2024	Yakuza	Yakuza	Ryuu ga Gotoku		Yakuza	{"Playstation 2"}	2005	21901	{Adventure}	14.0
-goty	2024-01-01	GotY 2024	Ghost Trick: Phantom Detective		Ghost Trick			{DS}	2010	5884	{Puzzle}	12.0
-goty	2024-01-01	GotY 2024	Katamari Damacy					{PS2}	2004	22736	{Puzzle}	6.0
-retro	2024-01-06	Retro Bits 2024-01-06	Jumping Flash!	Jumping Flash!	Jumping Flash!		Jumping Flash	{Playstation}	1995	19934	{Platform}	1.0
-retro	2024-01-13	Retro Bits 2024-01-13	Mega Man : Dr. Wily's Revenge		Rockman World	Mega Man : Dr. Wily's Revenge	Mega Man - Dr. Wily's Revenge	{"Game Boy"}	1991	3103	{Action}	2.0
-retro	2024-01-20	Retro Bits 2024-01-20				Denjin Makai	Denjin Makai	{"Seibu Kaihatsu"}	1994	40894	{Fight}	1.0
-retro	2024-01-27	Retro Bits 2024-01-27			Maerchen Adventure Cotton 100%		Marchen Adventure Cotton 100%	{"Super Nintendo"}	1994	2613	{"Shoot'em Up"}	1.0
-gotm	2024-02-01	Follow Up February	Metroid Prime	Metroid Prime			Metroid Prime	{Gamecube}	2002	4767	{"Shooter / 1st person"}	15.0
-gotm	2024-02-01	Follow Up February				Metal Slug 2 - Super Vehicle-001/II	Metal Slug 2 - Super Vehicle-001/ii	{Neo-Geo}	1998	37605	{"Platform / Shooter Scrolling"}	1.0
-gotm	2024-02-01	Follow Up February			Hoshi no Kirby 2	Kirby's Dream Land 2	Kirby's Dream Land 2	{"Game Boy"}	1995	3023	{Action}	3.0
-retro	2024-02-03	Retro Bits 2024-02-03	Top Gear Pocket	Top Gear Rally	Top Gear Pocket		Top Gear Pocket	{"Game Boy Color"}	1999	37219	{Sports}	
-retro	2024-02-10	Retro Bits 2024-02-10			Choujin Sentai Jetman		Choujin Sentai Jetman	{NES}	1991	18620	{"Platform / Fighter Scrolling"}	
-retro	2024-02-17	Retro Bits 2024-02-17	Golden Axe	Golden Axe	Golden Axe		Golden Axe	{Megadrive}	1989	28	{"Beat'em Up"}	
-retro	2024-02-24	Retro Bits 2024-02-24	Speed Punks	Speed Freaks			Speed Freaks	{Playstation}	1999	19722	{Race," Driving"}	
-gotm	2024-03-01	Multiple Ending March	Castlevania: Bloodlines	Castlevania: The New Generation	Akumajou Dracula - Vampire Killer			{Genesis/MD}	1994	40	{Action-Platformer}	3.0
-gotm	2024-03-01	Multiple Ending March				Star Ocean: The Second Story		{PS1}	1999	19255	{RPG}	39.0
-gotm	2024-03-01	Multiple Ending March	Cave Story	Cave Story			Cave Story	{Wii}	2010	9100	{Platform}	
-retro	2024-03-02	Retro Bits 2024-03-02			Kyatto Ninden Teyandee		Kyatto Ninden Teyandee	{NES}	1991	18727	{Platform}	
-retro	2024-03-09	Retro Bits 2024-03-09			Gunbird		Gunbird	{Psikyo}	1994	41573	{"Shoot'em up / Vertical"}	
-retro	2024-03-16	Retro Bits 2024-03-16	Nickelodeon Rugrats : Search for Reptar	Nickelodeon Rugrats : Search for Reptar			Rugrats - Search For Reptar	{Playstation}	1998	19378	{Adventure}	2.0
-retro	2024-03-23	Retro Bits 2024-03-23	Batman : The Video Game	Batman : The Video Game	Batman		Batman - The Video Game	{NES}	1989	1287	{Platform}	1.0
-retro	2024-03-30	Retro Bits 2024-03-30			Hajime no Ippo : The Fighting!		Hajime No Ippo - The Fighting!	{"Game Boy Advance"}	2002	83809	{Fight}	5.0
-gotm	2024-04-01	Over Time April	The Legend of Zelda: Ocarina of Time		Zelda no Densetsu: Toki no Ocarina			{N64/3DS}	1999	5395	{"Action Adventure"}	27.0
-gotm	2024-04-01	Over Time April	Way of the Samurai		Samurai Kanzenban			{PSP," PS2"}	2002	22452	{Action-Adventure}	4.0
-gotm	2024-04-01	Over Time April				Live a Live		{SNES}	1994	2203	{RPG}	19.0
-rpg	2024-04-01	RPGotQ 6	Rogue Galaxy	Rogue Galaxy	Rogue Galaxy		Rogue Galaxy	{"Playstation 2"}	2005	21955	{"Role playing games"}	39.0
-retro	2024-04-06	Retro Bits 2024-04-06				Twinkle Star Sprites	Twinkle Star Sprites	{Neo-Geo}	1997	37652	{"Shoot'em up / Vertical"}	1.0
-retro	2024-04-13	Retro Bits 2024-04-13				Pocket Tennis Color : Pocket Sports Series	Pocket Tennis Color - Pocket Sports Series	{"Neo-Geo Pocket Color"}	1999	87585	{"Sports / Tennis"}	30.0
-retro	2024-04-20	Retro Bits 2024-04-20	Alex Kidd in Miracle World	Alex Kidd in Miracle World	Alex Kidd no Miracle World		Alex Kidd In Miracle World	{"Master System"}	1986	754	{Platform}	2.0
-retro	2024-04-27	Retro Bits 2024-04-27				The Firemen	Firemen, The	{"Super Nintendo"}	1994	2622	{Action}	2.0
-gotm	2024-05-01	Metamorphosis May	Legacy of Kain: Soul Reaver					{PS1," DC"," PC"}	1999	19290	{Action-Adventure}	12.0
-gotm	2024-05-01	Metamorphosis May	Wario Land 4	Wario Land 4	Wario Land Advance : Youki no Otakara		Wario Land 4	{"Game Boy Advance"}	2001	3809	{Platform}	6.0
-gotm	2024-05-01	Metamorphosis May	Illusion of Gaia	Illusion of Time	Gaia Gensouki			{SNES}	1993	2137	{RPG}	13.0
-retro	2024-05-04	Retro Bits 2024-05-04			Phantasy Star Adventure		Phantasy Star Adventure	{"Game Gear"}	1992	12941	{Adventure}	1.0
-retro	2024-05-11	Retro Bits 2024-05-11	The Ninja Warriors				Ninja Warriors, The	{"Taito Classics"}	1987	79137	{Fight}	47.0
-retro	2024-05-18	Retro Bits 2024-05-18			Donald Duck no Mahou no Boushi		Donald Duck No Mahou No Boushi	{"Super Nintendo"}	1995	2442	{Platform}	1.0
-retro	2024-05-25	Retro Bits 2024-05-25	Rollcage	Rollcage			Rollcage	{Playstation}	1999	19715	{Race," Driving"}	1.0
-gotm	2024-06-01	Do Your Job June					Half-Life	{"PC Windows"}	1998	304202	{Shooter}	12.0
-gotm	2024-06-01	Do Your Job June	Advance Wars					{GBA}	2001	3782	{Strategy}	15.0
-gotm	2024-06-01	Do Your Job June	Metroid II : Return of Samus			Metroid II : Return of Samus	Metroid 2 - Return Of Samus	{"Game Boy"}	1991	2991	{Platform}	5.0
-retro	2024-06-01	Retro Bits 2024-06-01	Power Stone	Power Stone	Power Stone		Power Stone	{Dreamcast}	1999	13520	{Fighting}	1.0
-retro	2024-06-08	Retro Bits 2024-06-08	Gunstar Super Heroes	Gunstar Future Heroes	Gunstar Super Heroes		Gunstar Future Heroes	{"Game Boy Advance"}	2005	3941	{Puzzle}	2.0
-retro	2024-06-15	Retro Bits 2024-06-15				Crush Roller	Crush Roller	{"Neo-Geo Pocket Color"}	1999	47027	{Action}	0.0
-retro	2024-06-22	Retro Bits 2024-06-22		Syvalion	Syvalion		Syvalion	{"Super Nintendo"}	1992	59616	{"Shoot'em Up"}	0.0
-retro	2024-06-29	Retro Bits 2024-06-29	Shatterhand	Shatterhand	Tokkyuu Shirei Solbrain		Shatterhand	{NES}	1991	1759	{Platform}	2.0
-gotm	2024-07-01	Goodbye July	Crystalis		God Slayer: Haruka Tenkuu no Sonata			{NES," GBC"}	1990	1538	{ARPG}	9.0
-gotm	2024-07-01	Goodbye July	Ghost Trick: Phantom Detective		Ghost Trick			{DS}	2010	5884	{Puzzle}	12.0
-gotm	2024-07-01	Goodbye July	Beetle Adventure Racing!	Beetle Adventure Racing!	Beetle Adventure Racing		Beetle Adventure Racing!	{"Nintendo 64"}	1999	5477	{Racing," Driving"}	3.0
-retro	2024-07-06	Retro Bits 2024-07-06	Digimon : Battle Spirit	Digimon : Battle Spirit			Digimon Battle Spirit	{"Game Boy Advance"}	2003	3945	{Fighting}	1.0
-retro	2024-07-13	Retro Bits 2024-07-13	Atomic Punk	Dynablaster	Bomber Man		Dynablaster / Bomber Man	{"Irem Classics"}	1991	41069	{"Action / Labyrinth"}	2.0
-retro	2024-07-20	Retro Bits 2024-07-20			Valis II		Valis 2	{"PC Engine CD-Rom"}	1989	103588	{Action}	1.0
-retro	2024-07-27	Retro Bits 2024-07-27		Firebugs			Firebugs	{Playstation}	2002	20165	{Racing," Driving"}	1.0
-gotm	2024-08-01	Take Aim August	Strife: Quest for the Sigil			Strife		{DOS," PC"," Switch"," Luna"}	1996	188679	{FPS," RPG"}	7.0
-gotm	2024-08-01	Take Aim August	Devil May Cry	Devil May Cry	Devil May Cry		Devil May Cry	{"Playstation 2"}	2001	21914	{"Beat'em Up"}	6.0
-gotm	2024-08-01	Take Aim August	Super Metroid	Super Metroid	Super Metroid		Super Metroid	{"Super Nintendo"}	1994	2147	{Adventure}	7.0
-retro	2024-08-03	Retro Bits 2024-08-03				Capcom vs. SNK: Millennium Fight 2000	Capcom Vs. Snk - Millennium Fight 2000	{Naomi}	2000	46725	{Fighting}	0.0
-retro	2024-08-10	Retro Bits 2024-08-10	Wendy: Every Witch Way			Wendy : Every Witch Way	Wendy - Every Witch Way	{"Game Boy Color"}	2001	37233	{Puzzle}	1.0
-retro	2024-08-17	Retro Bits 2024-08-17	Super Bowling		Super Bowling		Super Bowling	{"Super Nintendo"}	1992	19207	{Sports}	0.0
-retro	2024-08-24	Retro Bits 2024-08-24	The Last Blade 2		Bakumatsu Roman Dai Ni Maku: Gekka no Kenshi		Last Blade 2, The	{Neo-Geo}	1999	37600	{"Fighting / Versus"}	1.0
-retro	2024-08-31	Retro Bits 2024-08-31	Sonic the Hedgehog	Sonic the Hedgehog			Sonic The Hedgehog	{"Master System"}	1991	755	{Platform}	1.0
-gotm	2024-09-01	Serene September	Bust-a-Move			Puzzle Bobble	Puzzle Bobble	{Neo-Geo}	1994	37614	{Puzzle}	3.0
-gotm	2024-09-01	Serene September	Wave Race 64		Wave Race 64: Kawasaki Jet Ski			{N64}	1996	5439	{Racing}	7.0
-gotm	2024-09-01	Serene September	Katamari Damacy					{PS2}	2004	22736	{Puzzle}	6.0
-retro	2024-09-07	Retro Bits 2024-09-07			Pepsiman		Pepsi Man	{Playstation}	1999	19682		2.0
-retro	2024-09-14	Retro Bits 2024-09-14	Digimon Rumble Arena 2	Digimon Rumble Arena 2			Digimon - Rumble Arena 2	{"Playstation 2"}	2004	22345	{Fighting}	1.0
-retro	2024-09-21	Retro Bits 2024-09-21	Smart Ball		Jerry Boy		Smart Ball	{"Super Nintendo"}	1991	106836	{Platform}	2.0
-retro	2024-09-28	Retro Bits 2024-09-28				Eight Man	Eight Man	{Neo-Geo}	1991	37574	{"Beat'em Up"}	5.0
-gotm	2024-10-01	Occult October	Fatal Frame		Project Zero			{PS2}	2001	21997	{"Survival Horror"}	8.0
-gotm	2024-10-01	Occult October				Koudelka		{PS1}	1999	19257	{RPG}	12.0
-gotm	2024-10-01	Occult October	The Legend of Zelda: A Link to the Past		Zelda no Densetsu: Kamigami no Triforce			{SNES}	1991	2138	{"Action Adventure"}	15.0
-retro	2024-10-05	Retro Bits 2024-10-05	Woody Woodpecker Racing	Woody Woodpecker Racing	Woody Woodpecker no Go! Go! Racing		Woody Woodpecker Racing	{Playstation}	2000	20325	{Racing," Driving"}	1.0
-retro	2024-10-12	Retro Bits 2024-10-12	Mega Man				Mega Man	{"Game Gear"}	1995	12868	{Platform}	1.0
-retro	2024-10-19	Retro Bits 2024-10-19					Michael Jackson's Moonwalker	{"Sega Classics"}	1990	63190	{"Action / Labyrinth"}	1.0
-retro	2024-10-26	Retro Bits 2024-10-26	Mansion of Hidden Souls	Yumemi Mystery Mansion	Yumemi Yakata no Monogatari		Yumemi Mystery Mansion	{Mega-CD}	1993	12762	{Adventure}	2.0
-gotm	2024-11-01	Never Nominated November 2024	Ratchet & Clank	Ratchet & Clank	Ratchet & Clank		Ratchet And Clank	{"Playstation 2"}	2002	21947	{Platform}	12.0
-gotm	2024-11-01	Never Nominated November 2024				1943: The Battle of Midway	1943 - The Battle Of Midway	{"Capcom Classics"}	1987	39875	{"Shoot'em Up / Vertical"}	1.0
-gotm	2024-11-01	Never Nominated November 2024	Ape Escape	Ape Escape	Saru! Get You!		Ape Escape	{Playstation}	1999	19493	{Platform}	7.0
-retro	2024-11-02	Retro Bits 2024-11-02			Majuu Ou			{SNES}	1995	18962	{"Side Scroller"}	1.0
-retro	2024-11-09	Retro Bits 2024-11-09	Incredible Crisis		Tondemo Crisis!			{PS1}	1999	19740	{"Mini-Game Collection"}	2.0
-retro	2024-11-16	Retro Bits 2024-11-16	Aero Fighters 2		Sonic Wings 2		Aero Fighters 2	{Neo-Geo}	1994	37641	{"Shoot'em Up / Vertical"}	1.0
-retro	2024-11-23	Retro Bits 2024-11-23				Trip World		{GB}	1992	3253	{Platformer}	1.0
-retro	2024-11-30	Retro Bits 2024-11-30	Anticipation	Anticipation			Anticipation	{NES}	1988	18568	{Quiz}	
-gotm	2024-12-01	Wish List December 2024	Super Mario RPG: Legend of the Seven Stars		Super Mario RPG			{SNES}	1996	2171	{RPG}	17.0
-gotm	2024-12-01	Wish List December 2024	Donkey Kong Country 2 : Diddy's Kong Quest	Donkey Kong Country 2 : Diddy's Kong Quest	Super Donkey Kong 2 : Dixie & Diddy		Donkey Kong Country 2 - Diddy's Kong Quest	{"Super Nintendo"}	1995	2169	{"Platform / Run Jump"}	
-gotm	2024-12-01	Wish List December 2024	Yakuza	Yakuza	Ryuu ga Gotoku		Yakuza	{"Playstation 2"}	2005	21901	{Adventure}	14.0
-retro	2024-12-07	Retro Bits 2024-12-07				Section Z	Section Z	{"Capcom Classics"}	1985	42955	{Shooter}	
-retro	2024-12-14	Retro Bits 2024-12-14	OutRun 2019	OutRun 2019	OutRun 2019		Outrun 2019	{Megadrive}	1993	182	{Racing," Driving"}	
-retro	2024-12-21	Retro Bits 2024-12-21	Power Blade 2		Captain Saver		Power Blade 2	{NES}	1992	1670	{Platform}	
-retro	2024-12-28	Retro Bits 2024-12-28	Motor Toon Grand Prix		Motor Toon Grand Prix : USA Edition		Motor Toon Grand Prix	{Playstation}	1994	20154	{Racing," Driving"}	
-rpg	2024-12-30	RPGotQ #7	Final Fantasy X	Final Fantasy X	Final Fantasy X		Final Fantasy 10	{"Playstation 2"}	2001	21878	{"Role Playing Game"}	46.0
-rpg	2024-12-30	RPGotQ #8	Breath of Fire II		Breath of Fire II: Shimei no Ko			{SNES," GBA"}	1994	2188	{RPG}	36.0
-rpg	2025-01-01	RPGotQ #9	Ogre Battle 64 : Person of Lordly Caliber		Ogre Battle 64 : Person of Lordly Caliber		Ogre Battle 64 - Person Of Lordly Caliber	{"Nintendo 64"}	1999	5464	{"Role Playing Game"}	45.0
-goty	2025-01-01	GotY 2025	The Legend of Zelda: Link's Awakening		Zelda no Densetsu: Yume o Miru Shima			{GB," GBC"," Switch"}	1993	2967	{Action-Adventure}	15.0
-goty	2025-01-01	GotY 2025	Final Fantasy III		Final Fantasy VI		Final Fantasy 6	{"Super Nintendo"}	1994	2146	{"Role Playing Game"}	
-goty	2025-01-01	GotY 2025					Goodboy Galaxy	{"Game Boy Advance"}	2023	368188	{Platform}	
-goty	2025-01-01	GotY 2025					Risk of Rain	{"PC Windows"}	2013	332606	{action}	4.0
-goty	2025-01-01	GotY 2025	The Legend of Zelda: Link's Awakening		Zelda no Densetsu: Yume o Miru Shima			{GB," GBC"," Switch"}	1993	2967	{Action-Adventure}	15.0
-goty	2025-01-01	GotY 2025	Final Fantasy III		Final Fantasy VI		Final Fantasy 6	{"Super Nintendo"}	1994	2146	{"Role Playing Game"}	
-goty	2025-01-01	GotY 2025	Castlevania: Order of Ecclesia	Castlevania - Order of Ecclesia	Akumajou Dracula - Ubawareta Kokuin		Castlevania - Order Of Ecclesia	{"Nintendo DS"}	2008	5817	{Puzzle}	10.0
-goty	2025-01-01	GotY 2025			Pikmin			{GC}	2001	4803	{"Strategy Puzzle"}	8.0
-gotwoty	2025-01-01	GotWotY 2025				Super Mario Land	Super Mario Land	{"Game Boy"}	1989	2970	{Action}	1.0
-goty	2025-01-01	GotY 2025	Phoenix Wright: Ace Attorney - Justice for All		Gyakuten Saiban 2			{DS," PC"," Switch"}	2006	5790	{"Visual Novel"}	18.0
-retro	2025-01-04	Retro Bits 2025-01-04	Clay Fighter	Clay Fighter			Clayfighter	{Megadrive}	1994	457	{Fighting}	
-retro	2025-01-11	Retro Bits 2025-01-11	Castlevania Legends	Castlevania Legends	Akumajou Dracula : Shikkoku Taru Zensoukyoku, Dark Night Prelude		Castlevania Legends	{"Game Boy"}	1998	3004	{Platform}	
-retro	2025-01-18	Retro Bits 2025-01-18	Wetrix+					{Dreamcast}	2000	13706	{Puzzle}	1.0
-retro	2025-01-25	Retro Bits 2025-01-25			Slap Happy Rhythm Busters		Slap Happy Rhythm Busters	{Playstation}	2002	131493	{Fighting}	
-gotm	2025-02-01	Female Protagonist February 2025	Castlevania: Order of Ecclesia	Castlevania - Order of Ecclesia	Akumajou Dracula - Ubawareta Kokuin		Castlevania - Order Of Ecclesia	{"Nintendo DS"}	2008	5817	{Puzzle}	10.0
-gotm	2025-02-01	Female Protagonist February 2025	Magic Knight Rayearth		Magic Knight Rayearth		Magic Knight Rayearth	{Saturn}	1995	13152	{"Role Playing Game"}	
-gotm	2025-02-01	Female Protagonist February 2025	Threads of Fate		DewPrism			{PS1}	1999	19704	{ARPG}	14.0
-retro	2025-02-01	Retro Bits 2025-02-01	Teenage Mutant Ninja Turtles: The Hyperstone Heist	Teenage Mutant Hero Turtles: The Hyperstone Heist	Teenage Mutant Ninja Turtles: Return of the Shredder			{Genesis/MD}	1992	60	{"Beat 'em Up"}	1.0
-retro	2025-02-08	Retro Bits 2025-02-08				Scramble	Scramble	{"Konami Classics"}	1981	42929	{"Shoot'em Up / Horizontal"}	
-retro	2025-02-15	Retro Bits 2025-02-15			Valis III		Valis 3	{"PC Engine CD-Rom"}	1990	103589	{Platform}	
-retro	2025-02-22	Retro Bits 2025-02-22	Clay Fighter 2 : Judgment Clay	Clay Fighter 2 : Judgment Clay			Clay Fighter 2 - Judgement Clay	{"Super Nintendo"}	1995	2639	{Fighting}	
-gotm	2025-03-01	Mobile March					Goodboy Galaxy	{"Game Boy Advance"}	2023	368188	{Platform}	
-gotm	2025-03-01	Mobile March			Royal Stone			{GG}	1995	65847	{TRPG}	10.0
-gotm	2025-03-01	Mobile March		Kurukuru Kururin	Kurukuru Kururin		Kuru Kuru Kururin	{"Game Boy Advance"}	2001	4074	{Action}	3.0
-retro	2025-03-01	Retro Bits 2025-03-01				Smash T.V.	Smash T.V.	{"Midway Classics"}	1990	43147	{Shooter}	
-retro	2025-03-08	Retro Bits 2025-03-08	Castlevania : The Adventure		Dracula Densetsu	Castlevania : The Adventure	Castlevania - The Adventure	{"Game Boy"}	1989	3021	{Platform}	
-retro	2025-03-15	Retro Bits 2025-03-15	Sonic Labyrinth	Sonic Labyrinth	Sonic Labyrinth		Sonic Labyrinth	{"Game Gear"}	1995	12908	{Platform}	
-retro	2025-03-22	Retro Bits 2025-03-22	Buster Bros.		Pomping World	Pang	Pang	{Mitchell}	1989	150069	{"Shooter / TPV"}	
-retro	2025-03-29	Retro Bits 2025-03-29	Trap Gunner	Trap Runner	Trap Gunner		Trap Gunner	{Playstation}	1998	103634	{Shooter}	
-gotm	2025-04-01	Astro April			Pikmin			{GC}	2001	4803	{"Strategy Puzzle"}	8.0
-gotm	2025-04-01	Astro April	Star Fox	Starwing	Star Fox		Starwing	{"Super Nintendo"}	1993	19196	{"Shoot'em Up"}	
-gotm	2025-04-01	Astro April	Beyond Good & Evil					{PS2," GameCube"," XBox"," Windows"}	2003	21971	{Action-adventure}	11.0
-rpg	2025-04-01	RPGotQ #10	Pokémon Ruby Version		Pocket Monsters Ruby Version		Pokemon - Ruby Version	{"Game Boy Advance"}	2002	84411	{"Role Playing Game"}	36.0
-retro	2025-04-05	Retro Bits 2025-04-05				Super Mario Land	Super Mario Land	{"Game Boy"}	1989	2970	{Action}	1.0
-retro	2025-04-12	Retro Bits 2025-04-12	Woody Pop	Woody Pop	Woody Pop : Shinjinrui no Block Kuzugi		Woody Pop	{"Game Gear"}	1991	13057	{Action}	
-retro	2025-04-19	Retro Bits 2025-04-19			Strider Hiryu	Strider	Strider	{"Capcom Play System"}	1989	37380	{Platform}	
-retro	2025-04-26	Retro Bits 2025-04-26	Yoshi's Story		Yoshi Story			{N64," iQue Player"}	1997	5424	{Platformer}	2.0
-gotm	2025-05-01	Musical May				Patapon		{PSP}	2007	28061	{Rhythm," Strategy"}	15.0
-gotm	2025-05-01	Musical May	Tony Hawk's Pro Skater 3					{PS1," DC"," GC"}	2001	19475	{Sports}	9.0
-gotm	2025-05-01	Musical May	The Legend of Zelda: Link's Awakening		Zelda no Densetsu: Yume o Miru Shima			{GB," GBC"," Switch"}	1993	2967	{Action-Adventure}	15.0
-retro	2025-05-03	Retro Bits 2025-05-03	Thrasher : Skate and Destroy	Thrasher : Skate and Destroy	Thrasher : SK8		Thrasher - Skate And Destroy	{Playstation}	1999	19694	{"Sports / Skateboard"}	
-retro	2025-05-10	Retro Bits 2025-05-10	Alien Crush		Alien Crush		Alien Crush	{"PC Engine"}	1988	14543	{Pinball}	
-retro	2025-05-17	Retro Bits 2025-05-17	Alex Kidd: The Lost Stars				Alex Kidd - The Lost Stars	{"Sega Classics"}	1986	39968	{Platform}	
-retro	2025-05-24	Retro Bits 2025-05-24	Lamborghini American Challenge	Lamborghini American Challenge			Lamborghini - American Challenge	{"Super Nintendo"}	1993	19116	{Racing," Driving"}	
-retro	2025-05-31	Retro Bits 2025-05-31			Mad Stalker : Full Metal Force		Mad Stalker - Full Metal Force	{Playstation}	1997	190968	{"Beat'em Up"}	
-gotm	2025-06-01	Jurassic June 205	E.V.O.: Search for Eden		46 Okunen Monogatari: Harukanaru Eden e			{SNES}	1993	2253	{ARPG}	10.0
-gotm	2025-06-01	Jurassic June 205				Dino Crisis		{PlayStation}	1999	19252	{"Survival horror"}	6.0
-gotm	2025-06-01	Jurassic June 205	Peter Jackson's King Kong : The Official Game of the Movie	Peter Jackson's King Kong : The Official Game of the Movie	Peter Jackson's King Kong : The Official Game of the Movie		King Kong	{"Playstation 2"}	2005	22105	{"Action / Adventure"}	
-retro	2025-06-07	Retro Bits 2025-06-07				Prehistoric Isle 2	Prehistoric Isle 2	{Neo-Geo}	1999	13922	{"Shoot'em Up"}	
-retro	2025-06-14	Retro Bits 2025-06-14				Age Of Zombies	Age Of Zombies	{"Playstation minis"}	2010	28676	{"Shoot'em Up"}	2.0
-retro	2025-06-21	Retro Bits 2025-06-21	Fantastic Dizzy					{Genesis/MD," NES"}	1991	301	{Adventure}	1.0
-retro	2025-06-28	Retro Bits 2025-06-28				Side Arms - Hyper Dyne	Side Arms - Hyper Dyne	{"Capcom Classics"}	1986	43076	{"Shoot'em Up / Horizontal"}	
-gotm	2025-07-01	Sci-Fi July	StarTropics	StarTropics			Startropics	{NES}	1990	1539	{Adventure}	6.0
-gotm	2025-07-01	Sci-Fi July			Einhander			{PS1}	1997	20051	{Shmup}	3.0
-gotm	2025-07-01	Sci-Fi July					Risk of Rain	{"PC Windows"}	2013	332606	{action}	4.0
-rpg	2025-07-01	GotQ #11	Dragon Warrior III		Dragon Quest III : Soshite Densetsu e...		Dragon Warrior 3	{NES}	1988	18652	{"Role playing games"}	28.0
-retro	2025-07-05	Retro Bits 2025-07-05	Streets of Rage 2	Streets of Rage II	Bare Knuckle II : Shitou e no Requiem		Streets Of Rage 2	{Megadrive}	1992	20	{"Beat'em Up"}	1.0
-retro	2025-07-12	Retro Bits 2025-07-12	Ardy Lightfoot	Ardy Lightfoot	Ardy Lightfoot		Ardy Lightfoot	{"Super Nintendo"}	1993	2279	{Platform}	2.0
-retro	2025-07-19	Retro Bits 2025-07-19				The King of Fighters '97	King Of Fighters '97, The	{Neo-Geo}	1997	37594	{Fighting}	
-retro	2025-07-26	Retro Bits 2025-07-26	Top Gear Pocket 2	Top Gear Rally 2	Top Gear Pocket 2		Top Gear Pocket 2	{"Game Boy Color"}	1999	37220	{Sports}	
-gotm	2025-08-01	Abnormal August 2025	Conker's Bad Fur Day					{N64}	2001	5402	{"3D Platformer"}	11.0
-gotm	2025-08-01	Abnormal August 2025	EarthBound		Mother 2 : Gyiyg no Gyakushuu		Earthbound	{"Super Nintendo"}	1994	2150	{"Role Playing Game"}	
-gotm	2025-08-01	Abnormal August 2025	Eternal Darkness : Sanity's Requiem				Eternal Darkness - Sanity's Requiem	{Gamecube}	2002	4777	{Adventure}	13.0
-retro	2025-08-02	Retro Bits 2025-08-02	Strider		Strider Hiryu		Strider	{NES}	1989	1515	{"Platform / Fighter Scrolling"}	
-retro	2025-08-09	Retro Bits 2025-08-09				Final Fight	Final Fight	{"Capcom Play System"}	1989	37362	{"Beat'em Up"}	
-retro	2025-08-16	Retro Bits 2025-08-16	Walt Disney World Quest : Magical Racing Tour	Walt Disney World Quest : Magical Racing Tour			Walt Disney World Quest - Magical Racing Tour	{Playstation}	2000	19540	{Racing," Driving"}	
-retro	2025-08-23	Retro Bits 2025-08-23	Mega Man II		Rockman World 2	Mega Man II	Mega Man 2	{"Game Boy"}	1991	3156	{"Platform / Shooter Scrolling"}	
-retro	2025-08-30	Retro Bits 2025-08-30				Marvel Super Heroes	Marvel Super Heroes	{"Capcom Play System 2"}	1995	37401	{"Fighting / Versus"}	
-gotm	2025-09-01	Second Chance September	Phoenix Wright: Ace Attorney - Justice for All		Gyakuten Saiban 2			{DS," PC"," Switch"}	2006	5790	{"Visual Novel"}	18.0
-gotm	2025-09-01	Second Chance September	Disney's Ducktales		Wanpaku Duck Yume Bouken			{NES}	1989	1263	{Platformer}	2.0
-gotm	2025-09-01	Second Chance September			Moon : Remix RPG Adventure		Moon - Remix Rpg Adventure	{Playstation}	1998	132257	{Adventure}	
-retro	2025-09-06	Retro Bits 2025-09-06	Mary-Kate and Ashley: Magical Mystery Mall					{PS1}	2000	103499	{Action," Rhythm"}	2.0
-retro	2025-09-13	Retro Bits 2025-09-13		Alien Hominid		Alien Hominid	Alien Hominid	{Gamecube}	2004	5194		2.0
-retro	2025-09-20	Retro Bits 2025-09-20	Yoshi	Mario & Yoshi	Yoshi no Tamago		Mario And Yoshi	{NES}	1991	1388	{Puzzle}	
-retro	2025-09-27	Retro Bits 2025-09-27			Kaitei Daisensou	In the Hunt	In The Hunt	{"Irem Classics"}	1993	41814	{Shooter}	
-gotm	2025-10-01	Omakase October	Clock Tower	Clock Tower	Clock Tower 2		Clock Tower	{Playstation}	1996	19465	{Action}	3.0
-gotm	2025-10-01	Omakase October	ChoroQ		Choro Q HG 4			{PS2}	2003	23889	{"Racing RPG"}	20.0
-gotm	2025-10-01	Omakase October	Super Castlevania IV	Super Castlevania IV	Akumajou Dracula		Super Castlevania 4	{"Super Nintendo"}	1991	2173	{Platform}	4.0
-rpg	2025-10-01	GotQ #12	Radiata Stories		Radiata Stories		Radiata Stories	{"Playstation 2"}	2005	22594	{"Role playing games"}	
-retro	2025-10-04	Retro Bits 2025-10-04	Low G Man: The Low Gravity Man					{NES}	1990	1399	{Action-Platformer}	2.0
-retro	2025-10-11	Retro Bits 2025-10-11	Street Racer	Street Racer	Street Racer		Street Racer	{"Super Nintendo"}	1994	2247	{Racing," Driving"}	
-retro	2025-10-18	Retro Bits 2025-10-18			Juuouki	Altered Beast	Altered Beast	{"Sega Classics"}	1988	39992	{"Beat'em Up"}	
-retro	2025-10-25	Retro Bits 2025-10-25	Disney's Darkwing Duck					{NES}	1992	71344	{Platformer}	1.0
-gotm	2025-11-01	Never Nominated November 2025	Adventures of Lolo	Adventures of Lolo			Adventures Of Lolo	{NES}	1989	1311	{Puzzle}	
-gotm	2025-11-01	Never Nominated November 2025	The Lord of the Rings: The Two Towers	The Lord of the Rings: The Two Towers			Lord Of The Rings The Two Towers	{Gamecube}	2002	4810	{Adventure}	
-gotm	2025-11-01	Never Nominated November 2025	Neo Turf Masters		Big Tournament Golf	Neo Turf Masters	Neo Turf Masters	{Neo-Geo}	1996	37651	{"Sports / Golf"}	
-retro	2025-11-01	Retro Bits 2025-11-01	Clay Fighter 63 1/3	Clay Fighter 63 1/3			Clay Fighter 63 1/3	{"Nintendo 64"}	1997	5522	{"Fighting / Versus"}	
-retro	2025-11-08	Retro Bits 2025-11-08	Vanark		Astro Trooper Vanark			{PS1}	1999	20518	{"Combat Flight Sim"}	2.0
-retro	2025-11-15	Retro Bits 2025-11-15	Mighty Morphin Power Rangers	Power Rangers	Mighty Morphin Power Rangers		Mighty Morphin Power Rangers	{"Super Nintendo"}	1994	2251	{"Beat'em Up"}	
-retro	2025-11-22	Retro Bits 2025-11-22	Blue's Journey		Raguy		Blue's Journey	{Neo-Geo}	1991	37569	{Platform}	
-retro	2025-11-29	Retro Bits 2025-11-29				Seirei Senshi Spriggan	Seirei Senshi Spriggan	{"PC Engine CD-Rom"}	1991	106853	{"Shoot'em Up"}	
-gotm	2025-12-01	Wish List December 2025	Final Fantasy III		Final Fantasy VI		Final Fantasy 6	{"Super Nintendo"}	1994	2146	{"Role Playing Game"}	
-gotm	2025-12-01	Wish List December 2025	Sword of Mana		Shinyaku Seiken Densetsu			{GBA}	2003	3768	{ARPG}	17.0
-gotm	2025-12-01	Wish List December 2025	Spider-Man	Spider-Man	Spider-Man		Spider-man	{Playstation}	2000	19358	{Action}	
-retro	2025-12-06	Retro Bits 2025-12-06	Space Shuttle Project				Space Shuttle Project	{NES}	1991	1737	{Simulation}	0.0
-retro	2025-12-13	Retro Bits 2025-12-13				Ghostlop	Ghostlop	{Neo-Geo}	1996	37582	{Puzzle}	
-retro	2025-12-20	Retro Bits 2025-12-20				Valis IV	Valis 4	{"PC Engine CD-Rom"}	1991	14584	{Platform}	
-retro	2025-12-27	Retro Bits 2025-12-27	Power Strike	Power Strike	Aleste		Power Strike	{"Master System"}	1988	835	{"Shoot'em Up / Vertical"}	
-rpg	2026-01-01	GotQ #13				Breath of Fire III		{PS1," PSP"}	1997	19306	{RPG}	41.0
-retro	2026-01-03	Retro Bits 2026-01-03	Toki					{Arcade}	1989	43656	{Platform,"Shooter, scrolling"}	
-retro	2026-01-10	Retro Bits 2026-01-10	Kid Dracula		Akumajou Special: Boku Dracula-kun			{"Game Boy"}	1993	3183	{Platform}	2.0
-retro	2026-01-17	Retro Bits 2026-01-17				Golden Axe II	Golden Axe 2	{Megadrive}	1991	88	{"Beat'em Up"}	
-retro	2026-01-24	Retro Bits 2026-01-24	Ghost Pilots			Ghost Pilots	Ghost Pilots	{Neo-Geo}	1991	37584	{"Shoot'em Up / Vertical"}	
-retro	2026-01-31	Retro Bits 2026-01-31	Metroid Prime Pinball					{NDS}	2005	6156	{Pinball}	2.0
-gotm	2026-02-01	FebZuary 2026	The Legend of Zelda		Zelda no Densetsu			{NES}	1986	1250	{"Action Adventure"}	8.0
-gotm	2026-02-01	FebZuary 2026	Metal Gear Solid 2 : Sons of Liberty	Metal Gear Solid 2 : Sons of Liberty	Metal Gear Solid 2 : Sons of Liberty		Metal Gear Solid 2 - Sons Of Liberty	{"Playstation 2"}	2001	21895	{Adventure}	14.0
-gotm	2026-02-01	FebZuary 2026	Mega Man Zero		Rockman Zero			{GBA}	2002	3856	{"Action Platformer"}	4.0
-retro	2026-02-07	Retro Bits 2026-02-07	Star Fox 2					{SNES}	2017	136591	{Action}	1.0
-retro	2026-02-14	Retro Bits 2026-02-14	Two Crude			Crude Buster	Crude Buster	{"Data East Classics"}	1990	40477	{"Beat'em Up"}	
-retro	2026-02-21	Retro Bits 2026-02-21				Chex Quest	Chex Quest	{"PC Dos"}	1996	140548	{"Shooter / FPV"}	0.0
-retro	2026-02-28	Retro Bits 2026-02-28			Go Go Ackman			{SFC}	1994	2563	{"Action Platformer"}	2.0
-gotm	2026-03-01	Mind over Matter March 2026				Donkey Kong		{"Game Boy"}	1994	3088	{Puzzle}	6.0
-gotm	2026-03-01	Mind over Matter March 2026			Fire Emblem: Kakusei	Fire Emblem: Awakening	Fire Emblem - Awakening	{"Nintendo 3DS"}	2012	10996	{"Role playing games"}	30.0
-gotm	2026-03-01	Mind over Matter March 2026				ICO		{PS2}	2001	21945	{Action-Adventure}	7.0
-retro	2026-03-07	Retro Bits 2026-03-07				DonPachi	Donpachi	{Cave}	1995	37327	{"Shoot'em Up / Vertical"}	0.0
-retro	2026-03-14	Retro Bits 2026-03-14				Rollergames	Rollergames	{NES}	1990	1793	{Sports}	
-retro	2026-03-21	Retro Bits 2026-03-21	Jumping Flash! 2	Jumping Flash! 2	Jumping Flash! 2 : Aloha Danshaku Ooyowari no Maki		Jumping Flash! 2 - Big Trouble In Little Muu	{Playstation}	1996	103371	{Platform}	1.0
-retro	2026-03-28	Retro Bits 2026-03-28				NAM-1975	Nam-1975	{Neo-Geo}	1990	13892	{Shooter}	
-gotm	2026-04-01	Aurora April	Star Ocean: Blue Sphere					{GBC}	2001	37198	{RPG}	19.0
-gotm	2026-04-01	Aurora April	Golden Sun: The Lost Age		Ougon no Taiyou: Ushinawareshi Toki			{GBA}	2002	3761	{RPG}	32.0
-gotm	2026-04-01	Aurora April	Lunar : The Silver Star		Lunar: The Silver Star		Lunar - The Silver Star	{Mega-CD}	1992	12741	{"Role Playing Game"}	
-rpg	2026-04-01	GotQ #14			Racing Lagoon			{PS1}	1999	117305	{"Racing RPG"}	33.0
-retro	2026-04-04	Retro Bits 2026-04-04					X-men - Mojo World	{"Master System"}	1996	18545	{Platform}	
-retro	2026-04-11	Retro Bits 2026-04-11	Final Fight 2	Final Fight 2	Final Fight 2		Final Fight 2	{"Super Nintendo"}	1993	2386	{"Beat'em Up"}	
-retro	2026-04-18	Retro Bits 2026-04-18	Konami Krazy Racers	Konami Krazy Racers	Konami Wai Wai Racing Advance		Konami Krazy Racers	{"Game Boy Advance"}	2001	4165	{Action}	
-retro	2026-04-25	Retro Bits 2026-04-25	Dynowarz : Destruction of Spondylus				Dynowarz - The Destruction Of Spondylus	{NES}	1990	1887	{Platform}	
-gotm	2026-05-01	Mobile May 2026	Castlevania: Dawn of Sorrow		Akumajou Dracula: Sougetsu no Juujika			{DS}	2005	5809	{Metroidvania}	10.0
-gotm	2026-05-01	Mobile May 2026	Castlevania: Circle of the Moon	Castlevania	Akumajou Dracula: Circle of the Moon			{GBA}	2001	3780	{Metroidvania}	9.0
-gotm	2026-05-01	Mobile May 2026	Wario Land: Super Mario Land 3		Super Mario Land 3: Wario Land			{GB}	1994	2980	{Platformer}	4.0
-retro	2026-05-02	Retro Bits 2026-05-02				DoDonPachi	Dodonpachi	{Cave}	1997	37320	{"Shoot'em Up / Vertical"}	0.0
-retro	2026-05-09	Retro Bits 2026-05-09				Swordbird Song : The Iron Owl Tower	Swordbird Song - The Iron Owl Tower	{"Game Boy"}	2022	493190	{"Role Playing Game"}	
-retro	2026-05-16	Retro Bits 2026-05-16	Panic!		Switch		Panic!	{Mega-CD}	1993	12793	{Adventure}	
-retro	2026-05-23	Retro Bits 2026-05-23				R-Type	R-type	{"Irem Classics"}	1987	42841	{"Shoot'em Up / Horizontal"}	
-retro	2026-05-30	Retro Bits 2026-05-30	Beyblade	Beyblade	Bakuten Shoot Beyblade : Bay Battle Tournament		Beyblade	{Playstation}	2001	19583	{Fighting}	
-gotm	2026-06-01	Doomed June 2026	The Legend of Zelda: The Wind Waker		Zelda no Densetsu: Kaze no Takuto			{Gamecube," WiiU"}	2002	4745	{"Action Adventure"}	29.0
-gotm	2026-06-01	Doomed June 2026	Sonic Adventure					{Dreamcast," GC"}	1998	13489	{Platformer}	9.0
-gotm	2026-06-01	Doomed June 2026	Panzer Dragoon	Panzer Dragoon	Panzer Dragoon		Panzer Dragoon	{Saturn}	1995	13096	{"Shooter / TPV"}	
-retro	2026-06-06	Retro Bits 2026-06-06	Monsters (Probably) Stole My Princess					{PSP}	2010	142920	{"2D Platformer"}	0.0
-retro	2026-06-13	Retro Bits 2026-06-13				Pocket Fighter	Super Gem Fighter Mini Mix	{PS1," Arcade"}	1997	19943	{Fighting}	1.0
-retro	2026-06-20	Retro Bits 2026-06-20	Wiz'n'Liz	Wiz'n'Liz : The Frantic Wabbit Wescue			Wiz 'n' Liz - The Frantic Wabbit Wescue	{Megadrive}	1993	282	{Platform}	
-retro	2026-06-27	Retro Bits 2026-06-27	SOS		Septentrion		Sos	{"Super Nintendo"}	1993	18978	{Adventure}	
-gotm	2026-07-01	Just One July 2026		Rapid Reload	Gunner's Heaven			{PS1}	1995	19830	{"Run 'n Gun"}	2.0
-gotm	2026-07-01	Just One July 2026	Jeanne d'Arc					{PSP}	2006	27992	{TRPG}	32.0
-gotm	2026-07-01	Just One July 2026	Blast Corps	Blast Corps	Blast Dozer		Blast Corps	{"Nintendo 64"}	1997	5523	{Racing," Driving"}	
-rpg	2026-07-01	GotQ 15	Pokémon Diamond Version	Pokémon Diamond Version	Pocket Monsters - Diamond		Pokémon - Diamond Version	{"Nintendo DS"}	2006	86737	{"Role Playing Game"}	41.0
-retro	2026-07-04	Retro Bits 2026-07-04	Night Warriors : Darkstalkers' Revenge	Night Warriors : Darkstalkers' Revenge	Vampire Hunter : Darkstalkers' Revenge		Night Warriors - Darkstalkers' Revenge	{Saturn}	1996	13332	{"Fighting / Versus"}	
-retro	2026-07-11	Retro Bits 2026-07-11	Columns	Columns	Columns		Columns	{Megadrive}	1990	264	{"Puzzle / Fall"}	
-retro	2026-07-18	Retro Bits 2026-07-18	D	D	D no Shokutaku : Complete Graphics		D	{Playstation}	1995	19415	{Adventure}	
-retro	2026-07-25	Retro Bits 2026-07-25	Ecco Jr.				Ecco Jr.	{Megadrive}	1995	339	{Adventure}	
-gotm	2026-08-01	Adaptation August 2026	The Simpsons : Hit & Run	The Simpsons : Hit & Run			Simpsons - Hit And Run, The	{"Playstation 2"}	2003	22052	{Racing,Driving}	
-gotm	2026-08-01	Adaptation August 2026				Goldeneye 007		{N64}	1997	5397	{FPS}	9.0
-gotm	2026-08-01	Adaptation August 2026				Aladdin		{Genesis/MD}	1993	8	{Platformer}	2.0
-retro	2026-08-01	Retro Bits 2026-08-01				Twinbee	Twinbee	{"Konami Classics"}	1985	43798	{"Shoot'em Up / Vertical"}	
-retro	2026-08-08	Retro Bits 2026-08-08	M.C. Kids	McDonaldland			McDonaldland	{NES}	1992	1590	{Platform}	
-retro	2026-08-15	Retro Bits 2026-08-15	Alien Versus Predator	Alien Versus Predator	Aliens vs. Predator		Alien Versus Predator	{"Super Nintendo"}	1993	2308	{"Beat'em Up"}	
-retro	2026-08-22	Retro Bits 2026-08-22				DoDonPachi II - Bee Storm	Dodonpachi 2 - Bee Storm	{Cave}	2001	40852	{"Shoot'em Up / Vertical"}	
-retro	2026-08-29	Retro Bits 2026-08-29		Megaman : Battle & Chase	Rockman : Battle & Chase		Mega Man Battle And Chase	{Playstation}	1997	20206	{Racing,Driving}	
-gotm	2026-09-01	Sleptember 2026	The Misadventures of Tron Bonne		Tron ni Kobun			{PS1}	1999	20207	{Action-Adventure}	7.0
-gotm	2026-09-01	Sleptember 2026	Shadow Hearts	Shadow Hearts	Shadow Hearts		Shadow Hearts	{"Playstation 2"}	2002	22123	{"Role Playing Game"}	25.0
-gotm	2026-09-01	Sleptember 2026				Shadowrun		{Genesis/MD}	1994	197	{ARPG}	18.0
-retro	2026-09-05	Retro Bits 2026-09-05				Jack in the Dark	Jack In The Dark	{"PC Dos"}	1993	156901	{Adventure}	
-retro	2026-09-12	Retro Bits 2026-09-12	Time Gal	Time Gal	Time Gal		Time Gal	{Mega-CD}	1992	12759	{Adventure}	
-retro	2026-09-19	Retro Bits 2026-09-19	Vice: Project Doom		Gun-Dec			{NES}	1991	1630	{Action}	1.0
-retro	2026-09-26	Retro Bits 2026-09-26	Banjo-Pilot	Banjo-Pilot			Banjo Pilot	{"Game Boy Advance"}	2005	4100	{Racing,Driving}	
-gotm	2026-10-01	Spooktober 2026	Hotel Dusk: Room 215		Wish Room: Tenshi No Kioku			{DS}	2007	5833	{"Point 'n Click"}	16.0
-gotm	2026-10-01	Spooktober 2026	Castlevania		Akumajou Dracula			{NES," GBA"}	1986	1268	{Action-Platformer}	3.0
-gotm	2026-10-01	Spooktober 2026	The Legend of Zelda: Majora's Mask					{"Nintendo 64"}	2000	5394	{Action-adventure}	20.0
-rpg	2026-10-01	GotQ 16				Xenogears		{PS1}	1998	19298	{RPG}	57.0
-retro	2026-10-03	Retro Bits 2026-10-03	Beyblade : VForce	BeyBlade VForce : Super Tournament Battle	Bakuten Shoot Beyblade 2002 : Nettou! Magne Tag Battle!		BeyBlade VForce - Super Tournament Battle	{Gamecube}	2002	5010	{Fighting}	
-retro	2026-10-10	Retro Bits 2026-10-10				Wild West C.O.W.-Boys of Moo Mesa	Wild West C.O.W.-Boys of Moo Mesa	{"Konami Classics"}	1992	78969	{Platform}	
-retro	2026-10-17	Retro Bits 2026-10-17	Gungrave	Gungrave	Gungrave		Gungrave	{"Playstation 2"}	2002	22636	{"Beat'em Up"}	
-retro	2026-10-24	Retro Bits 2026-10-24	The Flintstones : The Rescue of Dino & Hoppy	The Flintstones : The Rescue of Dino & Hoppy	The Flintstones : The Rescue of Dino & Hoppy		Flintstones - The Rescue Of Dino And Hoppy, The	{NES}	1991	1512	{Platform}	
-retro	2026-10-31	Retro Bits 2026-10-31				Magician Lord	Magician Lord	{Neo-Geo}	1990	37602	{"Platform / Shooter Scrolling"}	
-gotm	2026-11-01	Novemb-her 2026	Shantae					{GBC}	2002	36998	{Platform}	9.0
-gotm	2026-11-01	Novemb-her 2026	Tomb Raider		Tomb Raiders			{PSX}	1996	19268	{Action-Adventure}	15.0
-gotm	2026-11-01	Novemb-her 2026	Super Mario Bros. 2	Super Mario Bros. 2	Super Mario USA		Super Mario Bros. 2	{NES}	1988	1248	{Platform}	3.0
+gotm	2020-08-01	No theme				Chrono Trigger		{"Super Nintendo"}	1995	2143	{JRPG}	23.0	
+gotm	2020-08-01	No theme				Super Mario 64		{"Nintendo 64"}	1996	5396	{"3D Platformer"}	12.0	
+gotm	2020-08-01	No theme	Advanced Wars 2: Black Hole Rising					{"Nintendo Gameboy Advance"}	2001	3773	{"Turn-Based Strategy"}	27.0	
+gotm	2020-09-01	No theme				Policenauts		{PlayStation}	1994	19887	{"Visual Novel"}	11.0	
+gotm	2020-09-01	No theme				Wild Arms		{PlayStation}	1996	19330	{RPG}	29.0	
+gotm	2020-09-01	No theme	The Legend of Zelda: Oracle of Seasons		Zelda no Densetsu - Fushigi no Kinomi - Daichi no Shou			{"Game Boy Color"}	2001	82379	{Action-adventure}	15.0	
+gotm	2020-10-01	Spooky	Castlevania: Aria of Sorrow					{"Game Boy Advance"}	2003	3776	{Metroidvania}	7.0	
+gotm	2020-10-01	Spooky				Parasite Eve		{PlayStation}	1998	19308	{"Action RPG"}	9.0	
+gotm	2020-10-01	Spooky			Clock Tower			{SNES}	1995	2197	{"Point-and-click adventure"}	2.0	
+gotm	2020-11-01	Female Protagonist				Metroid Fusion		{GBA}	2002	3767	{Metroidvania}	5.0	
+gotm	2020-11-01	Female Protagonist	Donkey Kong Country 3: Dixie Kong's Double Trouble		Super Donkey Kong 3: Nazo no Kremis-tou			{SNES}	1996	2181	{Platformer}	5.0	
+gotm	2020-11-01	Female Protagonist	Streets of Rage		Bare Knuckle: Ikari no Tekken			{"Mega Drive"}	1991	7	{"Beat 'em up"}	1.0	
+goty	2020-12-01	GotY 2020	Donkey Kong Country 3: Dixie Kong's Double Trouble		Super Donkey Kong 3: Nazo no Kremis-tou			{SNES}	1996	2181	{Platformer}	5.0	
+gotm	2021-01-01	Critically Terrible	Silver Surfer					{NES}	1990	1546	{"Scrolling Shooter"}	1.0	
+gotm	2021-01-01	Critically Terrible	Earthworm Jim 3D					{N64}	1999	5497	{Platformer}	9.0	
+gotm	2021-01-01	Critically Terrible	Spongebob Squarepants - Revenge of the Flying Dutchman					{GBA}	2002	4315	{Platformer}	5.0	
+gotm	2021-02-01	Love Story / Romance	Super Mario World		Super Mario World: Super Mario Bros. 4			{SNES}	1990	2144	{Platformer}	5.0	
+gotm	2021-02-01	Love Story / Romance				Final Fantasy VIII		{PS1}	1999	19253	{RPG}	41.0	
+gotm	2021-02-01	Love Story / Romance	Shin Megami Tensei: Persona 3 Portable		Persona 3 portable			{PSP}	2009	27886	{Role-Playing}	66.0	
+gotm	2021-03-01	New Life	Harvest Moon		Bokujou Monogatari			{SNES}	1997	38622	{Simulation}	25.0	
+gotm	2021-03-01	New Life				ActRaiser		{SNES}	1991	2212	{"Platformer/City Sim"}	5.0	
+gotm	2021-03-01	New Life				Stardew Valley		{Android}	2016	341554	{Simulation}	53.0	
+gotm	2021-04-01	Dinosaurs				Diddy Kong Racing		{N64}	1997	5409	{Racing}	14.0	
+gotm	2021-04-01	Dinosaurs				Dino Crisis 2		{PS1}	2000	19291	{Action-Adventure}	6.0	
+gotm	2021-04-01	Dinosaurs	Super Mario World 2: Yoshi's Island		Super Mario: Yoshi Island			{SNES}	1995	2163	{Platformer}	8.0	
+gotm	2021-05-01	Romhack	Super Mario Bros. 3Mix					{NES}	1988	84140383838	{Platformer}	10.0	
+gotm	2021-05-01	Romhack	The Legend of Zelda: The Missing Link					{N64}	1998		{Action-Adventure}	3.0	
+gotm	2021-05-01	Romhack	Pokémon Unbound					{GBA}	2004	8008135	{RPG}	20.0	
+gotm	2021-06-01	Fan Translation	Dr. Slump					{PS1}	1999	130197	{Action-Adventure}	9.0	
+gotm	2021-06-01	Fan Translation			Mother 3			{GBA}	2006	3774	{RPG}	27.0	
+gotm	2021-06-01	Fan Translation			Sweet Home			{NES}	1989	1993	{RPG}	8.0	
+gotm	2021-07-01	Rockin' Soundtracks	Parappa the Rapper	Parappa the Rapper: The Hip Hop Hero				{PS1}	1996	19798	{"Music Rhythm"}	2.0	
+gotm	2021-07-01	Rockin' Soundtracks				Sonic the Hedgehog 2		{Genesis}	1992	3	{Platformer}	3.0	
+gotm	2021-07-01	Rockin' Soundtracks	Jet Grind Radio	Jet Set Radio				{Dreamcast}	2000	13498	{"3D Action Platformer"}	7.0	
+gotm	2021-08-01	Aquatic Adventures				Pirates! Gold		{Genesis/Megadrive}	1993	753	{ARPG}	20.0	
+gotm	2021-08-01	Aquatic Adventures				Legend of the River King GB		{GBC}	1997	37106	{Fishing/RPG}	6.0	
+gotm	2021-08-01	Aquatic Adventures				Dive Alert		{NGPC}	2000	47031	{RPG}	6.0	
+gotm	2021-09-01	Spin-off September	Pokémon Mystery Dungeon: Red Rescue Team		Pokémon Fushigi no Dungeon			{GBA}	2005	84394	{Roguelite}	20.0	
+gotm	2021-09-01	Spin-off September	Mega Man X		Rockman X			{SNES}	1993	2159	{Platformer}	4.0	
+gotm	2021-09-01	Spin-off September	Final Fantasy Tactics					{PS1}	1997	19301	{SRPG}	40.0	
+gotm	2021-10-01	Demonic October	Gargoyle's Quest		Red Arremer: Makaimura Gaiden			{GB}	1990	3029	{Platformer}	4.0	
+gotm	2021-10-01	Demonic October	DoomRPG					{Mobile}	2005	60051399	{RPG}	5.0	
+gotm	2021-10-01	Demonic October				Silent Hill		{PS1}	1999	19265	{"Survival Horror"}	7.0	
+gotm	2021-11-01	Vehicular Ventures	Star Fox 64	Lylat Wars				{N64}	1997	9255	{"Rail Shooter"}	2.0	
+gotm	2021-11-01	Vehicular Ventures				Metal Slug 3		{"Neo Geo"}	2000	13852	{"Run 'n Gun"}	2.0	
+gotm	2021-11-01	Vehicular Ventures			Front Mission			{SNES}	1995	2271	{SRPG}	22.0	
+gotm	2021-12-01	Ice, Ice, Baby			Star Ocean			{SNES/PSP}	1996	2233	{RPG}	21.0	
+gotm	2021-12-01	Ice, Ice, Baby	Paper Mario		Mario Story			{N64}	2000	5400	{RPG}	23.0	
+gotm	2021-12-01	Ice, Ice, Baby	Sonic & Knuckles + Sonic the Hedgehog 3				Sonic 3 & Knuckles	{Genesis/MD}	1994	1185	{Platformer}	5.0	
+goty	2021-12-01	GotY 2021	Super Mario World		Super Mario World: Super Mario Bros. 4			{SNES}	1990	2144	{Platformer}	5.0	
+gotm	2022-01-01	Resolutions	Brave Fencer Musashi		Brave Fencer Musashiden			{PS1}	1998	19598	{ARPG}	15.0	
+gotm	2022-01-01	Resolutions	Golden Sun					{GBA}	2001	3753	{RPG}	22.0	
+gotm	2022-01-01	Resolutions	Crusader of Centy	Soleil				{Genesis/MD}	1994	13	{"Action Adventure"}	8.0	
+gotm	2022-02-01	It Takes Two	The Legend of Zelda: The Minish Cap		Zelda no Densetsu: Fushigi no Boushi			{GBA}	2005	3751	{"Action Adventure"}	16.0	
+gotm	2022-02-01	It Takes Two				Gunstar Heroes		{Genesis/MD}	1993	89	{"Action Platformer"}	2.0	
+gotm	2022-02-01	It Takes Two	Kirby Super Star	Kirby's Fun Pak	Hoshi no Kirby Super Deluxe			{SNES/DS}	1996	2216	{Platformer}	4.0	
+gotm	2022-03-01	Mecha March	Snatcher					{"Sega CD/PS1"}	1988	12726	{"Graphic Adventure"}	8.0	
+gotm	2022-03-01	Mecha March				Rayman 2: The Great Escape		{PS1/N64}	1999	19346	{Platformer}	8.0	
+gotm	2022-03-01	Mecha March	Drill Dozer		Screw Breaker: Goushin DoriRureRo			{"Game Boy Advance"}	2005	4173	{Action/Platform}	5.0	
+retro	2022-03-26	Retro Bits 2022-03-26	Bomberman					{TG-16/PCE}	1990	59777	{puzzle}	2.0	
+gotm	2022-04-01	Chill April				OutRun		{Arcade}	1986	162	{Racing}	1.0	
+gotm	2022-04-01	Chill April			Choro Q 3			{PS1}	1998	20580	{Racing}	4.0	
+gotm	2022-04-01	Chill April	Phoenix Wright: Ace Attorney		Gyakuten Saiban - Yomigaeru Gyakuten			{DS}	2005	5772	{"Visual Novel"}	18.0	
+retro	2022-04-02	Retro Bits 2022-04-02	Pahalanx The Enforce Fighter A-144					{SNES," GBA"}	1992	2555	{"Shoot'em Up"}	2.0	
+retro	2022-04-09	Retro Bits 2022-04-09	Alien Storm					{Arcade/Genesis}	1990	106	{"Beat'em Up"}	1.0	
+retro	2022-04-16	Retro Bits 2022-04-16	The Last Blade					{"Neo Geo"}	1997	37599	{Fighting}	1.0	
+retro	2022-04-23	Retro Bits 2022-04-23	Night Striker					{Arcade/PS1}	1989	79131	{"Shoot'em Up"}	0.0	
+retro	2022-04-30	Retro Bits 2022-04-30	Rocket Knight Adventures					{"Sega Genesis/MD"}	1993		{Action-Platformer}	1.0	
+gotm	2022-05-01	Mini May	WarioWare, Inc.: Mega Microgame$!	WarioWare, Inc.: Minigame Mania	Made in Wario			{GBA}	2003	4007	{"Mini-Game Collection"}	2.0	
+gotm	2022-05-01	Mini May	Super Mario Land 2: 6 Golden Coins		Super Mario Land 2: 6 Tsu no Kinka			{GB}	1992	2964	{Platformer}	3.0	
+gotm	2022-05-01	Mini May			Custom Robo			{N64}	1999	5647	{ARPG}		
+retro	2022-05-07	Retro Bits 2022-05-07	Friday the 13th					{NES}	1993	1456	{"Survival Horror"}	1.0	
+retro	2022-05-14	Retro Bits 2022-05-14	Cannon Spike					{Arcade," Dreamcast"}	2000	13600	{"Top-Down Shooter"}	1.0	
+retro	2022-05-21	Retro Bits 2022-05-21	Sonic Advance					{GBA}	2001	3845	{Platformer}	2.0	
+retro	2022-05-28	Retro Bits 2022-05-28	Aero Fighters		Sonic Wings			{Arcade," SNES"}	1992	39947	{"Shoot'em Up"}	1.0	
+gotm	2022-06-01	Japan-Only June			Ganpuru: Gunman's Proof			{SFC}	1997	18951	{"Action Adventure"}	4.0	
+gotm	2022-06-01	Japan-Only June			Kaeru no Tame ni Kane wa Naru		For the Frog the Bell Tolls	{GB}	1992	68765	{ARPG}	6.0	
+gotm	2022-06-01	Japan-Only June			Pokémon Card GB2 - GR Dan Sanjou!		Pokémon TCG 2: The Invasion of Team GR!	{GBC}	2001	82594	{Card}	13.0	
+retro	2022-06-04	Retro Bits 2022-06-04	Solstice: The Quest for the Staff of Demnos					{NES}	1990	1301	{Puzzle/Adventure}	1.0	
+retro	2022-06-11	Retro Bits 2022-06-11	Super R.C. Pro Am					{"Game Boy"}	1991	3213	{Racing}	1.0	
+retro	2022-06-18	Retro Bits 2022-06-18	Crossed Swords					{"Neo Geo"," NGCD"}	1991	13924	{"Hack 'n Slash"}	2.0	
+retro	2022-06-25	Retro Bits 2022-06-25			SD Hero Soukessen: Taose! Aku no Gundam			{Famicom}	1991	71505	{"Action Platformer"}	1.0	
+gotm	2022-07-01	Defunct Developer			Tomato Adventure			{GBA}	2002	84858	{RPG}	12.0	
+gotm	2022-07-01	Defunct Developer		Terranigma	Tenchi Souzou			{SNES}	1995	2160	{ARPG}	16.0	
+gotm	2022-07-01	Defunct Developer	MediEvil		MediEvil: Yomigaetta Garomea no Yuusha			{PlayStation}	1998	19281	{Action-adventure}	6.0	
+retro	2022-07-02	Retro Bits 2022-07-02	Dead Moon					{TG-16/PCE}	1991	59792	{"Shoot'em Up"}	1.0	
+retro	2022-07-09	Retro Bits 2022-07-09	Alisia Dragoon					{"Sega Genesis/MD"}	1992	53	{"Action Platformer"}	2.0	
+retro	2022-07-16	Retro Bits 2022-07-16	Star Gladiator - Episode 1: Final Crusade					{Arcade," PS1"}	1996	43351	{Fighting}	0.0	
+retro	2022-07-23	Retro Bits 2022-07-23	Krazy Kreatures					{NES}	1990	18726	{Puzzle}	1.0	
+retro	2022-07-30	Retro Bits 2022-07-30	Bonk's Adventure					{TG-16/PCE}	1989	59780	{Platformer}	2.0	
+gotm	2022-08-01	Another Chance August	Nine Hours, Nine Persons, Nine Doors (999)					{"Nintendo DS"}	2009	5831	{"Visual Novel"}	9.0	
+gotm	2022-08-01	Another Chance August			Ihatovo Monogatari			{SNES}	1993	19080	{Adventure}	4.0	
+gotm	2022-08-01	Another Chance August	Klonoa: Door to Phantomile		Kaze no Klonoa: Door to Phantomile			{PS1}	1997	19468	{Platformer}	4.0	
+retro	2022-08-06	Retro Bits 2022-08-06	Cotton: Fantastic Night Dreams					{Arcade," TG-CD"}	1991	40689	{"Shoot'em Up"}	1.0	
+retro	2022-08-13	Retro Bits 2022-08-13	Mighty Morphin Power Rangers: The Fighting Edition					{"Super Nintendo"}	1995	2453	{Fighting}	0.0	
+retro	2022-08-20	Retro Bits 2022-08-20	Valis		Mugen Senshi Valis		Valis: The Fantasm Soldier	{"Sega Genesis/MD"}	1991	585	{"Action Platformer"}	1.0	
+retro	2022-08-27	Retro Bits 2022-08-27				Pu Li Ru La		{Arcade," PS1"," PS2"}	1991	42546	{"Beat'em Up"}	0.0	
+gotm	2022-09-01	Sword and Shield September	Ys Book 1 & 2		Ys 1 & 2			{TG-CD/PCE-CD}	1989	14489	{ARPG}	15.0	
+gotm	2022-09-01	Sword and Shield September	Castlevania: Symphony of the Night		Akumajo Dracula X: Gekka no Yasokyoku			{PS1," Saturn"," PSP"," Android"}	1997	19269	{Metroidvania}	9.0	
+gotm	2022-09-01	Sword and Shield September	The Legend of Zelda: Oracle of Ages		Zelda no Densetsu - Fushigi no Kinomi - Jikuu no Shou			{GBC}	2001	82377	{"Action Adventure"}	17.0	
+retro	2022-09-03	Retro Bits 2022-09-03	Magical Chase					{TG16/PCE," GBC"}	1991	59810	{"Shoot'em Up"}	1.0	
+retro	2022-09-10	Retro Bits 2022-09-10	Sonic CD					{"Sega CD"," Android"}	1993	12702	{Platformer}	2.0	
+retro	2022-09-17	Retro Bits 2022-09-17	Cadash					{Arcade," TG-16"}	1989	40426	{Action-Adventure}	1.0	
+retro	2022-09-24	Retro Bits 2022-09-24	Digimon: Rumble Arena					{PS1}	2001	19383	{"Platform Fighter"}	2.0	
+gotm	2022-10-01	Spectober	Avenging Spirit		Phantasm			{GB}	1992	3359	{Platformer}	1.0	
+gotm	2022-10-01	Spectober	Echo Night					{PS1}	1998	103475	{Adventure}	5.0	
+gotm	2022-10-01	Spectober	Luigi's Mansion		Luigi Mansion			{Gamecube," 3DS"}	2001	4751	{Action-Adventure}	7.0	
+retro	2022-10-01	Retro Bits 2022-10-01	Devil's Crush					{TG-16," Genesis"}	1990	78626	{Pinball}	2.0	
+retro	2022-10-08	Retro Bits 2022-10-08	Splatterhouse					{Arcade," TG-16"}	1988	78775	{"Beat'em Up"}	1.0	
+retro	2022-10-15	Retro Bits 2022-10-15	Castlevania II: Belmont's Revenge					{Gameboy," GBC"}	1991	3048	{Action-Platformer}	2.0	
+retro	2022-10-22	Retro Bits 2022-10-22	Haunting: Starring Polterguy					{Genesis/MD," PSP"}	1993	364	{Action}	2.0	
+retro	2022-10-29	Retro Bits 2022-10-29	Darkstalkers: The Night Warriors					{Arcade," PS1"," PS2"}	1994	44387	{Fighting}	1.0	
+gotm	2022-11-01	Nighttime November	Breath of Fire		Breath of Fire: Ryuu no Senshi			{SNES}	1993	2217	{RPG}	28.0	
+gotm	2022-11-01	Nighttime November	Survival Kids	Stranded Kids	Survival Kids: Kotou no Boukensha			{GBC}	1999	37003	{Survival}	5.0	
+gotm	2022-11-01	Nighttime November				Wario Land 3		{"Game Boy Color"}	2000	37229	{Platform}	11.0	
+retro	2022-11-05	Retro Bits 2022-11-05	Hagane The Final Conflict					{SNES}	1994	2283	{Action-Platformer}	1.0	
+retro	2022-11-12	Retro Bits 2022-11-12	Metal Slug: 1st Mission					{NGPC," Switch"," PC"}	1999	47040	{"Run'n Gun"}	1.0	
+retro	2022-11-19	Retro Bits 2022-11-19	Blazing Star					{"Neo Geo"}	1998	13893	{"Shoot'em Up"}	1.0	
+retro	2022-11-26	Retro Bits 2022-11-26			Cocoron			{Famicom}	1991	65457	{Action-Platformer}	1.0	
+gotm	2022-12-01	Christmas List				Enduro		{"Atari 2600"," GBA"," Android"}	1983	37728	{Racing}	0.0	
+gotm	2022-12-01	Christmas List	Banjo-Kazooie		Banjo to Kazooie no Daibouken			{N64}	1998	5405	{Platformer}	11.0	
+gotm	2022-12-01	Christmas List	Klonoa: Empire of Dreams		Kaze no Klonoa: Yumemiru Teikoku			{GBA}	2001	4000	{Platformer}	6.0	
+goty	2022-12-01	GotY 2022	Golden Sun					{GBA}	2001	3753	{RPG}	22.0	
+gotwoty	2022-12-01	GotWotY 2022	Bomberman					{TG-16/PCE}	1990	59777	{puzzle}	2.0	
+goty	2022-12-01	GotY 2022	Snatcher					{"Sega CD/PS1"}	1988	12726	{"Graphic Adventure"}	8.0	
+goty	2022-12-01	GotY 2022	Castlevania: Symphony of the Night		Akumajo Dracula X: Gekka no Yasokyoku			{PS1," Saturn"," PSP"," Android"}	1997	19269	{Metroidvania}	9.0	
+goty	2022-12-01	GotY 2022	The Legend of Zelda: The Minish Cap		Zelda no Densetsu: Fushigi no Boushi			{GBA}	2005	3751	{"Action Adventure"}	16.0	
+retro	2022-12-03	Retro Bits 2022-12-03	Snow Bros					{Arcade," NES"," GB"}	1990	43162	{Action}	1.0	
+retro	2022-12-10	Retro Bits 2022-12-10	Elf Bowling					{PC," GBA"," DS"}	1998	83555	{Sports}	5.0	
+retro	2022-12-17	Retro Bits 2022-12-17	Santa Claus Junior					{"Game Boy Color"}	2001	36996	{Platformer}	1.0	
+retro	2022-12-24	Retro Bits 2022-12-24	Kickle Cubicle					{Arcade," NES"}	1998	1368	{Puzzle}	2.0	
+retro	2022-12-31	Retro Bits 2022-12-31	Unholy Night: The Darkness Hunter					{SNES}	2017	152233	{Fighting}	0.0	
+gotm	2023-01-01	New Year, New GotM	Mystical Ninja Starring Goemon		Ganbare Goemon: Neo Momoyama Bakufu no Odori			{N64}	1997	5526	{"Action Platformer"}	10.0	
+gotm	2023-01-01	New Year, New GotM	Beyond Oasis	The Story of Thor				{Genesis/MD}	1994	24	{ARPG}	6.0	
+gotm	2023-01-01	New Year, New GotM				Perfect Dark		{N64}	2000	5403	{"First-Person shooter"}	9.0	
+rpg	2023-01-01	RPGotQ 1	Persona 3					{PS2," PSP"}	2009	22044	{RPG}	66.0	
+retro	2023-01-07	Retro Bits 2023-01-07	Teenage Mutant Ninja Turtles: Fall of the Foot Clan					{"Game Boy"}	1990	3014	{Action-Platformer}	0.0	
+retro	2023-01-14	Retro Bits 2023-01-14	Shock Troopers					{"Neo Geo"}	1997	37639	{"Run'n Gun"}	1.0	
+retro	2023-01-21	Retro Bits 2023-01-21	Um Jammer Lammy					{PS1," Arcade"}	1999	20028	{Music-Rhythm}	2.0	
+retro	2023-01-28	Retro Bits 2023-01-28			SD the Great Battle: Aratanaru Chousen			{"Super Famicom"}	1990	64963	{Action}	1.0	
+gotm	2023-02-01	Futuristic February	Elemental Gimmick Gear		Elemental Gimmick Gear: E.G.G.			{DC}	1999	13747	{Action-Adventure}	14.0	
+gotm	2023-02-01	Futuristic February	Mega Man 2		Rockman 2: Dr. Wily no Nazo			{NES}	1988	1255	{Action-Platformer}	3.0	
+gotm	2023-02-01	Futuristic February				Metroid: Zero Mission		{GBA}	2004	3769	{Metroidvania}	5.0	
+retro	2023-02-04	Retro Bits 2023-02-04	Contra	Probotector		Gryzor		{Arcade," NES"}	1986	18624	{"Run'n Gun"}	1.0	
+retro	2023-02-11	Retro Bits 2023-02-11	Balloon Kid					{"Game Boy"}	1990	3321	{"Flying Platformer"}	1.0	
+retro	2023-02-18	Retro Bits 2023-02-18	Chocobo Racing					{Playstation}	1999	19700	{Racing}	1.0	
+retro	2023-02-25	Retro Bits 2023-02-25			Magical Taruruuto-Kun			{"Sega Game Gear"}	1991	65685	{"Shoot'em Up"}	1.0	
+gotm	2023-03-01	Multimedia March	World of Illusion Starring Mickey Mouse and Donald Duck		I Love Mickey & Donald: Fushigi na Magic Box			{Genesis/MD}	1992	46	{Platformer}	2.0	
+gotm	2023-03-01	Multimedia March				Dragon Ball: Advanced Adventure		{GBA}	2004	3784	{"Beat 'em Up"}	4.0	
+gotm	2023-03-01	Multimedia March			Choro Q Wonderful!			{PS1}	1999	20691	{"Racing RPG"}		
+retro	2023-03-04	Retro Bits 2023-03-04	Gaiaopolis					{Arcade}	1993	41324	{"AARPG/Beat'em Up"}	1.0	
+retro	2023-03-11	Retro Bits 2023-03-11	Spanky's Quest					{SNES}	1991	2586	{Action}	1.0	
+retro	2023-03-18	Retro Bits 2023-03-18	Space Channel 5					{"Sega Dreamcast"}	1999	13594	{Music/Rhythm}	1.0	
+retro	2023-03-25	Retro Bits 2023-03-25	Prehistoric Isle in 1930					{Arcade}	1989	42501	{"Shoot'em Up"}	5.0	
+gotm	2023-04-01	Ancient April				Teenage Mutant Ninja Turtles: Turtles in Time		{SNES," Arcade"}	1992	2183	{"Beat 'em Up"}	1.0	
+gotm	2023-04-01	Ancient April				Pokémon Conquest		{DS}	2012	5823	{TRPG}	14.0	
+gotm	2023-04-01	Ancient April	R4: Ridge Racer Type 4	Ridge Racer Type 4				{PS1}	1999	19537	{Racing}	2.0	
+retro	2023-04-01	Retro Bits 2023-04-01	Sonic Chaos					{"Master System"}	1993	775	{Platformer}	1.0	
+rpg	2023-04-01	RPGotQ 2	Pokémon Black and White					{"Nintendo DS"}	2010	5744	{RPG}	32.0	
+retro	2023-04-08	Retro Bits 2023-04-08	The Last Blade: Beyond the Destiny					{NGPC}	2000	47064	{Fighting}	5.0	
+retro	2023-04-15	Retro Bits 2023-04-15	Deadeus					{"Game boy"}	2019	368376	{Horror}	1.0	
+retro	2023-04-22	Retro Bits 2023-04-22	Mystic Riders					{Arcade}	1992	79052	{"Shoot'em Up"}	5.0	
+retro	2023-04-29	Retro Bits 2023-04-29	Inspector Gadget					{SNES}	1993	2482	{Platformer}	1.0	
+gotm	2023-05-01	Macbre May			Akumajou Dracula X: Chi no Rondo		Castlevania: Rondo of Blood	{TG-CD/PCE-CD," PSP"}	1993	14466	{Action-Platformer}	4.0	
+gotm	2023-05-01	Macbre May				Parasite Eve II		{PS1}	1999	19283	{"ARPG/Survival Horror"}	12.0	
+gotm	2023-05-01	Macbre May				Vagrant Story		{PS1}	2000	19278	{ARPG}	24.0	
+retro	2023-05-06	Retro Bits 2023-05-06	River City Ransom		Street Gangs			{NES}	1989	1329	{"Beat'em Up/ARPG"}	2.0	
+retro	2023-05-13	Retro Bits 2023-05-13	NARC					{Arcade," NES"}	1988	60805	{"Run'n Gun"}	0.0	
+retro	2023-05-20	Retro Bits 2023-05-20	REZ					{Dreamcast," PS2"}	2001	13577	{"Rail Shooter"}	2.0	
+retro	2023-05-27	Retro Bits 2023-05-27	Power Blade					{NES}	1990	1407	{Action-Platformer}	1.0	
+gotm	2023-06-01	Judge a Game by its Cover June	Astal		Kisuishou Densetsu Astal			{Saturn}	1995	13116	{Platformer}	1.0	
+gotm	2023-06-01	Judge a Game by its Cover June			Harmful Park			{PS1}	1997	104921	{"Shoot 'em Up"}	1.0	
+gotm	2023-06-01	Judge a Game by its Cover June	Sin & Punishment		Tsumi to Batsu: Hoshi no Keishousha			{N64}	2000	5461	{"Rail Shooter"}	2.0	
+retro	2023-06-03	Retro Bits 2023-06-03	Fatal Fury: First Contact					{NGPC," Switch"}	1999	47035	{Fighting}	0.0	
+retro	2023-06-10	Retro Bits 2023-06-10	Boogie Wings		The Great Ragtime Show			{Arcade}	1992	40333	{"Shoot'em Up"}	1.0	
+retro	2023-06-17	Retro Bits 2023-06-17	Disney's Goof Troop					{SNES}	1993	2210	{Action-Adventure}	2.0	
+retro	2023-06-24	Retro Bits 2023-06-24			Ghost Sweeper Mikami: Joreishi wa Nice Body			{"Super Nintendo"}	1993	88760	{Action-Platformer}	1.0	
+gotm	2023-07-01	Joyful July	Kirby's Adventure		Hoshi no Kirby: Yume no Izumi no Monogatari			{NES," GBA"}	1993	1279	{Platformer}	4.0	
+gotm	2023-07-01	Joyful July				Spyro the Dragon		{PS1}	1998	19288	{"3D Platformer"}	6.0	
+gotm	2023-07-01	Joyful July	Mario & Luigi: Superstar Saga		Mario & Luigi RPG			{GBA}	2003	3762	{RPG}	19.0	
+retro	2023-07-01	Retro Bits 2023-07-01	Psychic Force					{Arcade," PS1"}	1996	42534	{Fighting}	0.0	
+rpg	2023-07-01	RPGotQ 3	Valkyrie Profile					{PS1}	1999	19292	{JRPG}	31.0	
+retro	2023-07-08	Retro Bits 2023-07-08			Bulk Slash			{"Sega Saturn"}	1997	102130	{Action}	1.0	
+retro	2023-07-15	Retro Bits 2023-07-15	Kid Klown in Night Mayor World		Mickey Mouse III: Yume Fuusen			{NES}	1992	1754	{Platformer}	1.0	
+retro	2023-07-22	Retro Bits 2023-07-22	Twin Cobra II		Kyukyoku Tiger II			{Arcade," Saturn"}	1995	43532	{Shmup}	1.0	
+retro	2023-07-29	Retro Bits 2023-07-29	Blaster Master Boy	Blaster Master Jr.	Bomber King: Scenario 2			{"Game Boy"}	1991	3569	{Action}	1.0	
+gotm	2023-08-01	Ambitious August	Legend of the River King 2		Kawa no Nushi Tsuri 4			{"Game Boy Color"}	1999	37105	{Adventure," Roleplaying"}	8.0	
+gotm	2023-08-01	Ambitious August	Mario Tennis: Power Tour	Mario Power Tennis	Mario Tennis Advance			{GBA}	2005	3819	{"Sports RPG"}	8.0	
+gotm	2023-08-01	Ambitious August	Popful Mail					{SegaCD}	1994	12807	{Action}	9.0	
+retro	2023-08-05	Retro Bits 2023-08-05	Battle Arena Toshinden		Toushinden			{PS1," Saturn"}	1995	19551	{Fighting}	5.0	
+retro	2023-08-12	Retro Bits 2023-08-12				Cyber-Lip		{"Neo Geo"," NGCD"}	1991	13931	{"Run 'n Gun"}	1.0	
+retro	2023-08-19	Retro Bits 2023-08-19	Double Dare					{DOS," NES"," C64"}	1988	1927	{"Mini-Game Collection"}	0.0	
+retro	2023-08-26	Retro Bits 2023-08-26				The King of Fighters EX: Neo Blood		{GBA}	2002	4072	{Fighting}	0.0	
+gotm	2023-09-01	Standalone September	Bully	Canis Canem Edit				{"Playstation 2"," Wii"}	2006	128846	{Action-adventure}	15.0	
+gotm	2023-09-01	Standalone September	Mischief Makers		Yuke Yuke!! Trouble Makers			{N64}	1997	5488	{Platformer}	5.0	
+gotm	2023-09-01	Standalone September				Wild Guns		{SNES}	1994	2252	{"Shooting Gallery"}	1.0	
+retro	2023-09-02	Retro Bits 2023-09-02				Fantasy Zone		{Arcade," MS"," NES"," TG16"}	1986	41172	{"Scrolling Shooter"}	1.0	
+retro	2023-09-09	Retro Bits 2023-09-09	Kirby's Dream Land		Hoshi no Kirby			{"Game Boy"}	1992		{Platformer}	1.0	
+retro	2023-09-17	Retro Bits 2023-09-17	Gundam Battle Assault	Gundam Battle Assault			Gundam Battle Assault	{Playstation}	1998	19952	{Fight}		
+retro	2023-09-24	Retro Bits 2023-09-24			Bishoujo Senshi Sailor Moon		Bishoujo Senshi Sailor Moon	{Megadrive}	1994	273	{Action}		
+gotm	2023-10-01	Zombified October				DOOM	Doom	{"PC Dos"}	1993	106236	{"Shooter / 1st person"}	12.0	
+gotm	2023-10-01	Zombified October			Biohazard	Resident Evil	Resident Evil (1997)	{"PC Windows"}	1997	360172	{"Adventure / Survival Horror"}	7.0	
+gotm	2023-10-01	Zombified October	Fire Emblem : The Sacred Stones	Fire Emblem : The Sacred Stones	Fire Emblem : Seima no Kouseki		Fire Emblem - The Sacred Stones	{"Game Boy Advance"}	2004	3759	{"Tactical RPG"}	25.0	
+rpg	2023-10-01	RPGotQ 4	Final Fantasy : The 4 Heroes of Light	Final Fantasy : The 4 Heroes of Light	Hikari no 4 Senshi -Final Fantasy Gaiden-		Final Fantasy - The 4 Heroes Of Light	{"Nintendo DS"}	2009	5857	{"Role playing games"}	33.0	
+retro	2023-10-01	Retro Bits 2023-10-01			Magical Pop'n		Magical Pop'n	{"Super Nintendo"}	1995	19125	{Platform}		
+retro	2023-10-08	Retro Bits 2023-10-08				Nitro Ball	Nitro Ball	{"Data East Classics"}	1992	79141	{Shooter}		
+retro	2023-10-15	Retro Bits 2023-10-15	Ghost in the Shell	Ghost in the Shell	Koukaku Kidoutai : Ghost in the Shell		Ghost In The Shell	{Playstation}	1997	19336	{Action}		
+retro	2023-10-22	Retro Bits 2023-10-22	Sonic The Hedgehog	Sonic The Hedgehog	Sonic The Hedgehog	Sonic the Hedgehog	Sonic The Hedgehog	{Megadrive}	1991	5	{Platform}		
+retro	2023-10-29	Retro Bits 2023-10-29			Kowai Syasin Shinrei Syasin Kitan		Kowai Syasin Shinrei Syasin Kitan	{Playstation}	2002	195025	{Action}		
+gotm	2023-11-01	Neon Genesis Novemgelion			Armored Core 3 Portable		Armored Core 3 Portable	{PSP}	2009	28478	{"Shooter / Vehicle"," 3rd person"}		
+gotm	2023-11-01	Neon Genesis Novemgelion	Tail Concerto	Tail Concerto	Tail Concerto		Tail Concerto	{Playstation}	1998	19438	{Adventure}		
+gotm	2023-11-01	Neon Genesis Novemgelion	Cybernator	Cybernator	Juusou Kihei Valken		Assault Suits Valken	{"Super Nintendo MSU-1"}	1992	172356	{"Shoot'em Up"}	1.0	
+retro	2023-11-05	Retro Bits 2023-11-05			Neugier : Umi to Kaze no Kodou		Neugier - Umi To Kaze No Kodo	{"Super Nintendo"}	1993	19150	{"Role playing games"}		
+retro	2023-11-12	Retro Bits 2023-11-12	Digimon Racing	Digimon Racing		Digimon Racing	Digimon Racing	{"Game Boy Advance"}	2004	4002	{Fight}		
+retro	2023-11-18	Retro Bits 2023-11-18				Metal Slug - Super Vehicle-001	Metal Slug - Super Vehicle-001	{Neo-Geo}	1996	37604	{"Platform / Shooter Scrolling"}		
+retro	2023-11-25	Retro Bits 2023-11-25	Sonic the Hedgehog : Triple Trouble	Sonic the Hedgehog : Triple Trouble	Sonic & Tails 2		Sonic The Hedgehog - Triple Trouble	{"Game Gear"}	1994	12878	{Platform}		
+gotm	2023-12-01	Wish List December 2023	Mega Man Battle Network	Mega Man Battle Network	Battle Network Rockman EXE		Mega Man Battle Network	{"Game Boy Advance"}	2001	3907	{"Role playing games"}		
+gotm	2023-12-01	Wish List December 2023	Metal Gear Solid	Metal Gear Solid	Metal Gear Solid		Metal Gear Solid	{Playstation}	1998	19260	{Action}		
+gotm	2023-12-01	Wish List December 2023	Super Mario Bros. 3	Super Mario Bros. 3	Super Mario Bros. 3		Super Mario Bros. 3	{NES}	1988	1246	{Platform}		
+goty	2023-12-01	GotY 2023				Metroid: Zero Mission		{GBA}	2004	3769	{Metroidvania}	5.0	
+gotwoty	2023-12-01	GotWotY 2023	Deadeus					{"Game boy"}	2019	368376	{Horror}	1.0	
+goty	2023-12-01	GotY 2023	R4: Ridge Racer Type 4	Ridge Racer Type 4				{PS1}	1999	19537	{Racing}	2.0	
+goty	2023-12-01	GotY 2023			Harmful Park			{PS1}	1997	104921	{"Shoot 'em Up"}	1.0	
+goty	2023-12-01	GotY 2023				DOOM	Doom	{"PC Dos"}	1993	106236	{"Shooter / 1st person"}	12.0	
+goty	2023-12-01	GotY 2023	Metal Gear Solid	Metal Gear Solid	Metal Gear Solid		Metal Gear Solid	{Playstation}	1998	19260	{Action}		
+goty	2023-12-01	GotY 2023	Fire Emblem : The Sacred Stones	Fire Emblem : The Sacred Stones	Fire Emblem : Seima no Kouseki		Fire Emblem - The Sacred Stones	{"Game Boy Advance"}	2004	3759	{"Tactical RPG"}	25.0	
+retro	2023-12-02	Retro Bits 2023-12-02	FireStriker		Holy Striker		Firestriker	{"Super Nintendo"}	1993	18943	{Action}		
+retro	2023-12-09	Retro Bits 2023-12-09				Alien vs. Predator	Aliens Versus Predator	{"Capcom Play System 2"}	1994	37388	{"Beat'em Up"}		
+retro	2023-12-16	Retro Bits 2023-12-16				SNK Gals Fighters	Snk Gals Fighters	{"Neo-Geo Pocket Color"}	2000	47050	{Action}		
+retro	2023-12-23	Retro Bits 2023-12-23		Daze Before Christmas			Daze Before Christmas	{"Super Nintendo"}	1994	2583	{Platform}		
+retro	2023-12-30	Retro Bits 2023-12-30	Cruis'n USA	Cruis'n USA			Cruis'n Usa	{"Nintendo 64"}	1996	5537	{Race," Driving"}	1.0	
+gotm	2024-01-01	Japanuary			Medarot : Kabuto Version		Medarot - Kabuto Version	{"Game Boy"}	1997	69203	{"Role playing games"}		
+gotm	2024-01-01	Japanuary			Cave Noire		Cave Noire	{"Game Boy"}	1991	66209	{"Role playing games"}		
+gotm	2024-01-01	Japanuary			Densetsu no Stafy		Densetsu No Stafy	{"Game Boy Advance"}	2002	83420	{"Platform / Run Jump"}		
+rpg	2024-01-01	RPGotQ 5			Dragon Quest V : Tenkuu no Hanayome		Dragon Quest 5 - Tenkuu No Hanayome	{"Super Nintendo"}	1992	2172	{"Role playing games"}	31.0	
+goty	2024-01-01	GotY 2024	The Legend of Zelda: A Link to the Past		Zelda no Densetsu: Kamigami no Triforce			{SNES}	1991	2138	{"Action Adventure"}	15.0	
+goty	2024-01-01	GotY 2024	Advance Wars					{GBA}	2001	3782	{Strategy}	15.0	
+gotwoty	2024-01-01	GotWotY 2024	Cruis'n USA	Cruis'n USA			Cruis'n Usa	{"Nintendo 64"}	1996	5537	{Race," Driving"}	1.0	
+goty	2024-01-01	GotY 2024	Super Metroid	Super Metroid	Super Metroid		Super Metroid	{"Super Nintendo"}	1994	2147	{Adventure}	7.0	
+goty	2024-01-01	GotY 2024				Star Ocean: The Second Story		{PS1}	1999	19255	{RPG}	39.0	
+goty	2024-01-01	GotY 2024	Metroid Prime	Metroid Prime			Metroid Prime	{Gamecube}	2002	4767	{"Shooter / 1st person"}	15.0	
+goty	2024-01-01	GotY 2024	Yakuza	Yakuza	Ryuu ga Gotoku		Yakuza	{"Playstation 2"}	2005	21901	{Adventure}	14.0	
+goty	2024-01-01	GotY 2024	Ghost Trick: Phantom Detective		Ghost Trick			{DS}	2010	5884	{Puzzle}	12.0	
+goty	2024-01-01	GotY 2024	Katamari Damacy					{PS2}	2004	22736	{Puzzle}	6.0	
+retro	2024-01-06	Retro Bits 2024-01-06	Jumping Flash!	Jumping Flash!	Jumping Flash!		Jumping Flash	{Playstation}	1995	19934	{Platform}	1.0	
+retro	2024-01-13	Retro Bits 2024-01-13	Mega Man : Dr. Wily's Revenge		Rockman World	Mega Man : Dr. Wily's Revenge	Mega Man - Dr. Wily's Revenge	{"Game Boy"}	1991	3103	{Action}	2.0	
+retro	2024-01-20	Retro Bits 2024-01-20				Denjin Makai	Denjin Makai	{"Seibu Kaihatsu"}	1994	40894	{Fight}	1.0	
+retro	2024-01-27	Retro Bits 2024-01-27			Maerchen Adventure Cotton 100%		Marchen Adventure Cotton 100%	{"Super Nintendo"}	1994	2613	{"Shoot'em Up"}	1.0	
+gotm	2024-02-01	Follow Up February	Metroid Prime	Metroid Prime			Metroid Prime	{Gamecube}	2002	4767	{"Shooter / 1st person"}	15.0	
+gotm	2024-02-01	Follow Up February				Metal Slug 2 - Super Vehicle-001/II	Metal Slug 2 - Super Vehicle-001/ii	{Neo-Geo}	1998	37605	{"Platform / Shooter Scrolling"}	1.0	
+gotm	2024-02-01	Follow Up February			Hoshi no Kirby 2	Kirby's Dream Land 2	Kirby's Dream Land 2	{"Game Boy"}	1995	3023	{Action}	3.0	
+retro	2024-02-03	Retro Bits 2024-02-03	Top Gear Pocket	Top Gear Rally	Top Gear Pocket		Top Gear Pocket	{"Game Boy Color"}	1999	37219	{Sports}		
+retro	2024-02-10	Retro Bits 2024-02-10			Choujin Sentai Jetman		Choujin Sentai Jetman	{NES}	1991	18620	{"Platform / Fighter Scrolling"}		
+retro	2024-02-17	Retro Bits 2024-02-17	Golden Axe	Golden Axe	Golden Axe		Golden Axe	{Megadrive}	1989	28	{"Beat'em Up"}		
+retro	2024-02-24	Retro Bits 2024-02-24	Speed Punks	Speed Freaks			Speed Freaks	{Playstation}	1999	19722	{Race," Driving"}		
+gotm	2024-03-01	Multiple Ending March	Castlevania: Bloodlines	Castlevania: The New Generation	Akumajou Dracula - Vampire Killer			{Genesis/MD}	1994	40	{Action-Platformer}	3.0	
+gotm	2024-03-01	Multiple Ending March				Star Ocean: The Second Story		{PS1}	1999	19255	{RPG}	39.0	
+gotm	2024-03-01	Multiple Ending March	Cave Story	Cave Story			Cave Story	{Wii}	2010	9100	{Platform}		
+retro	2024-03-02	Retro Bits 2024-03-02			Kyatto Ninden Teyandee		Kyatto Ninden Teyandee	{NES}	1991	18727	{Platform}		
+retro	2024-03-09	Retro Bits 2024-03-09			Gunbird		Gunbird	{Psikyo}	1994	41573	{"Shoot'em up / Vertical"}		
+retro	2024-03-16	Retro Bits 2024-03-16	Nickelodeon Rugrats : Search for Reptar	Nickelodeon Rugrats : Search for Reptar			Rugrats - Search For Reptar	{Playstation}	1998	19378	{Adventure}	2.0	
+retro	2024-03-23	Retro Bits 2024-03-23	Batman : The Video Game	Batman : The Video Game	Batman		Batman - The Video Game	{NES}	1989	1287	{Platform}	1.0	
+retro	2024-03-30	Retro Bits 2024-03-30			Hajime no Ippo : The Fighting!		Hajime No Ippo - The Fighting!	{"Game Boy Advance"}	2002	83809	{Fight}	5.0	
+gotm	2024-04-01	Over Time April	The Legend of Zelda: Ocarina of Time		Zelda no Densetsu: Toki no Ocarina			{N64/3DS}	1999	5395	{"Action Adventure"}	27.0	
+gotm	2024-04-01	Over Time April	Way of the Samurai		Samurai Kanzenban			{PSP," PS2"}	2002	22452	{Action-Adventure}	4.0	
+gotm	2024-04-01	Over Time April				Live a Live		{SNES}	1994	2203	{RPG}	19.0	
+rpg	2024-04-01	RPGotQ 6	Rogue Galaxy	Rogue Galaxy	Rogue Galaxy		Rogue Galaxy	{"Playstation 2"}	2005	21955	{"Role playing games"}	39.0	
+retro	2024-04-06	Retro Bits 2024-04-06				Twinkle Star Sprites	Twinkle Star Sprites	{Neo-Geo}	1997	37652	{"Shoot'em up / Vertical"}	1.0	
+retro	2024-04-13	Retro Bits 2024-04-13				Pocket Tennis Color : Pocket Sports Series	Pocket Tennis Color - Pocket Sports Series	{"Neo-Geo Pocket Color"}	1999	87585	{"Sports / Tennis"}	30.0	
+retro	2024-04-20	Retro Bits 2024-04-20	Alex Kidd in Miracle World	Alex Kidd in Miracle World	Alex Kidd no Miracle World		Alex Kidd In Miracle World	{"Master System"}	1986	754	{Platform}	2.0	
+retro	2024-04-27	Retro Bits 2024-04-27				The Firemen	Firemen, The	{"Super Nintendo"}	1994	2622	{Action}	2.0	
+gotm	2024-05-01	Metamorphosis May	Legacy of Kain: Soul Reaver					{PS1," DC"," PC"}	1999	19290	{Action-Adventure}	12.0	
+gotm	2024-05-01	Metamorphosis May	Wario Land 4	Wario Land 4	Wario Land Advance : Youki no Otakara		Wario Land 4	{"Game Boy Advance"}	2001	3809	{Platform}	6.0	
+gotm	2024-05-01	Metamorphosis May	Illusion of Gaia	Illusion of Time	Gaia Gensouki			{SNES}	1993	2137	{RPG}	13.0	
+retro	2024-05-04	Retro Bits 2024-05-04			Phantasy Star Adventure		Phantasy Star Adventure	{"Game Gear"}	1992	12941	{Adventure}	1.0	
+retro	2024-05-11	Retro Bits 2024-05-11	The Ninja Warriors				Ninja Warriors, The	{"Taito Classics"}	1987	79137	{Fight}	47.0	
+retro	2024-05-18	Retro Bits 2024-05-18			Donald Duck no Mahou no Boushi		Donald Duck No Mahou No Boushi	{"Super Nintendo"}	1995	2442	{Platform}	1.0	
+retro	2024-05-25	Retro Bits 2024-05-25	Rollcage	Rollcage			Rollcage	{Playstation}	1999	19715	{Race," Driving"}	1.0	
+gotm	2024-06-01	Do Your Job June					Half-Life	{"PC Windows"}	1998	304202	{Shooter}	12.0	
+gotm	2024-06-01	Do Your Job June	Advance Wars					{GBA}	2001	3782	{Strategy}	15.0	
+gotm	2024-06-01	Do Your Job June	Metroid II : Return of Samus			Metroid II : Return of Samus	Metroid 2 - Return Of Samus	{"Game Boy"}	1991	2991	{Platform}	5.0	
+retro	2024-06-01	Retro Bits 2024-06-01	Power Stone	Power Stone	Power Stone		Power Stone	{Dreamcast}	1999	13520	{Fighting}	1.0	
+retro	2024-06-08	Retro Bits 2024-06-08	Gunstar Super Heroes	Gunstar Future Heroes	Gunstar Super Heroes		Gunstar Future Heroes	{"Game Boy Advance"}	2005	3941	{Puzzle}	2.0	
+retro	2024-06-15	Retro Bits 2024-06-15				Crush Roller	Crush Roller	{"Neo-Geo Pocket Color"}	1999	47027	{Action}	0.0	
+retro	2024-06-22	Retro Bits 2024-06-22		Syvalion	Syvalion		Syvalion	{"Super Nintendo"}	1992	59616	{"Shoot'em Up"}	0.0	
+retro	2024-06-29	Retro Bits 2024-06-29	Shatterhand	Shatterhand	Tokkyuu Shirei Solbrain		Shatterhand	{NES}	1991	1759	{Platform}	2.0	
+gotm	2024-07-01	Goodbye July	Crystalis		God Slayer: Haruka Tenkuu no Sonata			{NES," GBC"}	1990	1538	{ARPG}	9.0	
+gotm	2024-07-01	Goodbye July	Ghost Trick: Phantom Detective		Ghost Trick			{DS}	2010	5884	{Puzzle}	12.0	
+gotm	2024-07-01	Goodbye July	Beetle Adventure Racing!	Beetle Adventure Racing!	Beetle Adventure Racing		Beetle Adventure Racing!	{"Nintendo 64"}	1999	5477	{Racing," Driving"}	3.0	
+retro	2024-07-06	Retro Bits 2024-07-06	Digimon : Battle Spirit	Digimon : Battle Spirit			Digimon Battle Spirit	{"Game Boy Advance"}	2003	3945	{Fighting}	1.0	
+retro	2024-07-13	Retro Bits 2024-07-13	Atomic Punk	Dynablaster	Bomber Man		Dynablaster / Bomber Man	{"Irem Classics"}	1991	41069	{"Action / Labyrinth"}	2.0	
+retro	2024-07-20	Retro Bits 2024-07-20			Valis II		Valis 2	{"PC Engine CD-Rom"}	1989	103588	{Action}	1.0	
+retro	2024-07-27	Retro Bits 2024-07-27		Firebugs			Firebugs	{Playstation}	2002	20165	{Racing," Driving"}	1.0	
+gotm	2024-08-01	Take Aim August	Strife: Quest for the Sigil			Strife		{DOS," PC"," Switch"," Luna"}	1996	188679	{FPS," RPG"}	7.0	
+gotm	2024-08-01	Take Aim August	Devil May Cry	Devil May Cry	Devil May Cry		Devil May Cry	{"Playstation 2"}	2001	21914	{"Beat'em Up"}	6.0	
+gotm	2024-08-01	Take Aim August	Super Metroid	Super Metroid	Super Metroid		Super Metroid	{"Super Nintendo"}	1994	2147	{Adventure}	7.0	
+retro	2024-08-03	Retro Bits 2024-08-03				Capcom vs. SNK: Millennium Fight 2000	Capcom Vs. Snk - Millennium Fight 2000	{Naomi}	2000	46725	{Fighting}	0.0	
+retro	2024-08-10	Retro Bits 2024-08-10	Wendy: Every Witch Way			Wendy : Every Witch Way	Wendy - Every Witch Way	{"Game Boy Color"}	2001	37233	{Puzzle}	1.0	
+retro	2024-08-17	Retro Bits 2024-08-17	Super Bowling		Super Bowling		Super Bowling	{"Super Nintendo"}	1992	19207	{Sports}	0.0	
+retro	2024-08-24	Retro Bits 2024-08-24	The Last Blade 2		Bakumatsu Roman Dai Ni Maku: Gekka no Kenshi		Last Blade 2, The	{Neo-Geo}	1999	37600	{"Fighting / Versus"}	1.0	
+retro	2024-08-31	Retro Bits 2024-08-31	Sonic the Hedgehog	Sonic the Hedgehog			Sonic The Hedgehog	{"Master System"}	1991	755	{Platform}	1.0	
+gotm	2024-09-01	Serene September	Bust-a-Move			Puzzle Bobble	Puzzle Bobble	{Neo-Geo}	1994	37614	{Puzzle}	3.0	
+gotm	2024-09-01	Serene September	Wave Race 64		Wave Race 64: Kawasaki Jet Ski			{N64}	1996	5439	{Racing}	7.0	
+gotm	2024-09-01	Serene September	Katamari Damacy					{PS2}	2004	22736	{Puzzle}	6.0	
+retro	2024-09-07	Retro Bits 2024-09-07			Pepsiman		Pepsi Man	{Playstation}	1999	19682		2.0	
+retro	2024-09-14	Retro Bits 2024-09-14	Digimon Rumble Arena 2	Digimon Rumble Arena 2			Digimon - Rumble Arena 2	{"Playstation 2"}	2004	22345	{Fighting}	1.0	
+retro	2024-09-21	Retro Bits 2024-09-21	Smart Ball		Jerry Boy		Smart Ball	{"Super Nintendo"}	1991	106836	{Platform}	2.0	
+retro	2024-09-28	Retro Bits 2024-09-28				Eight Man	Eight Man	{Neo-Geo}	1991	37574	{"Beat'em Up"}	5.0	
+gotm	2024-10-01	Occult October	Fatal Frame		Project Zero			{PS2}	2001	21997	{"Survival Horror"}	8.0	
+gotm	2024-10-01	Occult October				Koudelka		{PS1}	1999	19257	{RPG}	12.0	
+gotm	2024-10-01	Occult October	The Legend of Zelda: A Link to the Past		Zelda no Densetsu: Kamigami no Triforce			{SNES}	1991	2138	{"Action Adventure"}	15.0	
+retro	2024-10-05	Retro Bits 2024-10-05	Woody Woodpecker Racing	Woody Woodpecker Racing	Woody Woodpecker no Go! Go! Racing		Woody Woodpecker Racing	{Playstation}	2000	20325	{Racing," Driving"}	1.0	
+retro	2024-10-12	Retro Bits 2024-10-12	Mega Man				Mega Man	{"Game Gear"}	1995	12868	{Platform}	1.0	
+retro	2024-10-19	Retro Bits 2024-10-19					Michael Jackson's Moonwalker	{"Sega Classics"}	1990	63190	{"Action / Labyrinth"}	1.0	
+retro	2024-10-26	Retro Bits 2024-10-26	Mansion of Hidden Souls	Yumemi Mystery Mansion	Yumemi Yakata no Monogatari		Yumemi Mystery Mansion	{Mega-CD}	1993	12762	{Adventure}	2.0	
+gotm	2024-11-01	Never Nominated November 2024	Ratchet & Clank	Ratchet & Clank	Ratchet & Clank		Ratchet And Clank	{"Playstation 2"}	2002	21947	{Platform}	12.0	
+gotm	2024-11-01	Never Nominated November 2024				1943: The Battle of Midway	1943 - The Battle Of Midway	{"Capcom Classics"}	1987	39875	{"Shoot'em Up / Vertical"}	1.0	
+gotm	2024-11-01	Never Nominated November 2024	Ape Escape	Ape Escape	Saru! Get You!		Ape Escape	{Playstation}	1999	19493	{Platform}	7.0	
+retro	2024-11-02	Retro Bits 2024-11-02			Majuu Ou			{SNES}	1995	18962	{"Side Scroller"}	1.0	
+retro	2024-11-09	Retro Bits 2024-11-09	Incredible Crisis		Tondemo Crisis!			{PS1}	1999	19740	{"Mini-Game Collection"}	2.0	
+retro	2024-11-16	Retro Bits 2024-11-16	Aero Fighters 2		Sonic Wings 2		Aero Fighters 2	{Neo-Geo}	1994	37641	{"Shoot'em Up / Vertical"}	1.0	
+retro	2024-11-23	Retro Bits 2024-11-23				Trip World		{GB}	1992	3253	{Platformer}	1.0	
+retro	2024-11-30	Retro Bits 2024-11-30	Anticipation	Anticipation			Anticipation	{NES}	1988	18568	{Quiz}		
+gotm	2024-12-01	Wish List December 2024	Super Mario RPG: Legend of the Seven Stars		Super Mario RPG			{SNES}	1996	2171	{RPG}	17.0	
+gotm	2024-12-01	Wish List December 2024	Donkey Kong Country 2 : Diddy's Kong Quest	Donkey Kong Country 2 : Diddy's Kong Quest	Super Donkey Kong 2 : Dixie & Diddy		Donkey Kong Country 2 - Diddy's Kong Quest	{"Super Nintendo"}	1995	2169	{"Platform / Run Jump"}		
+gotm	2024-12-01	Wish List December 2024	Yakuza	Yakuza	Ryuu ga Gotoku		Yakuza	{"Playstation 2"}	2005	21901	{Adventure}	14.0	
+retro	2024-12-07	Retro Bits 2024-12-07				Section Z	Section Z	{"Capcom Classics"}	1985	42955	{Shooter}		
+retro	2024-12-14	Retro Bits 2024-12-14	OutRun 2019	OutRun 2019	OutRun 2019		Outrun 2019	{Megadrive}	1993	182	{Racing," Driving"}		
+retro	2024-12-21	Retro Bits 2024-12-21	Power Blade 2		Captain Saver		Power Blade 2	{NES}	1992	1670	{Platform}		
+retro	2024-12-28	Retro Bits 2024-12-28	Motor Toon Grand Prix		Motor Toon Grand Prix : USA Edition		Motor Toon Grand Prix	{Playstation}	1994	20154	{Racing," Driving"}		
+rpg	2024-12-30	RPGotQ #7	Final Fantasy X	Final Fantasy X	Final Fantasy X		Final Fantasy 10	{"Playstation 2"}	2001	21878	{"Role Playing Game"}	46.0	
+rpg	2024-12-30	RPGotQ #8	Breath of Fire II		Breath of Fire II: Shimei no Ko			{SNES," GBA"}	1994	2188	{RPG}	36.0	
+rpg	2025-01-01	RPGotQ #9	Ogre Battle 64 : Person of Lordly Caliber		Ogre Battle 64 : Person of Lordly Caliber		Ogre Battle 64 - Person Of Lordly Caliber	{"Nintendo 64"}	1999	5464	{"Role Playing Game"}	45.0	
+goty	2025-01-01	GotY 2025	The Legend of Zelda: Link's Awakening		Zelda no Densetsu: Yume o Miru Shima			{GB," GBC"," Switch"}	1993	2967	{Action-Adventure}	15.0	
+goty	2025-01-01	GotY 2025	Final Fantasy III		Final Fantasy VI		Final Fantasy 6	{"Super Nintendo"}	1994	2146	{"Role Playing Game"}		
+goty	2025-01-01	GotY 2025					Goodboy Galaxy	{"Game Boy Advance"}	2023	368188	{Platform}		
+goty	2025-01-01	GotY 2025					Risk of Rain	{"PC Windows"}	2013	332606	{action}	4.0	
+goty	2025-01-01	GotY 2025	The Legend of Zelda: Link's Awakening		Zelda no Densetsu: Yume o Miru Shima			{GB," GBC"," Switch"}	1993	2967	{Action-Adventure}	15.0	
+goty	2025-01-01	GotY 2025	Final Fantasy III		Final Fantasy VI		Final Fantasy 6	{"Super Nintendo"}	1994	2146	{"Role Playing Game"}		
+goty	2025-01-01	GotY 2025	Castlevania: Order of Ecclesia	Castlevania - Order of Ecclesia	Akumajou Dracula - Ubawareta Kokuin		Castlevania - Order Of Ecclesia	{"Nintendo DS"}	2008	5817	{Puzzle}	10.0	
+goty	2025-01-01	GotY 2025			Pikmin			{GC}	2001	4803	{"Strategy Puzzle"}	8.0	
+gotwoty	2025-01-01	GotWotY 2025				Super Mario Land	Super Mario Land	{"Game Boy"}	1989	2970	{Action}	1.0	
+goty	2025-01-01	GotY 2025	Phoenix Wright: Ace Attorney - Justice for All		Gyakuten Saiban 2			{DS," PC"," Switch"}	2006	5790	{"Visual Novel"}	18.0	
+retro	2025-01-04	Retro Bits 2025-01-04	Clay Fighter	Clay Fighter			Clayfighter	{Megadrive}	1994	457	{Fighting}		
+retro	2025-01-11	Retro Bits 2025-01-11	Castlevania Legends	Castlevania Legends	Akumajou Dracula : Shikkoku Taru Zensoukyoku, Dark Night Prelude		Castlevania Legends	{"Game Boy"}	1998	3004	{Platform}		
+retro	2025-01-18	Retro Bits 2025-01-18	Wetrix+					{Dreamcast}	2000	13706	{Puzzle}	1.0	
+retro	2025-01-25	Retro Bits 2025-01-25			Slap Happy Rhythm Busters		Slap Happy Rhythm Busters	{Playstation}	2002	131493	{Fighting}		
+gotm	2025-02-01	Female Protagonist February 2025	Castlevania: Order of Ecclesia	Castlevania - Order of Ecclesia	Akumajou Dracula - Ubawareta Kokuin		Castlevania - Order Of Ecclesia	{"Nintendo DS"}	2008	5817	{Puzzle}	10.0	
+gotm	2025-02-01	Female Protagonist February 2025	Magic Knight Rayearth		Magic Knight Rayearth		Magic Knight Rayearth	{Saturn}	1995	13152	{"Role Playing Game"}		
+gotm	2025-02-01	Female Protagonist February 2025	Threads of Fate		DewPrism			{PS1}	1999	19704	{ARPG}	14.0	
+retro	2025-02-01	Retro Bits 2025-02-01	Teenage Mutant Ninja Turtles: The Hyperstone Heist	Teenage Mutant Hero Turtles: The Hyperstone Heist	Teenage Mutant Ninja Turtles: Return of the Shredder			{Genesis/MD}	1992	60	{"Beat 'em Up"}	1.0	
+retro	2025-02-08	Retro Bits 2025-02-08				Scramble	Scramble	{"Konami Classics"}	1981	42929	{"Shoot'em Up / Horizontal"}		
+retro	2025-02-15	Retro Bits 2025-02-15			Valis III		Valis 3	{"PC Engine CD-Rom"}	1990	103589	{Platform}		
+retro	2025-02-22	Retro Bits 2025-02-22	Clay Fighter 2 : Judgment Clay	Clay Fighter 2 : Judgment Clay			Clay Fighter 2 - Judgement Clay	{"Super Nintendo"}	1995	2639	{Fighting}		
+gotm	2025-03-01	Mobile March					Goodboy Galaxy	{"Game Boy Advance"}	2023	368188	{Platform}		
+gotm	2025-03-01	Mobile March			Royal Stone			{GG}	1995	65847	{TRPG}	10.0	
+gotm	2025-03-01	Mobile March		Kurukuru Kururin	Kurukuru Kururin		Kuru Kuru Kururin	{"Game Boy Advance"}	2001	4074	{Action}	3.0	
+retro	2025-03-01	Retro Bits 2025-03-01				Smash T.V.	Smash T.V.	{"Midway Classics"}	1990	43147	{Shooter}		
+retro	2025-03-08	Retro Bits 2025-03-08	Castlevania : The Adventure		Dracula Densetsu	Castlevania : The Adventure	Castlevania - The Adventure	{"Game Boy"}	1989	3021	{Platform}		
+retro	2025-03-15	Retro Bits 2025-03-15	Sonic Labyrinth	Sonic Labyrinth	Sonic Labyrinth		Sonic Labyrinth	{"Game Gear"}	1995	12908	{Platform}		
+retro	2025-03-22	Retro Bits 2025-03-22	Buster Bros.		Pomping World	Pang	Pang	{Mitchell}	1989	150069	{"Shooter / TPV"}		
+retro	2025-03-29	Retro Bits 2025-03-29	Trap Gunner	Trap Runner	Trap Gunner		Trap Gunner	{Playstation}	1998	103634	{Shooter}		
+gotm	2025-04-01	Astro April			Pikmin			{GC}	2001	4803	{"Strategy Puzzle"}	8.0	
+gotm	2025-04-01	Astro April	Star Fox	Starwing	Star Fox		Starwing	{"Super Nintendo"}	1993	19196	{"Shoot'em Up"}		
+gotm	2025-04-01	Astro April	Beyond Good & Evil					{PS2," GameCube"," XBox"," Windows"}	2003	21971	{Action-adventure}	11.0	
+rpg	2025-04-01	RPGotQ #10	Pokémon Ruby Version		Pocket Monsters Ruby Version		Pokemon - Ruby Version	{"Game Boy Advance"}	2002	84411	{"Role Playing Game"}	36.0	
+retro	2025-04-05	Retro Bits 2025-04-05				Super Mario Land	Super Mario Land	{"Game Boy"}	1989	2970	{Action}	1.0	
+retro	2025-04-12	Retro Bits 2025-04-12	Woody Pop	Woody Pop	Woody Pop : Shinjinrui no Block Kuzugi		Woody Pop	{"Game Gear"}	1991	13057	{Action}		
+retro	2025-04-19	Retro Bits 2025-04-19			Strider Hiryu	Strider	Strider	{"Capcom Play System"}	1989	37380	{Platform}		
+retro	2025-04-26	Retro Bits 2025-04-26	Yoshi's Story		Yoshi Story			{N64," iQue Player"}	1997	5424	{Platformer}	2.0	
+gotm	2025-05-01	Musical May				Patapon		{PSP}	2007	28061	{Rhythm," Strategy"}	15.0	
+gotm	2025-05-01	Musical May	Tony Hawk's Pro Skater 3					{PS1," DC"," GC"}	2001	19475	{Sports}	9.0	
+gotm	2025-05-01	Musical May	The Legend of Zelda: Link's Awakening		Zelda no Densetsu: Yume o Miru Shima			{GB," GBC"," Switch"}	1993	2967	{Action-Adventure}	15.0	
+retro	2025-05-03	Retro Bits 2025-05-03	Thrasher : Skate and Destroy	Thrasher : Skate and Destroy	Thrasher : SK8		Thrasher - Skate And Destroy	{Playstation}	1999	19694	{"Sports / Skateboard"}		
+retro	2025-05-10	Retro Bits 2025-05-10	Alien Crush		Alien Crush		Alien Crush	{"PC Engine"}	1988	14543	{Pinball}		
+retro	2025-05-17	Retro Bits 2025-05-17	Alex Kidd: The Lost Stars				Alex Kidd - The Lost Stars	{"Sega Classics"}	1986	39968	{Platform}		
+retro	2025-05-24	Retro Bits 2025-05-24	Lamborghini American Challenge	Lamborghini American Challenge			Lamborghini - American Challenge	{"Super Nintendo"}	1993	19116	{Racing," Driving"}		
+retro	2025-05-31	Retro Bits 2025-05-31			Mad Stalker : Full Metal Force		Mad Stalker - Full Metal Force	{Playstation}	1997	190968	{"Beat'em Up"}		
+gotm	2025-06-01	Jurassic June 205	E.V.O.: Search for Eden		46 Okunen Monogatari: Harukanaru Eden e			{SNES}	1993	2253	{ARPG}	10.0	
+gotm	2025-06-01	Jurassic June 205				Dino Crisis		{PlayStation}	1999	19252	{"Survival horror"}	6.0	
+gotm	2025-06-01	Jurassic June 205	Peter Jackson's King Kong : The Official Game of the Movie	Peter Jackson's King Kong : The Official Game of the Movie	Peter Jackson's King Kong : The Official Game of the Movie		King Kong	{"Playstation 2"}	2005	22105	{"Action / Adventure"}		
+retro	2025-06-07	Retro Bits 2025-06-07				Prehistoric Isle 2	Prehistoric Isle 2	{Neo-Geo}	1999	13922	{"Shoot'em Up"}		
+retro	2025-06-14	Retro Bits 2025-06-14				Age Of Zombies	Age Of Zombies	{"Playstation minis"}	2010	28676	{"Shoot'em Up"}	2.0	
+retro	2025-06-21	Retro Bits 2025-06-21	Fantastic Dizzy					{Genesis/MD," NES"}	1991	301	{Adventure}	1.0	
+retro	2025-06-28	Retro Bits 2025-06-28				Side Arms - Hyper Dyne	Side Arms - Hyper Dyne	{"Capcom Classics"}	1986	43076	{"Shoot'em Up / Horizontal"}		
+gotm	2025-07-01	Sci-Fi July	StarTropics	StarTropics			Startropics	{NES}	1990	1539	{Adventure}	6.0	
+gotm	2025-07-01	Sci-Fi July			Einhander			{PS1}	1997	20051	{Shmup}	3.0	
+gotm	2025-07-01	Sci-Fi July					Risk of Rain	{"PC Windows"}	2013	332606	{action}	4.0	
+rpg	2025-07-01	GotQ #11	Dragon Warrior III		Dragon Quest III : Soshite Densetsu e...		Dragon Warrior 3	{NES}	1988	18652	{"Role playing games"}	28.0	
+retro	2025-07-05	Retro Bits 2025-07-05	Streets of Rage 2	Streets of Rage II	Bare Knuckle II : Shitou e no Requiem		Streets Of Rage 2	{Megadrive}	1992	20	{"Beat'em Up"}	1.0	
+retro	2025-07-12	Retro Bits 2025-07-12	Ardy Lightfoot	Ardy Lightfoot	Ardy Lightfoot		Ardy Lightfoot	{"Super Nintendo"}	1993	2279	{Platform}	2.0	
+retro	2025-07-19	Retro Bits 2025-07-19				The King of Fighters '97	King Of Fighters '97, The	{Neo-Geo}	1997	37594	{Fighting}		
+retro	2025-07-26	Retro Bits 2025-07-26	Top Gear Pocket 2	Top Gear Rally 2	Top Gear Pocket 2		Top Gear Pocket 2	{"Game Boy Color"}	1999	37220	{Sports}		
+gotm	2025-08-01	Abnormal August 2025	Conker's Bad Fur Day					{N64}	2001	5402	{"3D Platformer"}	11.0	
+gotm	2025-08-01	Abnormal August 2025	EarthBound		Mother 2 : Gyiyg no Gyakushuu		Earthbound	{"Super Nintendo"}	1994	2150	{"Role Playing Game"}		
+gotm	2025-08-01	Abnormal August 2025	Eternal Darkness : Sanity's Requiem				Eternal Darkness - Sanity's Requiem	{Gamecube}	2002	4777	{Adventure}	13.0	
+retro	2025-08-02	Retro Bits 2025-08-02	Strider		Strider Hiryu		Strider	{NES}	1989	1515	{"Platform / Fighter Scrolling"}		
+retro	2025-08-09	Retro Bits 2025-08-09				Final Fight	Final Fight	{"Capcom Play System"}	1989	37362	{"Beat'em Up"}		
+retro	2025-08-16	Retro Bits 2025-08-16	Walt Disney World Quest : Magical Racing Tour	Walt Disney World Quest : Magical Racing Tour			Walt Disney World Quest - Magical Racing Tour	{Playstation}	2000	19540	{Racing," Driving"}		
+retro	2025-08-23	Retro Bits 2025-08-23	Mega Man II		Rockman World 2	Mega Man II	Mega Man 2	{"Game Boy"}	1991	3156	{"Platform / Shooter Scrolling"}		
+retro	2025-08-30	Retro Bits 2025-08-30				Marvel Super Heroes	Marvel Super Heroes	{"Capcom Play System 2"}	1995	37401	{"Fighting / Versus"}		
+gotm	2025-09-01	Second Chance September	Phoenix Wright: Ace Attorney - Justice for All		Gyakuten Saiban 2			{DS," PC"," Switch"}	2006	5790	{"Visual Novel"}	18.0	
+gotm	2025-09-01	Second Chance September	Disney's Ducktales		Wanpaku Duck Yume Bouken			{NES}	1989	1263	{Platformer}	2.0	
+gotm	2025-09-01	Second Chance September			Moon : Remix RPG Adventure		Moon - Remix Rpg Adventure	{Playstation}	1998	132257	{Adventure}		
+retro	2025-09-06	Retro Bits 2025-09-06	Mary-Kate and Ashley: Magical Mystery Mall					{PS1}	2000	103499	{Action," Rhythm"}	2.0	
+retro	2025-09-13	Retro Bits 2025-09-13		Alien Hominid		Alien Hominid	Alien Hominid	{Gamecube}	2004	5194		2.0	
+retro	2025-09-20	Retro Bits 2025-09-20	Yoshi	Mario & Yoshi	Yoshi no Tamago		Mario And Yoshi	{NES}	1991	1388	{Puzzle}		
+retro	2025-09-27	Retro Bits 2025-09-27			Kaitei Daisensou	In the Hunt	In The Hunt	{"Irem Classics"}	1993	41814	{Shooter}		
+gotm	2025-10-01	Omakase October	Clock Tower	Clock Tower	Clock Tower 2		Clock Tower	{Playstation}	1996	19465	{Action}	3.0	
+gotm	2025-10-01	Omakase October	ChoroQ		Choro Q HG 4			{PS2}	2003	23889	{"Racing RPG"}	20.0	
+gotm	2025-10-01	Omakase October	Super Castlevania IV	Super Castlevania IV	Akumajou Dracula		Super Castlevania 4	{"Super Nintendo"}	1991	2173	{Platform}	4.0	
+rpg	2025-10-01	GotQ #12	Radiata Stories		Radiata Stories		Radiata Stories	{"Playstation 2"}	2005	22594	{"Role playing games"}		
+retro	2025-10-04	Retro Bits 2025-10-04	Low G Man: The Low Gravity Man					{NES}	1990	1399	{Action-Platformer}	2.0	
+retro	2025-10-11	Retro Bits 2025-10-11	Street Racer	Street Racer	Street Racer		Street Racer	{"Super Nintendo"}	1994	2247	{Racing," Driving"}		
+retro	2025-10-18	Retro Bits 2025-10-18			Juuouki	Altered Beast	Altered Beast	{"Sega Classics"}	1988	39992	{"Beat'em Up"}		
+retro	2025-10-25	Retro Bits 2025-10-25	Disney's Darkwing Duck					{NES}	1992	71344	{Platformer}	1.0	
+gotm	2025-11-01	Never Nominated November 2025	Adventures of Lolo	Adventures of Lolo			Adventures Of Lolo	{NES}	1989	1311	{Puzzle}		
+gotm	2025-11-01	Never Nominated November 2025	The Lord of the Rings: The Two Towers	The Lord of the Rings: The Two Towers			Lord Of The Rings The Two Towers	{Gamecube}	2002	4810	{Adventure}		
+gotm	2025-11-01	Never Nominated November 2025	Neo Turf Masters		Big Tournament Golf	Neo Turf Masters	Neo Turf Masters	{Neo-Geo}	1996	37651	{"Sports / Golf"}		
+retro	2025-11-01	Retro Bits 2025-11-01	Clay Fighter 63 1/3	Clay Fighter 63 1/3			Clay Fighter 63 1/3	{"Nintendo 64"}	1997	5522	{"Fighting / Versus"}		
+retro	2025-11-08	Retro Bits 2025-11-08	Vanark		Astro Trooper Vanark			{PS1}	1999	20518	{"Combat Flight Sim"}	2.0	
+retro	2025-11-15	Retro Bits 2025-11-15	Mighty Morphin Power Rangers	Power Rangers	Mighty Morphin Power Rangers		Mighty Morphin Power Rangers	{"Super Nintendo"}	1994	2251	{"Beat'em Up"}		
+retro	2025-11-22	Retro Bits 2025-11-22	Blue's Journey		Raguy		Blue's Journey	{Neo-Geo}	1991	37569	{Platform}		
+retro	2025-11-29	Retro Bits 2025-11-29				Seirei Senshi Spriggan	Seirei Senshi Spriggan	{"PC Engine CD-Rom"}	1991	106853	{"Shoot'em Up"}		
+gotm	2025-12-01	Wish List December 2025	Final Fantasy III		Final Fantasy VI		Final Fantasy 6	{"Super Nintendo"}	1994	2146	{"Role Playing Game"}		
+gotm	2025-12-01	Wish List December 2025	Sword of Mana		Shinyaku Seiken Densetsu			{GBA}	2003	3768	{ARPG}	17.0	
+gotm	2025-12-01	Wish List December 2025	Spider-Man	Spider-Man	Spider-Man		Spider-man	{Playstation}	2000	19358	{Action}		
+retro	2025-12-06	Retro Bits 2025-12-06	Space Shuttle Project				Space Shuttle Project	{NES}	1991	1737	{Simulation}	0.0	
+retro	2025-12-13	Retro Bits 2025-12-13				Ghostlop	Ghostlop	{Neo-Geo}	1996	37582	{Puzzle}		
+retro	2025-12-20	Retro Bits 2025-12-20				Valis IV	Valis 4	{"PC Engine CD-Rom"}	1991	14584	{Platform}		
+retro	2025-12-27	Retro Bits 2025-12-27	Power Strike	Power Strike	Aleste		Power Strike	{"Master System"}	1988	835	{"Shoot'em Up / Vertical"}		
+rpg	2026-01-01	GotQ #13				Breath of Fire III		{PS1," PSP"}	1997	19306	{RPG}	41.0	
+retro	2026-01-03	Retro Bits 2026-01-03	Toki					{Arcade}	1989	43656	{Platform,"Shooter, scrolling"}		
+retro	2026-01-10	Retro Bits 2026-01-10	Kid Dracula		Akumajou Special: Boku Dracula-kun			{"Game Boy"}	1993	3183	{Platform}	2.0	
+retro	2026-01-17	Retro Bits 2026-01-17				Golden Axe II	Golden Axe 2	{Megadrive}	1991	88	{"Beat'em Up"}		
+retro	2026-01-24	Retro Bits 2026-01-24	Ghost Pilots			Ghost Pilots	Ghost Pilots	{Neo-Geo}	1991	37584	{"Shoot'em Up / Vertical"}		
+retro	2026-01-31	Retro Bits 2026-01-31	Metroid Prime Pinball					{NDS}	2005	6156	{Pinball}	2.0	
+gotm	2026-02-01	FebZuary 2026	The Legend of Zelda		Zelda no Densetsu			{NES}	1986	1250	{"Action Adventure"}	8.0	
+gotm	2026-02-01	FebZuary 2026	Metal Gear Solid 2 : Sons of Liberty	Metal Gear Solid 2 : Sons of Liberty	Metal Gear Solid 2 : Sons of Liberty		Metal Gear Solid 2 - Sons Of Liberty	{"Playstation 2"}	2001	21895	{Adventure}	14.0	
+gotm	2026-02-01	FebZuary 2026	Mega Man Zero		Rockman Zero			{GBA}	2002	3856	{"Action Platformer"}	4.0	
+retro	2026-02-07	Retro Bits 2026-02-07	Star Fox 2					{SNES}	2017	136591	{Action}	1.0	
+retro	2026-02-14	Retro Bits 2026-02-14	Two Crude			Crude Buster	Crude Buster	{"Data East Classics"}	1990	40477	{"Beat'em Up"}		
+retro	2026-02-21	Retro Bits 2026-02-21				Chex Quest	Chex Quest	{"PC Dos"}	1996	140548	{"Shooter / FPV"}	0.0	
+retro	2026-02-28	Retro Bits 2026-02-28			Go Go Ackman			{SFC}	1994	2563	{"Action Platformer"}	2.0	
+gotm	2026-03-01	Mind over Matter March 2026				Donkey Kong		{"Game Boy"}	1994	3088	{Puzzle}	6.0	
+gotm	2026-03-01	Mind over Matter March 2026			Fire Emblem: Kakusei	Fire Emblem: Awakening	Fire Emblem - Awakening	{"Nintendo 3DS"}	2012	10996	{"Role playing games"}	30.0	
+gotm	2026-03-01	Mind over Matter March 2026				ICO		{PS2}	2001	21945	{Action-Adventure}	7.0	
+retro	2026-03-07	Retro Bits 2026-03-07				DonPachi	Donpachi	{Cave}	1995	37327	{"Shoot'em Up / Vertical"}	0.0	
+retro	2026-03-14	Retro Bits 2026-03-14				Rollergames	Rollergames	{NES}	1990	1793	{Sports}		
+retro	2026-03-21	Retro Bits 2026-03-21	Jumping Flash! 2	Jumping Flash! 2	Jumping Flash! 2 : Aloha Danshaku Ooyowari no Maki		Jumping Flash! 2 - Big Trouble In Little Muu	{Playstation}	1996	103371	{Platform}	1.0	
+retro	2026-03-28	Retro Bits 2026-03-28				NAM-1975	Nam-1975	{Neo-Geo}	1990	13892	{Shooter}		
+gotm	2026-04-01	Aurora April	Star Ocean: Blue Sphere					{GBC}	2001	37198	{RPG}	19.0	
+gotm	2026-04-01	Aurora April	Golden Sun: The Lost Age		Ougon no Taiyou: Ushinawareshi Toki			{GBA}	2002	3761	{RPG}	32.0	
+gotm	2026-04-01	Aurora April	Lunar : The Silver Star		Lunar: The Silver Star		Lunar - The Silver Star	{Mega-CD}	1992	12741	{"Role Playing Game"}		
+rpg	2026-04-01	GotQ #14			Racing Lagoon			{PS1}	1999	117305	{"Racing RPG"}	33.0	
+retro	2026-04-04	Retro Bits 2026-04-04					X-men - Mojo World	{"Master System"}	1996	18545	{Platform}		
+retro	2026-04-11	Retro Bits 2026-04-11	Final Fight 2	Final Fight 2	Final Fight 2		Final Fight 2	{"Super Nintendo"}	1993	2386	{"Beat'em Up"}		
+retro	2026-04-18	Retro Bits 2026-04-18	Konami Krazy Racers	Konami Krazy Racers	Konami Wai Wai Racing Advance		Konami Krazy Racers	{"Game Boy Advance"}	2001	4165	{Action}		
+retro	2026-04-25	Retro Bits 2026-04-25	Dynowarz : Destruction of Spondylus				Dynowarz - The Destruction Of Spondylus	{NES}	1990	1887	{Platform}		
+gotm	2026-05-01	Mobile May 2026	Castlevania: Dawn of Sorrow		Akumajou Dracula: Sougetsu no Juujika			{DS}	2005	5809	{Metroidvania}	10.0	
+gotm	2026-05-01	Mobile May 2026	Castlevania: Circle of the Moon	Castlevania	Akumajou Dracula: Circle of the Moon			{GBA}	2001	3780	{Metroidvania}	9.0	
+gotm	2026-05-01	Mobile May 2026	Wario Land: Super Mario Land 3		Super Mario Land 3: Wario Land			{GB}	1994	2980	{Platformer}	4.0	
+retro	2026-05-02	Retro Bits 2026-05-02				DoDonPachi	Dodonpachi	{Cave}	1997	37320	{"Shoot'em Up / Vertical"}	0.0	
+retro	2026-05-09	Retro Bits 2026-05-09				Swordbird Song : The Iron Owl Tower	Swordbird Song - The Iron Owl Tower	{"Game Boy"}	2022	493190	{"Role Playing Game"}		
+retro	2026-05-16	Retro Bits 2026-05-16	Panic!		Switch		Panic!	{Mega-CD}	1993	12793	{Adventure}		
+retro	2026-05-23	Retro Bits 2026-05-23				R-Type	R-type	{"Irem Classics"}	1987	42841	{"Shoot'em Up / Horizontal"}		
+retro	2026-05-30	Retro Bits 2026-05-30	Beyblade	Beyblade	Bakuten Shoot Beyblade : Bay Battle Tournament		Beyblade	{Playstation}	2001	19583	{Fighting}		
+gotm	2026-06-01	Doomed June 2026	The Legend of Zelda: The Wind Waker		Zelda no Densetsu: Kaze no Takuto			{Gamecube," WiiU"}	2002	4745	{"Action Adventure"}	29.0	
+gotm	2026-06-01	Doomed June 2026	Sonic Adventure					{Dreamcast," GC"}	1998	13489	{Platformer}	9.0	
+gotm	2026-06-01	Doomed June 2026	Panzer Dragoon	Panzer Dragoon	Panzer Dragoon		Panzer Dragoon	{Saturn}	1995	13096	{"Shooter / TPV"}		
+retro	2026-06-06	Retro Bits 2026-06-06	Monsters (Probably) Stole My Princess					{PSP}	2010	142920	{"2D Platformer"}	0.0	
+retro	2026-06-13	Retro Bits 2026-06-13				Pocket Fighter	Super Gem Fighter Mini Mix	{PS1," Arcade"}	1997	19943	{Fighting}	1.0	
+retro	2026-06-20	Retro Bits 2026-06-20	Wiz'n'Liz	Wiz'n'Liz : The Frantic Wabbit Wescue			Wiz 'n' Liz - The Frantic Wabbit Wescue	{Megadrive}	1993	282	{Platform}		
+retro	2026-06-27	Retro Bits 2026-06-27	SOS		Septentrion		Sos	{"Super Nintendo"}	1993	18978	{Adventure}		
+gotm	2026-07-01	Just One July 2026		Rapid Reload	Gunner's Heaven			{PS1}	1995	19830	{"Run 'n Gun"}	2.0	
+gotm	2026-07-01	Just One July 2026	Jeanne d'Arc					{PSP}	2006	27992	{TRPG}	32.0	
+gotm	2026-07-01	Just One July 2026	Blast Corps	Blast Corps	Blast Dozer		Blast Corps	{"Nintendo 64"}	1997	5523	{Racing," Driving"}		
+rpg	2026-07-01	GotQ 15	Pokémon Diamond Version	Pokémon Diamond Version	Pocket Monsters - Diamond		Pokémon - Diamond Version	{"Nintendo DS"}	2006	86737	{"Role Playing Game"}	41.0	
+retro	2026-07-04	Retro Bits 2026-07-04	Night Warriors : Darkstalkers' Revenge	Night Warriors : Darkstalkers' Revenge	Vampire Hunter : Darkstalkers' Revenge		Night Warriors - Darkstalkers' Revenge	{Saturn}	1996	13332	{"Fighting / Versus"}		
+retro	2026-07-11	Retro Bits 2026-07-11	Columns	Columns	Columns		Columns	{Megadrive}	1990	264	{"Puzzle / Fall"}		
+retro	2026-07-18	Retro Bits 2026-07-18	D	D	D no Shokutaku : Complete Graphics		D	{Playstation}	1995	19415	{Adventure}		
+retro	2026-07-25	Retro Bits 2026-07-25	Ecco Jr.				Ecco Jr.	{Megadrive}	1995	339	{Adventure}		
+gotm	2026-08-01	Adaptation August 2026	The Simpsons : Hit & Run	The Simpsons : Hit & Run			Simpsons - Hit And Run, The	{"Playstation 2"}	2003	22052	{Racing,Driving}		
+gotm	2026-08-01	Adaptation August 2026				Goldeneye 007		{N64}	1997	5397	{FPS}	9.0	
+gotm	2026-08-01	Adaptation August 2026				Aladdin		{Genesis/MD}	1993	8	{Platformer}	2.0	
+retro	2026-08-01	Retro Bits 2026-08-01				Twinbee	Twinbee	{"Konami Classics"}	1985	43798	{"Shoot'em Up / Vertical"}		
+retro	2026-08-08	Retro Bits 2026-08-08	M.C. Kids	McDonaldland			McDonaldland	{NES}	1992	1590	{Platform}		
+retro	2026-08-15	Retro Bits 2026-08-15	Alien Versus Predator	Alien Versus Predator	Aliens vs. Predator		Alien Versus Predator	{"Super Nintendo"}	1993	2308	{"Beat'em Up"}		
+retro	2026-08-22	Retro Bits 2026-08-22				DoDonPachi II - Bee Storm	Dodonpachi 2 - Bee Storm	{Cave}	2001	40852	{"Shoot'em Up / Vertical"}		
+retro	2026-08-29	Retro Bits 2026-08-29		Megaman : Battle & Chase	Rockman : Battle & Chase		Mega Man Battle And Chase	{Playstation}	1997	20206	{Racing,Driving}		
+gotm	2026-09-01	Sleptember 2026	The Misadventures of Tron Bonne		Tron ni Kobun			{PS1}	1999	20207	{Action-Adventure}	7.0	
+gotm	2026-09-01	Sleptember 2026	Shadow Hearts	Shadow Hearts	Shadow Hearts		Shadow Hearts	{"Playstation 2"}	2002	22123	{"Role Playing Game"}	25.0	
+gotm	2026-09-01	Sleptember 2026				Shadowrun		{Genesis/MD}	1994	197	{ARPG}	18.0	
+retro	2026-09-05	Retro Bits 2026-09-05				Jack in the Dark	Jack In The Dark	{"PC Dos"}	1993	156901	{Adventure}		
+retro	2026-09-12	Retro Bits 2026-09-12	Time Gal	Time Gal	Time Gal		Time Gal	{Mega-CD}	1992	12759	{Adventure}		
+retro	2026-09-19	Retro Bits 2026-09-19	Vice: Project Doom		Gun-Dec			{NES}	1991	1630	{Action}	1.0	
+retro	2026-09-26	Retro Bits 2026-09-26	Banjo-Pilot	Banjo-Pilot			Banjo Pilot	{"Game Boy Advance"}	2005	4100	{Racing,Driving}		
+gotm	2026-10-01	Spooktober 2026	Hotel Dusk: Room 215		Wish Room: Tenshi No Kioku			{DS}	2007	5833	{"Point 'n Click"}	16.0	
+gotm	2026-10-01	Spooktober 2026	Castlevania		Akumajou Dracula			{NES," GBA"}	1986	1268	{Action-Platformer}	3.0	
+gotm	2026-10-01	Spooktober 2026	The Legend of Zelda: Majora's Mask					{"Nintendo 64"}	2000	5394	{Action-adventure}	20.0	
+rpg	2026-10-01	GotQ 16				Xenogears		{PS1}	1998	19298	{RPG}	57.0	
+retro	2026-10-03	Retro Bits 2026-10-03	Beyblade : VForce	BeyBlade VForce : Super Tournament Battle	Bakuten Shoot Beyblade 2002 : Nettou! Magne Tag Battle!		BeyBlade VForce - Super Tournament Battle	{Gamecube}	2002	5010	{Fighting}		
+retro	2026-10-10	Retro Bits 2026-10-10				Wild West C.O.W.-Boys of Moo Mesa	Wild West C.O.W.-Boys of Moo Mesa	{"Konami Classics"}	1992	78969	{Platform}		
+retro	2026-10-17	Retro Bits 2026-10-17	Gungrave	Gungrave	Gungrave		Gungrave	{"Playstation 2"}	2002	22636	{"Beat'em Up"}		
+retro	2026-10-24	Retro Bits 2026-10-24	The Flintstones : The Rescue of Dino & Hoppy	The Flintstones : The Rescue of Dino & Hoppy	The Flintstones : The Rescue of Dino & Hoppy		Flintstones - The Rescue Of Dino And Hoppy, The	{NES}	1991	1512	{Platform}		
+retro	2026-10-31	Retro Bits 2026-10-31				Magician Lord	Magician Lord	{Neo-Geo}	1990	37602	{"Platform / Shooter Scrolling"}		
+gotm	2026-11-01	Novemb-her 2026	Shantae					{GBC}	2002	36998	{Platform}	9.0	
+gotm	2026-11-01	Novemb-her 2026	Tomb Raider		Tomb Raiders			{PSX}	1996	19268	{Action-Adventure}	15.0	
+gotm	2026-11-01	Novemb-her 2026	Super Mario Bros. 2	Super Mario Bros. 2	Super Mario USA		Super Mario Bros. 2	{NES}	1988	1248	{Platform}	3.0	
+retro	2026-11-07	Retro Bits 2026-11-07	Hot Wheels: Stunt Track Driver			Hot Wheels : Stunt Track Driver	Hot Wheels - Stunt Track Driver	{"Game Boy Color"}	2000	37091	{Racing,Driving}		
+retro	2026-11-14	Retro Bits 2026-11-14	X-Men : Mutant Academy	X-Men : Mutant Academy	X-Men : Mutant Academy		X-men - Mutant Academy	{Playstation}	2000	19773	{Fighting}		
+retro	2026-11-21	Retro Bits 2026-11-21	Psycho Fox	Psycho Fox			Psycho Fox	{"Master System"}	1989	785	{Platform}		
+gotm	2026-12-01	Wish List 2026	Road Trip	Road Trip Adventure	Choro Q HG 2		Road Trip Adventure	{"Playstation 2"}	2002	22484	{Racing," Driving"}	16.0	nominee
+gotm	2026-12-01	Wish List 2026	Robot Alchemic Drive		Gigantic Drive		Robot Alchemic Drive	{"Playstation 2"}	2002	127701			nominee
+gotm	2026-12-01	Wish List 2026	Duke Nukem 64	Duke Nukem 64			Duke Nukem 64	{"Nintendo 64"}	1997	5430	{"Shooter / FPV"}		nominee
+gotm	2026-12-01	Wish List 2026	Phoenix Wright : Ace Attorney - Trials and Tribulations	Phoenix Wright - Ace Attorney - Trials and Tribula	Gyakuten Saiban 3		Phoenix Wright - Ace Attorney - Trials And Tribulations	{"Nintendo DS"}	2007	5789	{"Adventure / Visual Novel"}		nominee
+gotm	2026-12-01	Wish List 2026	SaGa Frontier		SaGa Frontier		Saga Frontier	{Playstation}	1997	19561	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	Castlevania: Portrait of Ruin		Akumajou Dracula: Gallery Of Labyrinth			{DS}	2006	5825	{"Platform Adventure"}	10.0	nominee
+gotm	2026-12-01	Wish List 2026	Halo: Combat Evolved	Halo: Combat Evolved			Halo - Combat Evolved	{Xbox}	2001	14615	{Shooter}		nominee
+gotm	2026-12-01	Wish List 2026	Deus Ex : The Conspiracy	Deus Ex			Deus Ex	{"Playstation 2"}	2002	22038	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026				Kaze No Densetsu Xanadu	Kaze No Densetsu Xanadu	{"PC Engine CD-Rom"}	1994	106951	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	Devil May Cry 3 : Dante's Awakening Special Edition	Devil May Cry 3 : Dante's Awakening Special Edition	Devil May Cry 3 : Special Edition		Devil May Cry 3 - Dante's Awakening Special Edition	{"Playstation 2"}	2006	22019	{"Beat'em Up"}		nominee
+gotm	2026-12-01	Wish List 2026	Ace Combat Zero : The Belkan War	Ace Combat : The Belkan War	Ace Combat Zero : The Belkan War		Ace Combat - The Belkan War	{"Playstation 2"}	2006	22363	{Simulation}	4.0	nominee
+gotm	2026-12-01	Wish List 2026	Little Nemo: The Dream Master		Pajama Hero: Nemo			{NES}	1990	1366	{Platformer}	3.0	nominee
+gotm	2026-12-01	Wish List 2026	Treasures of the Deep	Treasures of the Deep			Treasures Of The Deep	{Playstation}	1997	19861	{Shooter}		nominee
+gotm	2026-12-01	Wish List 2026	Fire Emblem Echoes : Shadows of Valentia		Fire Emblem Echoes: Mo Hitori no Eiyuu-ou	Fire Emblem Echoes: Shadows of Valentia	Fire Emblem Echoes - Shadows Of Valentia	{"Nintendo 3DS"}	2017	176104	{"Tactical RPG"}		nominee
+gotm	2026-12-01	Wish List 2026	Spyro 2: Ripto's Rage	Spyro 2: Gateway to Glimmer	Spyro x Sparx: Tondemo Tours			{PS1}	1999	19302	{"3D Platformer"}	7.0	nominee
+gotm	2026-12-01	Wish List 2026			Emerald Dragon		Emerald Dragon	{"Super Nintendo"}	1995	19037	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	Klonoa 2: Lunatea's Veil		Kaze no Klonoa 2: Sekai ga Nozonda Wasuremono			{PS2}	2001	22356	{Platformer}	7.0	nominee
+gotm	2026-12-01	Wish List 2026	Soul Blazer	Soul Blazer	Soul Blader		Soul Blazer	{"Super Nintendo"}	1992	2205	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	Shining Force	Shining Force	Shining Force : Kamigami no Isan		Shining Force	{Megadrive}	1992	51	{"Tactical RPG"}		nominee
+gotm	2026-12-01	Wish List 2026	Vandal Hearts		Vandal Hearts: Ushinawareta Kodai Bunmei			{PS1}	1996	19345	{TRPG}	18.0	nominee
+gotm	2026-12-01	Wish List 2026			Fuzzical Fighter		Fuzzical Fighter	{NES}	1991	71388	{Adventure}		nominee
+gotm	2026-12-01	Wish List 2026	Myst	Myst	Myst		Myst	{3DO}	1995	14284	{Adventure}		nominee
+gotm	2026-12-01	Wish List 2026	Breath of Fire IV	Breath of Fire IV	Breath of Fire IV : Utsurowazaru Mono		Breath Of Fire 4	{Playstation}	2000	19372	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	Advance Wars - Dual Strike	Advance Wars - Dual Strike	Famicom Wars DS		Advance Wars - Dual Strike	{"Nintendo DS"}	2005	5826	{Strategy}	36.0	nominee
+gotm	2026-12-01	Wish List 2026	Orcs & Elves				Orcs And Elves	{"Nintendo DS"}	2007	6176	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	Fire Emblem : Path of Radiance		Fire Emblem : Souen no Kiseki		Fire Emblem - Path Of Radiance	{Gamecube}	2005	4759	{"Role playing games"}	35.0	nominee
+gotm	2026-12-01	Wish List 2026				ToeJam & Earl		{Genesis/MD}	1991	113	{"Action Adventure"}	4.0	nominee
+gotm	2026-12-01	Wish List 2026	Earthworm Jim	Earthworm Jim	Earthworm Jim		Earthworm Jim	{"Super Nintendo"}	1994	2187	{Platform}		nominee
+gotm	2026-12-01	Wish List 2026	Mega Man Legends		Rockman Dash: Hagane no Boukenshin			{PS1/N64}	1997	19643	{Action-Adventure}	8.0	nominee
+gotm	2026-12-01	Wish List 2026	Rhapsody : A Musical Adventure		Marl Oukoku no Ningyouhime : The Adventure of Puppet Princess		Rhapsody - A Musical Adventure	{Playstation}	2000	19998	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	Dungeon Explorer II		Dungeon Explorer II		Dungeon Explorer 2	{"PC Engine CD-Rom"}	1993	103580	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026		Metal Gear Solid	Metal Gear Solid: Ghost Babel			{GBC}	2000	36958	{Action-Adventure}	5.0	nominee
+gotm	2026-12-01	Wish List 2026	Half-Minute Hero		Yuusha 30			{PSP}	2009	28248	{RPG}	9.0	nominee
+gotm	2026-12-01	Wish List 2026	Harry Potter and the Sorcerer's Stone	Harry Potter and the Philosopher's Stone	Harry Potter to Kenja no Ishi			{PS1}	2001	19284	{Action-Adventure}	6.0	nominee
+gotm	2026-12-01	Wish List 2026	Warlocked					{GBC}	2000	37022	{RTS}		nominee
+gotm	2026-12-01	Wish List 2026				Dark Cloud		{PS2}	2000	21972	{RPG}	31.0	nominee
+gotm	2026-12-01	Wish List 2026	Metroid	Metroid			Metroid	{NES}	1986	1256	{Adventure}		nominee
+gotm	2026-12-01	Wish List 2026				Double Dragon		{Arcade/NES}	1987	1284	{"Beat 'em Up"}	1.0	nominee
+gotm	2026-12-01	Wish List 2026	Secret of Mana		Seiken Densetsu 2			{SNES}	1993	2141	{ARPG}	22.0	nominee
+gotm	2026-12-01	Wish List 2026	Monster World IV	Monster World IV	Monster World IV		Monster World 4	{Megadrive}	1994	139	{Platform}		nominee
+gotm	2026-12-01	Wish List 2026			Final Fantasy II		Final Fantasy 2	{NES}	1988	1258	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026				Digimon World		{PS1}	2000	19263	{RPG}	36.0	nominee
+gotm	2026-12-01	Wish List 2026	Kagero : Deception II	Kagero : Deception II	Kagerou : Kokumeikan Shinshou		Kagero - Deception 2	{Playstation}	1998	19846	{Strategy}		nominee
+gotm	2026-12-01	Wish List 2026	Looney Tunes: Sheep Raider	Sheep, Dog, 'n' Wolf				{PS1}	2001	103513	{"Puzzle Platformer"}	9.0	nominee
+gotm	2026-12-01	Wish List 2026				Inazuma Eleven		{"Nintendo DS"}	2011	5793	{RPG}	16.0	nominee
+gotm	2026-12-01	Wish List 2026	Donkey Kong Country		Super Donkey Kong			{SNES}	1994	2149	{Platformer}	4.0	nominee
+gotm	2026-12-01	Wish List 2026		Sturmwind			Sturmwind	{Dreamcast}	2013	13543	{"Shoot'em Up / Horizontal"}		nominee
+gotm	2026-12-01	Wish List 2026			Final Fantasy IV		Final Fantasy 4	{"Super Nintendo"}	1991	2148	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	Ristar		Ristar: The Shooting Star			{Genesis}	1995	42	{Platformer}	2.0	nominee
+gotm	2026-12-01	Wish List 2026	Neutopia		Neutopia		Neutopia	{"PC Engine"}	1989	14568	{Adventure}		nominee
+gotm	2026-12-01	Wish List 2026	Professor Layton and the Curious Village		Layton Kyouju to Fushigi na Machi - Friendly Ban			{DS}	2007	86795	{"Puzzle Adventure"}	12.0	nominee
+gotm	2026-12-01	Wish List 2026	Wario Land II			Wario Land II	Wario Land 2	{"Game Boy"}	1999	2978	{Sports}		nominee
+gotm	2026-12-01	Wish List 2026	Dragon Warrior II		Dragon Quest II : Akuryou no Kamigami		Dragon Warrior 2	{NES}	1987	18651	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	Mario Golf : Advance Tour	Mario Golf : Advance Tour	Mario Golf : GBA Tour		Mario Golf - Advance Tour	{"Game Boy Advance"}	2004	4027	{"Sports / Golf"}		nominee
+gotm	2026-12-01	Wish List 2026	Evergrace	Evergrace	Evergrace		Evergrace	{"Playstation 2"}	2000	22587	{"Action RPG"}		nominee
+gotm	2026-12-01	Wish List 2026	Contra III : The Alien Wars		Contra Spirits		Contra 3 - The Alien Wars	{"Super Nintendo"}	1992	19017	{"Platform / Shooter Scrolling"}		nominee
+gotm	2026-12-01	Wish List 2026	Phantasy Star 0	Phantasy Star 0	Phantasy Star 0		Phantasy Star Zero	{"Nintendo DS"}	2008	6041	{"Role Playing Game"}		nominee
+gotm	2026-12-01	Wish List 2026	The Lost Vikings	The Lost Vikings			Lost Vikings, The	{Megadrive}	1994	43	{Platform}		nominee

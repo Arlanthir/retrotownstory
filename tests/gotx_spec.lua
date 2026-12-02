@@ -116,4 +116,63 @@ describe("gotx.due", function()
   it("is due with nothing at all", function()
     assert.is_true(gotx.due({}, "2026-11-10"))
   end)
+
+  it("downloads again every few hours while monthly or quarterly picks are due, daily for RetroBits", function()
+    local function at(day, hour) return os.time({ year = 2026, month = 12, day = day, hour = hour }) end
+    local november = gotx.parse(line("gotm", "2026-11-01", "", "A", "", "", "", "", "", "1990", "1", "", "")
+      .. "\n" .. line("retro", "2026-11-21", "", "B", "", "", "", "", "", "1990", "2", "", ""))
+    assert.is_true(gotx.shouldFetch(november, at(2, 9), nil))
+    assert.is_false(gotx.shouldFetch(november, at(2, 14), at(2, 9)))
+    assert.is_true(gotx.shouldFetch(november, at(2, 15), at(2, 9)))
+    local december = gotx.parse(line("gotm", "2026-12-01", "", "A", "", "", "", "", "", "1990", "1", "", "")
+      .. "\n" .. line("retro", "2026-11-21", "", "B", "", "", "", "", "", "1990", "2", "", ""))
+    assert.is_false(gotx.shouldFetch(december, at(2, 23), at(2, 9)))
+    assert.is_true(gotx.shouldFetch(december, at(3, 0), at(2, 23)))
+    local upToDate = gotx.parse(line("gotm", "2026-12-01", "", "A", "", "", "", "", "", "1990", "1", "", "")
+      .. "\n" .. line("retro", "2026-11-28", "", "B", "", "", "", "", "", "1990", "2", "", ""))
+    assert.is_false(gotx.shouldFetch(upToDate, at(3, 12), nil))
+  end)
+end)
+
+describe("gotx announcements", function()
+  local function nominee(title, system, id)
+    return line("gotm", "2026-12-01", "Wish List 2026", title, "", "", "", "", system, "1995", id, "", "", "nominee")
+  end
+  local TSV_WITH_NOMINEES = table.concat({
+    line("gotm", "2026-11-01", "Novemb-her 2026", "Shantae", "", "", "", "", "{GBC}", "2002", "36998", "", "", ""),
+    nominee("Secret of Mana", "{SNES}", "2141"),
+    nominee("Wario Land II", '{"Game Boy"}', "2978"),
+    nominee("Wario Land II", '{"Game Boy"}', "2978"), -- nominated twice
+    nominee("Tetris", "{NES}", "1"),
+    nominee("Tetris", '{"Game Boy"}', "2"),
+  }, "\n") .. "\n"
+  local POSTS = '[{"content":{"rendered":"<h2>What is GotX?<\\/h2><p>Game of the Month (Pre-1996) – Not a heading<\\/p>'
+    .. '<h3 class=\\"x\\"><strong>Game of the Month (Pre-1996) &#8211; Secret of Mana<\\/strong><\\/h3>'
+    .. '<h3>Game of the Month (1996-2001) – Wario Land II<\\/h3>'
+    .. '<h3>Game of the Month (2002 and Later) &#8211; Tetris<\\/h3>'
+    .. '<h3>Game of the Quarter &#8211; Xenogears<\\/h3>"}}]'
+
+  it("ignores nominees when reading winners", function()
+    assert.equal(1, #gotx.parse(TSV_WITH_NOMINEES))
+  end)
+
+  it("looks for the announcement while the month has nominees but no winners", function()
+    assert.is_true(gotx.unannounced(TSV_WITH_NOMINEES, "2026-12-02"))
+    assert.is_false(gotx.unannounced(TSV_WITH_NOMINEES, "2026-11-30"))
+    assert.is_false(gotx.unannounced(TSV, "2026-11-02"))
+  end)
+
+  it("reads the Games of the Month from the posts' headings", function()
+    assert.same({ "Secret of Mana", "Wario Land II", "Tetris" }, gotx.announcedTitles(POSTS))
+    assert.same({}, gotx.announcedTitles("not json"))
+  end)
+
+  it("makes the announced nominees winners, skipping titles of more than one game", function()
+    local promoted, count = gotx.promote(TSV_WITH_NOMINEES, gotx.announcedTitles(POSTS))
+    assert.equal(2, count)
+    local titles = {}
+    for i, winner in ipairs(gotx.current(gotx.parse(promoted), "2026-12-02")) do titles[i] = winner.title end
+    assert.same({ "Secret of Mana", "Wario Land II" }, titles)
+    assert.is_false(gotx.unannounced(promoted, "2026-12-02"))
+  end)
 end)

@@ -4,6 +4,8 @@
 -- winners come from the GotX Randomizer's database (see assets/gotx/winners.sql), as tab-separated
 -- lines; they're matched to the library by ScreenScraper id, or by title for the few without one.
 local arcade = require("core.arcade")
+local entities = require("core.entities")
+local json = require("lib.json")
 local roms = require("core.roms")
 
 local gotx = {}
@@ -41,19 +43,24 @@ local function systems(field)
 end
 
 local FIELDS = { "kind", "date", "theme", "usa", "eu", "japan", "world", "other", "system", "year", "screenscraper",
-  "genre", "hours" }
+  "genre", "hours", "nominee" }
+
+local function readLine(line)
+  local fields, i = {}, 0
+  for value in (line .. "\t"):gmatch("([^\t]*)\t") do
+    i = i + 1
+    fields[FIELDS[i] or i] = value
+  end
+  return fields
+end
 
 -- The winners in a winners.tsv, oldest first: { kind, date ("YYYY-MM-DD"), theme, title, titles,
--- systems, year, screenscraperId, genre, hours }. Lines of unknown kinds are skipped.
+-- systems, year, screenscraperId, genre, hours }. Lines of unknown kinds and nominees are skipped.
 function gotx.parse(text)
   local winners = {}
   for line in (text or ""):gmatch("[^\n]+") do
-    local row, i = {}, 0
-    for value in (line .. "\t"):gmatch("([^\t]*)\t") do
-      i = i + 1
-      row[FIELDS[i] or i] = value
-    end
-    if KINDS[row.kind] and (row.date or ""):match("^%d%d%d%d%-%d%d%-%d%d") then
+    local row = readLine(line)
+    if KINDS[row.kind] and row.nominee ~= "nominee" and (row.date or ""):match("^%d%d%d%d%-%d%d%-%d%d") then
       local titles = {}
       for _, field in ipairs({ "usa", "world", "eu", "other", "japan" }) do
         if row[field] and row[field] ~= "" then table.insert(titles, row[field]) end
@@ -117,17 +124,106 @@ local function quarter(date)
   return ("%s-Q%d"):format(year, math.floor((tonumber(month) - 1) / 3) + 1)
 end
 
--- Whether new picks are due on `today` that `winners` doesn't have yet: a RetroBits a week after
--- the latest one's Saturday, Games of the Month in a month after the latest one's, or a Game of the
--- Quarter in a later quarter. Dates are the picks' own weeks and months, not when they were added.
-function gotx.due(winners, today)
+-- The kinds of picks due on `today` that `winners` doesn't have yet, as a set: a RetroBits a week
+-- after the latest one's Saturday, Games of the Month in a month after the latest one's, or a Game
+-- of the Quarter in a later quarter. Dates are the picks' own weeks and months, not when they were
+-- added.
+local function dueKinds(winners, today)
   local latest = {}
   for _, winner in ipairs(winners) do
     if winner.date > (latest[winner.kind] or "") then latest[winner.kind] = winner.date end
   end
-  if not latest.retro or addDays(latest.retro, 7) <= today then return true end
-  if not latest.gotm or latest.gotm:sub(1, 7) < today:sub(1, 7) then return true end
-  return latest.rpg ~= nil and quarter(latest.rpg) < quarter(today)
+  return {
+    retro = not latest.retro or addDays(latest.retro, 7) <= today,
+    gotm = not latest.gotm or latest.gotm:sub(1, 7) < today:sub(1, 7),
+    rpg = latest.rpg ~= nil and quarter(latest.rpg) < quarter(today),
+  }
+end
+
+function gotx.due(winners, today)
+  local kinds = dueKinds(winners, today)
+  return kinds.retro or kinds.gotm or kinds.rpg
+end
+
+-- Whether to download the winners at `now` (epoch), the last download having been at `last` (epoch,
+-- or nil): when a pick is due, every RETRY_HOURS while Games of the Month or a Game of the Quarter
+-- are, since they can turn up any time (in the database, or announced, see gotx.promote); only a
+-- RetroBits being due waits for the next day, as it only comes with the database's irregular dumps.
+gotx.RETRY_HOURS = 6
+function gotx.shouldFetch(winners, now, last)
+  local kinds = dueKinds(winners, os.date("%Y-%m-%d", now))
+  if not (kinds.retro or kinds.gotm or kinds.rpg) then return false end
+  if not last then return true end
+  if kinds.gotm or kinds.rpg then return now - last >= gotx.RETRY_HOURS * 3600 end
+  return os.date("%Y-%m-%d", last) ~= os.date("%Y-%m-%d", now)
+end
+
+-- The database is updated by hand, often days after the Games of the Month are announced on
+-- retrohandhelds.gg, but it has the month's nominees by then. Its Game of the Month posts (WordPress
+-- category 17) name each winner in a heading, "Game of the Month (Pre-1996) – Secret of Mana", so
+-- the nominees they name are this month's winners.
+gotx.ANNOUNCEMENTS_URL = "https://retrohandhelds.gg/wp-json/wp/v2/posts?categories=17&after=%sT00:00:00&per_page=5&_fields=content"
+
+-- Whether a winners.tsv lacks the Games of the Month of `today`'s month while it has their
+-- nominees, so the announcement is worth fetching.
+function gotx.unannounced(text, today)
+  local month = today:sub(1, 7)
+  for _, winner in ipairs(gotx.parse(text)) do
+    if winner.kind == "gotm" and winner.date:sub(1, 7) == month then return false end
+  end
+  for line in (text or ""):gmatch("[^\n]+") do
+    local row = readLine(line)
+    if row.kind == "gotm" and row.nominee == "nominee" and (row.date or ""):sub(1, 7) == month then return true end
+  end
+  return false
+end
+
+-- The Games of the Month the posts (an API response, as JSON) name in their headings.
+function gotx.announcedTitles(body)
+  local ok, posts = pcall(json.decode, body or "")
+  local titles = {}
+  if not ok or type(posts) ~= "table" then return titles end
+  for _, post in ipairs(posts) do
+    local html = type(post.content) == "table" and post.content.rendered or ""
+    for heading in html:gmatch("<[hH]%d[^>]*>(.-)</[hH]%d>") do
+      local text = entities.decode(heading:gsub("<[^>]*>", ""))
+      local rest = text:match("^%s*Game of the Month%s*%b()(.*)$")
+      -- After an en or em dash, a hyphen or a colon.
+      local title = rest and rest:gsub("^%s*\226\128[\147\148]", ""):gsub("^%s*[-:]", ""):match("^%s*(.-)%s*$")
+      if title and title ~= "" then table.insert(titles, title) end
+    end
+  end
+  return titles
+end
+
+-- `text` (a winners.tsv) with the nominees named by `titles` made winners, and how many were. A
+-- title matches a nominee by any of its titles, ignoring case and punctuation; one matching no
+-- nominee, or nominees of different games, is left out.
+function gotx.promote(text, titles)
+  local lines = {}
+  for line in (text or ""):gmatch("[^\n]+") do table.insert(lines, line) end
+  local promoted = 0
+  for _, title in ipairs(titles) do
+    local wanted, found, game = normalize(title), nil, nil
+    for i, line in ipairs(lines) do
+      local row = readLine(line)
+      if row.nominee == "nominee" then
+        for _, field in ipairs({ "usa", "world", "eu", "other", "japan" }) do
+          if row[field] ~= "" and normalize(row[field]) == wanted then
+            local key = table.concat({ row.usa, row.eu, row.japan, row.world, row.other, row.system, row.screenscraper }, "\t")
+            if game and game ~= key then found = false end
+            if found == nil then found, game = i, key end
+            break
+          end
+        end
+      end
+    end
+    if found then
+      lines[found] = lines[found]:gsub("\tnominee$", "\t")
+      promoted = promoted + 1
+    end
+  end
+  return table.concat(lines, "\n") .. "\n", promoted
 end
 
 -- "Game of the Month, November 2026", "RetroBits, the week of 31 October 2026",
