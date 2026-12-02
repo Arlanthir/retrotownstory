@@ -80,22 +80,54 @@ function achievements.list(progress)
   return totals
 end
 
--- Notes whether the game in a progress response has its whole set unlocked (a set that grows can
--- make it incomplete again); returns true when that changed.
-function achievements.noteCompletion(state, progress)
-  local totals, id = achievements.list(progress), progress.ID and tostring(progress.ID)
-  if not id then return false end
-  local complete = #totals.list > 0 and totals.unlocked == #totals.list or nil
-  if state.completedAchievements[id] == complete then return false end
-  state.completedAchievements[id] = complete
+-- Notes game `id`'s award (RetroAchievements' "HighestAwardKind": "beaten-softcore",
+-- "beaten-hardcore", "completed" or "mastered", or nil for none) and whether its whole set is
+-- unlocked; returns true when that changed what its trophy shows.
+local function note(state, id, award, complete)
+  local beaten = type(award) == "string" and award:match("^beaten") and true or nil
+  complete = (complete or award == "completed" or award == "mastered") or nil
+  if state.completedAchievements[id] == complete and state.beatenAchievements[id] == beaten then return false end
+  state.completedAchievements[id], state.beatenAchievements[id] = complete, beaten
   return true
 end
 
--- The trophy a game shows in lists and details: "gold" once its set is complete, true while it has
--- achievements, nil without any known.
+-- Notes the award of the game in a progress response (fetched with its award), and whether its whole
+-- set is unlocked (a set that grows can make it incomplete again); returns true when that changed.
+function achievements.noteCompletion(state, progress)
+  local totals, id = achievements.list(progress), progress.ID and tostring(progress.ID)
+  if not id then return false end
+  return note(state, id, progress.HighestAwardKind, #totals.list > 0 and totals.unlocked == #totals.list)
+end
+
+-- The awards in an API_GetUserCompletionProgress response, { total, awards = { [game id] = award or
+-- false } } (see note), or nil when it isn't one. Runs on the HTTP thread, so it must never raise.
+function achievements.decodeAwards(body)
+  local ok, page = pcall(json.decode, body or "")
+  if not ok or type(page) ~= "table" or type(page.Results) ~= "table" then return nil end
+  local awards = {}
+  for _, game in ipairs(page.Results) do
+    local id = tonumber(game.GameID)
+    if id then awards[tostring(id)] = type(game.HighestAwardKind) == "string" and game.HighestAwardKind or false end
+  end
+  return { total = tonumber(page.Total) or 0, awards = awards }
+end
+
+-- Notes `awards` (see decodeAwards); returns true when a trophy changed.
+function achievements.noteAwards(state, awards)
+  local changed = false
+  for id, award in pairs(awards) do
+    if note(state, id, award or nil, false) then changed = true end
+  end
+  return changed
+end
+
+-- The trophy a game shows in lists and details: "gold" once it's mastered (or its whole set is
+-- unlocked), "beaten" once RetroAchievements says it's beaten, "set" while it has achievements, and
+-- nil without any known.
 function achievements.trophy(state, game)
   if not game.cheevosId then return nil end
-  return state.completedAchievements[tostring(game.cheevosId)] and "gold" or true
+  local id = tostring(game.cheevosId)
+  return state.completedAchievements[id] and "gold" or state.beatenAchievements[id] and "beaten" or "set"
 end
 
 -- Games scraped with RetroAchievements' ROM hash but no game id get the id from RetroAchievements'

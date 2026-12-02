@@ -9,7 +9,6 @@ local stores = require("core.stores")
 local townsfolk = require("core.townsfolk")
 local ui = require("ui")
 local Confirm = require("scenes.confirm")
-local favorites = require("services.favorites")
 local GameDetail = require("scenes.gamedetail")
 
 -- A shop sells one list of items; `stock(app)` returns { title, subtitle?, items, footnote?,
@@ -99,7 +98,7 @@ end
 -- Genre stores mix consoles, so their rows say which console each game is for.
 function Shop:itemLabel(item)
   local console = self.section.showConsole and consoles.get(item.system)
-  return console and ("[%s] %s"):format(console.short, item.name) or item.name
+  return console and ("[%s] %s"):format(console.tag, item.name) or item.name
 end
 
 -- Returns a message when the purchase can't start; `onBought` runs after a confirmed purchase.
@@ -171,8 +170,8 @@ function Shop:action(name)
     self.cursor = self.cursor % #items + 1
   elseif name == "a" and selected and not self.section.consoles then
     self:showDetails(selected)
-  elseif name == "x" and selected and not self.section.consoles then
-    favorites.toggle(self.app.backend, selected)
+  elseif (name == "l" or name == "r") and self.rows then
+    self.cursor, self.scroll = ui.page(self.cursor, self.scroll, #items, self.rows, name == "r" and 1 or -1)
   elseif (name == "a" or name == "y") and selected then
     self.notice = self:buy(selected)
   elseif name == "b" then
@@ -209,8 +208,12 @@ function Shop:draw()
     love.graphics.printf(empty,
       ui.MARGIN, listTop + 20, listWidth, "center")
   else
+    self.rows = ui.listRows(listHeight)
     self.scroll = ui.list(section.items, self.cursor, self.scroll, ui.MARGIN, listTop, listWidth, listHeight,
-      function(item) return self:itemLabel(item), ("%d c"):format(self:price(item)), achievements.trophy(self.app.state, item), item.favorite end)
+      function(item)
+        return self:itemLabel(item), ("%d c"):format(self:price(item)), achievements.trophy(self.app.state, item),
+          item.favorite, item.mark == "archived"
+      end)
   end
   if section.footnote then
     local rowHeight = ui.LIST_ROW
@@ -238,9 +241,7 @@ function Shop:draw()
     love.graphics.printf(self.notice, ui.MARGIN, ui.HEIGHT - ui.FOOTER_HEIGHT - 32, ui.WIDTH - ui.MARGIN * 2, "center")
   end
   ui.footer(self.section.consoles and "A: buy   B: leave"
-    or ("A: details   %sY: %s   B: leave"):format(
-      self.section.items[self.cursor] and favorites.hint(self.section.items[self.cursor]) or "",
-      self.section.selling and "sell" or "buy"))
+    or ("A: details   Y: %s   B: leave"):format(self.section.selling and "sell" or "buy"))
 end
 
 return Shop

@@ -47,11 +47,6 @@ function favorites.apply(games)
   save()
 end
 
--- The hint for X on a game: marking it, or unmarking it.
-function favorites.hint(game)
-  return game.favorite and "X: unfavorite   " or "X: favorite   "
-end
-
 -- Marks `game` as a favorite, or unmarks it; returns whether it's one now.
 function favorites.toggle(backend, game)
   local on = not game.favorite

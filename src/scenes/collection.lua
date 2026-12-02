@@ -5,28 +5,53 @@ local achievements = require("core.achievements")
 local arcade = require("core.arcade")
 local catalog = require("core.catalog")
 local scenes = require("core.scenes")
+local townsfolk = require("core.townsfolk")
 local ui = require("ui")
 local Achievements = require("scenes.achievements")
 local GameDetail = require("scenes.gamedetail")
-local favorites = require("services.favorites")
+local Menu = require("scenes.menu")
+local marks = require("services.marks")
 
 local Collection = {}
 Collection.__index = Collection
 
 -- `shelf(app)` returns { title, tabWord, tabs = { { name, games, total } }, owned, total } (see the
--- two below); tabs only list systems with owned games.
+-- two below); tabs only list systems with owned games. Left/Right change tabs, and L/R page through
+-- a tab's games.
 function Collection.new(app, shelf)
   return setmetatable({ app = app, shelf = shelf or Collection.consoles, tab = 1, cursor = 1, scroll = 0 }, Collection)
 end
 
+-- How many games the Last played tab shows.
+Collection.LAST_PLAYED = 20
+
 function Collection.consoles(app)
   local built = app.catalog
   local tabs = {}
-  -- The player's favorites they can play come first (EmulationStation's, see services/favorites),
-  -- then the GotX picks on loan, on any console.
-  local favoriteGames = {}
+  -- First the games the player can play, across consoles: the last played (leaving out archived
+  -- ones), the ones marked Up next (see services/marks), their favorites (EmulationStation's, see
+  -- services/favorites), and the GotX picks on loan.
+  local playable = {}
   for _, game in ipairs(catalog.allGames(app.backend, app.settings)) do
-    if game.favorite and app:canPlay(game) then table.insert(favoriteGames, game) end
+    if app:canPlay(game) then table.insert(playable, game) end
+  end
+  local recent, playedAt = {}, {}
+  for _, game in ipairs(playable) do
+    playedAt[game] = townsfolk.lastPlayed(app.state, game)
+    if game.mark ~= "archived" and playedAt[game] > 0 then table.insert(recent, game) end
+  end
+  table.sort(recent, function(a, b) return playedAt[a] > playedAt[b] end)
+  for i = Collection.LAST_PLAYED + 1, #recent do recent[i] = nil end
+  if #recent > 0 then
+    table.insert(tabs, { name = "Last played", games = recent, total = #recent, note = "The games you played last" })
+  end
+  local upNext = marks.upNext(playable)
+  if #upNext > 0 then
+    table.insert(tabs, { name = "Up next", games = upNext, total = #upNext, note = "The games you mean to play next" })
+  end
+  local favoriteGames = {}
+  for _, game in ipairs(playable) do
+    if game.favorite then table.insert(favoriteGames, game) end
   end
   if #favoriteGames > 0 then
     table.sort(favoriteGames, catalog.byName)
@@ -83,6 +108,17 @@ function Collection:games()
   return tab and tab.games or {}
 end
 
+-- Builds the tabs again (after a game's marks changed), the player staying on the tab they're on.
+-- A tab can come (with its first game) and go (with its last).
+function Collection:reshelve()
+  local tabName = self.shelved.tabs[self.tab] and self.shelved.tabs[self.tab].name
+  self:enter()
+  for i, tab in ipairs(self.shelved.tabs) do
+    if tab.name == tabName then self.tab = i end
+  end
+  self.cursor = math.max(1, math.min(self.cursor, #self:games()))
+end
+
 function Collection:changeTab(delta)
   local count = #self.shelved.tabs
   if count == 0 then return end
@@ -92,10 +128,12 @@ end
 
 function Collection:action(name)
   local games = self:games()
-  if name == "left" or name == "l" then
+  if name == "left" then
     self:changeTab(-1)
-  elseif name == "right" or name == "r" then
+  elseif name == "right" then
     self:changeTab(1)
+  elseif (name == "l" or name == "r") and self.rows then
+    self.cursor, self.scroll = ui.page(self.cursor, self.scroll, #games, self.rows, name == "r" and 1 or -1)
   elseif name == "up" and #games > 0 then
     self.cursor = (self.cursor - 2) % #games + 1
   elseif name == "down" and #games > 0 then
@@ -103,15 +141,7 @@ function Collection:action(name)
   elseif name == "a" and games[self.cursor] then
     scenes.push(GameDetail.new(self.app, games[self.cursor]))
   elseif name == "x" and games[self.cursor] then
-    favorites.toggle(self.app.backend, games[self.cursor])
-    -- The Favorites tab follows at once (it comes with the first favorite and goes with the last),
-    -- while the player stays on the tab they're on.
-    local tabName = self.shelved.tabs[self.tab].name
-    self:enter()
-    for i, tab in ipairs(self.shelved.tabs) do
-      if tab.name == tabName then self.tab = i end
-    end
-    self.cursor = math.max(1, math.min(self.cursor, #self:games()))
+    scenes.push(Menu.mark(self.app, games[self.cursor], function() self:reshelve() end))
   elseif name == "y" and games[self.cursor] and games[self.cursor].cheevosId then
     scenes.push(Achievements.new(self.app, games[self.cursor]))
   elseif name == "b" then
@@ -143,8 +173,12 @@ function Collection:draw()
 
   local listTop = ui.HEADER_HEIGHT + 68
   local listWidth = 360
-  self.scroll = ui.list(games, self.cursor, self.scroll, ui.MARGIN, listTop, listWidth, ui.HEIGHT - listTop - 60,
-    function(game) return game.name, nil, achievements.trophy(self.app.state, game), game.favorite end)
+  local listHeight = ui.HEIGHT - listTop - 60
+  self.rows = ui.listRows(listHeight)
+  self.scroll = ui.list(games, self.cursor, self.scroll, ui.MARGIN, listTop, listWidth, listHeight,
+    function(game)
+      return game.name, nil, achievements.trophy(self.app.state, game), game.favorite, game.mark == "archived"
+    end)
 
   -- The first games of the neighbouring tabs are what L/R shows next.
   local neighbours = {}
@@ -162,8 +196,8 @@ function Collection:draw()
     ui.coverWithCaption(selected, coverX, listTop, ui.WIDTH - coverX - ui.MARGIN, 220)
   end
 
-  ui.footer(("L/R: %s   A: details   %s%sB: leave"):format(shelved.tabWord:lower(),
-    selected and favorites.hint(selected) or "", selected and selected.cheevosId and "Y: achievements   " or ""))
+  ui.footer(("Left/Right: %s   A: details   %s%sB: leave"):format(shelved.tabWord:lower(),
+    selected and "X: mark   " or "", selected and selected.cheevosId and "Y: achievements   " or ""))
 end
 
 return Collection

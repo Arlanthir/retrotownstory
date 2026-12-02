@@ -180,6 +180,29 @@ describe("achievements.list", function()
   end)
 end)
 
+describe("achievements awards", function()
+  local PAGE = '{"Count":3,"Total":1287,"Results":[{"GameID":11277,"HighestAwardKind":"beaten-softcore"},'
+    .. '{"GameID":"42","HighestAwardKind":"mastered"},{"GameID":7,"HighestAwardKind":null},{"Title":"no id"}]}'
+
+  it("reads every played game's award, a page at a time", function()
+    assert.same({ total = 1287, awards = { ["11277"] = "beaten-softcore", ["42"] = "mastered", ["7"] = false } },
+      achievements.decodeAwards(PAGE))
+    assert.is_nil(achievements.decodeAwards("<html>oops"))
+    assert.is_nil(achievements.decodeAwards('{"error":"bad key"}'))
+  end)
+
+  it("notes them for the trophies, and says whether one changed", function()
+    local state = save.defaults()
+    state.completedAchievements["7"] = true -- no award now: the set grew
+    local awards = achievements.decodeAwards(PAGE).awards
+    assert.is_true(achievements.noteAwards(state, awards))
+    assert.equal("beaten", achievements.trophy(state, { cheevosId = 11277 }))
+    assert.equal("gold", achievements.trophy(state, { cheevosId = 42 }))
+    assert.equal("set", achievements.trophy(state, { cheevosId = 7 }))
+    assert.is_false(achievements.noteAwards(state, awards))
+  end)
+end)
+
 describe("achievements.decodeProgress", function()
   it("decodes a progress response and rejects anything else", function()
     assert.same({ Achievements = {} }, achievements.decodeProgress('{"Achievements":{}}'))
@@ -207,7 +230,20 @@ describe("achievements.noteCompletion", function()
     local state = save.defaults()
     achievements.noteCompletion(state, progress("2026-11-01 10:00:00"))
     assert.is_true(achievements.noteCompletion(state, progress("2026-11-01 10:00:00", false)))
-    assert.is_true(achievements.trophy(state, { cheevosId = 42 }))
+    assert.equal("set", achievements.trophy(state, { cheevosId = 42 }))
+  end)
+
+  it("shows a beaten game's trophy, and gold once it's mastered", function()
+    local state = save.defaults()
+    local beaten = progress("2026-11-01 10:00:00", false)
+    beaten.HighestAwardKind = "beaten-hardcore"
+    assert.is_true(achievements.noteCompletion(state, beaten))
+    assert.equal("beaten", achievements.trophy(state, { cheevosId = 42 }))
+    local mastered = progress("2026-11-01 10:00:00", false) -- a set that grew keeps its award
+    mastered.HighestAwardKind = "mastered"
+    assert.is_true(achievements.noteCompletion(state, mastered))
+    assert.equal("gold", achievements.trophy(state, { cheevosId = 42 }))
+    assert.is_nil(achievements.trophy(state, {}))
   end)
 
   it("never makes an empty set gold", function()

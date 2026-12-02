@@ -72,6 +72,18 @@ local KNOWN = {
   switch = console("Nintendo Switch", "Switch", 2017, 8, nil, 150),
 }
 
+-- The few letters that tag a console's games in lists that mix consoles ("[PSX] Tomb Raider"): the
+-- usual abbreviations, where `short` is longer than that.
+local TAGS = {
+  channelf = "CHF", atari2600 = "2600", o2em = "O2", intellivision = "INTV", atari5200 = "5200", colecovision = "CV",
+  vectrex = "VEC", sg1000 = "SG", mastersystem = "SMS", fds = "FDS", atari7800 = "7800", pcengine = "PCE",
+  pcenginecd = "PCECD", megadrive = "MD", gb = "GB", lynx = "LYNX", supergrafx = "SGX", gamegear = "GG",
+  neogeo = "NEO", segacd = "SCD", neogeocd = "NGCD", jaguar = "JAG", psx = "PSX", saturn = "SAT", pcfx = "PCFX",
+  virtualboy = "VB", gbc = "GBC", ngpc = "NGPC", wswan = "WS", wswanc = "WSC", dreamcast = "DC", gamecube = "GC",
+  pokemini = "MINI", xbox360 = "X360", psvita = "VITA", wiiu = "WIIU", switch = "NSW",
+}
+for id, console in pairs(KNOWN) do console.tag = TAGS[id] or console.short end
+
 -- How many sold, in words: "61.9 million" or "250 thousand".
 function consoles.soldText(console)
   return console.sold >= 1 and ("%g million"):format(console.sold)

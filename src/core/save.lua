@@ -16,7 +16,9 @@ function save.defaults()
     offers = {},
     seenAchievements = {}, -- achievement id -> "softcore" or "hardcore" once paid
     achievementCoins = {}, -- RetroAchievements game id -> coins paid for its achievements
-    completedAchievements = {}, -- RetroAchievements game id -> true once its whole set is unlocked (a gold trophy)
+    completedAchievements = {}, -- RetroAchievements game id -> true once mastered or its whole set is unlocked (a gold trophy)
+    beatenAchievements = {}, -- RetroAchievements game id -> true once RetroAchievements counts it beaten
+    awardsFetched = "", -- the day ("YYYY-MM-DD") every played game's award was last fetched
     achievementsSince = "", -- UTC time tracking started; earlier unlocks pay less
     pendingAchievementGames = {}, -- RetroAchievements game ids to check at the next sync
     pendingAchievementHashes = {}, -- ROM hashes of played games whose id is still being looked up

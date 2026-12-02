@@ -10,6 +10,7 @@ local gotx = require("core.gotx")
 local roms = require("core.roms")
 local esplay = require("services.esplay")
 local favorites = require("services.favorites")
+local marks = require("services.marks")
 local gotxsync = require("services.gotxsync")
 local http = require("services.http")
 local input = require("core.input")
@@ -150,6 +151,7 @@ local function prepare(newGame)
   end
   local games = catalog.allGames(app.backend)
   favorites.apply(games)
+  marks.apply(games)
   app.cheevos = app.listing.cheevos
   achievements.resolveIds(games, app.cheevos.ids, app.cheevos.games)
   -- New players get their first console from Professor Cork, in the museum.

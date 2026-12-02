@@ -605,6 +605,12 @@ function townsfolk.talk(villager, context)
   end
   local kind = villager.kind
   local game, text
+  -- Archived games (see services/marks) are the ones the player is done with: none to recommend.
+  local recommendable = {}
+  for _, ownedGame in ipairs(owned) do
+    if ownedGame.mark ~= "archived" then table.insert(recommendable, ownedGame) end
+  end
+  owned = recommendable
 
   if kind == "neverPlayed" then
     game = pick(townsfolk.neverPlayed(state, owned), random)

@@ -3,7 +3,7 @@ local consoles = require("core.consoles")
 local scenes = require("core.scenes")
 local ui = require("ui")
 local Achievements = require("scenes.achievements")
-local favorites = require("services.favorites")
+local Menu = require("scenes.menu")
 
 local GameDetail = {}
 GameDetail.__index = GameDetail
@@ -23,8 +23,8 @@ function GameDetail:action(name)
     self.notice = self.primary.run(self)
   elseif name == "b" then
     scenes.pop()
-  elseif name == "x" then
-    favorites.toggle(self.app.backend, self.game)
+  elseif name == "x" and self.app:canPlay(self.game) then
+    scenes.push(Menu.mark(self.app, self.game))
   elseif name == "y" and self.game.cheevosId then
     scenes.push(Achievements.new(self.app, self.game))
   elseif name == "up" or name == "down" then
@@ -42,8 +42,8 @@ local TROPHY_HEIGHT = 11
 local BEFORE_WIDTH = 18 -- a leading icon (12px) and the gap after it
 
 -- A pixel lower than centred on the capitals (it can't be exact at 11px): it reads better there.
-local function drawTrophy(x, y, gold)
-  ui.trophy(x, y + ui.iconOffset(TROPHY_HEIGHT) + 1, gold)
+local function drawTrophy(x, y, kind)
+  ui.trophy(x, y + ui.iconOffset(TROPHY_HEIGHT) + 1, kind)
 end
 
 -- The achievements row: whether the game has any (with the trophy before it), and once it's owned,
@@ -51,7 +51,7 @@ end
 function GameDetail:achievementsRow()
   local game = self.game
   local kind = achievements.trophy(self.app.state, game)
-  local function trophy(x, y) drawTrophy(x, y, kind == "gold") end
+  local function trophy(x, y) drawTrophy(x, y, kind) end
   if not kind then
     return { "Achievements: none known" }
   elseif not self.app:canPlay(game) then
@@ -116,7 +116,7 @@ function GameDetail:draw()
   end
   ui.footer(("%s%s%sB: back"):format(self.primary and ("A: %s   "):format(self.primary.hint) or "",
     self.descMaxScroll > 0 and "Up/Down: scroll   " or "",
-    favorites.hint(self.game) .. (self.game.cheevosId and "Y: achievements   " or "")))
+    (self.app:canPlay(self.game) and "X: mark   " or "") .. (self.game.cheevosId and "Y: achievements   " or "")))
 end
 
 -- The description, wrapped to `width` and scrolled with up/down when it's taller than `height`.

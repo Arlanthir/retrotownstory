@@ -165,10 +165,12 @@ function ui.header(title, wallet, favorite)
   if favorite then ui.star(20 + ui.fonts.title:getWidth(shown) + 10, 10) end
 end
 
--- Button names in hints map to their icons; "L/R" shows both shoulder buttons.
+-- Button names in hints map to their icons; "L/R" shows both shoulder buttons, and "Left/Right" both
+-- sides of the d-pad.
 local BUTTON_ICONS = {
   A = { "ButtonA" }, B = { "ButtonB" }, X = { "ButtonX" }, Y = { "ButtonY" },
-  ["L/R"] = { "ButtonLB", "ButtonRB" }, Up = { "DPadUp" }, ["Up/Down"] = { "DPadUp" }, Start = { "Start" }, Select = { "Select" },
+  ["L/R"] = { "ButtonLB", "ButtonRB" }, ["Left/Right"] = { "DPadLeft", "DPadRight" }, Up = { "DPadUp" },
+  ["Up/Down"] = { "DPadUp" }, Start = { "Start" }, Select = { "Select" },
 }
 
 -- Hints look like "A: buy   B: leave": entries separated by 2+ spaces, each "<button>: <label>".
@@ -300,15 +302,53 @@ function ui.battery(x, y, percent, charging)
   end
 end
 
--- The achievements trophy; `gold` for a game whose whole set is unlocked.
-function ui.trophy(x, y, gold)
-  ui.setColor(gold and "stars" or "trophy")
-  love.graphics.rectangle("fill", x + 2, y, 8, 5, 2)
-  love.graphics.rectangle("fill", x + 3, y + 4, 6, 2)
-  love.graphics.rectangle("fill", x, y + 1, 2, 3)
-  love.graphics.rectangle("fill", x + 10, y + 1, 2, 3)
-  love.graphics.rectangle("fill", x + 5, y + 6, 2, 3)
-  love.graphics.rectangle("fill", x + 3, y + 9, 6, 2)
+-- The trophy, 12x11: a cup with its handles, a stem and a base.
+local TROPHY = {
+  "...XXXXXX...",
+  "XXXXXXXXXXXX",
+  "XXXXXXXXXXXX",
+  "XXXXXXXXXXXX",
+  "...XXXXXX...",
+  "...XXXXXX...",
+  ".....XX.....",
+  ".....XX.....",
+  ".....XX.....",
+  "...XXXXXX...",
+  "...XXXXXX...",
+}
+-- The pixels of the trophy filled, and of its outline (those next to the outside), as rows of runs:
+-- { y, x, width }.
+local trophyRuns = {}
+do
+  local function on(px, py)
+    local row = TROPHY[py + 1]
+    return row ~= nil and px >= 0 and row:sub(px + 1, px + 1) == "X"
+  end
+  for _, kind in ipairs({ "filled", "outline" }) do
+    local runs = {}
+    for py = 0, #TROPHY - 1 do
+      local start
+      for px = 0, #TROPHY[1] do
+        local drawn = on(px, py) and (kind == "filled"
+          or not (on(px - 1, py) and on(px + 1, py) and on(px, py - 1) and on(px, py + 1)))
+        if drawn and not start then start = px end
+        if not drawn and start then
+          table.insert(runs, { py, start, px - start })
+          start = nil
+        end
+      end
+    end
+    trophyRuns[kind] = runs
+  end
+end
+
+-- The achievements trophy, by `kind` (see achievements.trophy): an outline for a game with a set,
+-- filled once it's beaten, gold once it's mastered.
+function ui.trophy(x, y, kind)
+  ui.setColor(kind == "gold" and "stars" or "trophy")
+  for _, run in ipairs(trophyRuns[kind == "set" and "outline" or "filled"]) do
+    love.graphics.rectangle("fill", x + run[2], y + run[1], run[3], 1)
+  end
 end
 
 local STAR_SIZE, STAR_SPACING = 12, 14
@@ -356,7 +396,8 @@ function ui.stars(x, y, rating)
 end
 
 -- Draws a scrolling list; `label(item)` returns the text, an optional right-aligned value,
--- whether to mark the row with a trophy ("gold" for a gold one), and whether with a favorite's star.
+-- the row's trophy (see ui.trophy), whether to mark it with a favorite's star, and whether to dim it
+-- (an archived game, see services/marks).
 -- Returns the scroll offset that keeps the cursor visible.
 function ui.list(items, cursor, scroll, x, y, width, height, label)
   local rowHeight = ui.LIST_ROW
@@ -375,14 +416,18 @@ function ui.list(items, cursor, scroll, x, y, width, height, label)
       local centerY = rowY + rowHeight / 2
       love.graphics.polygon("fill", x + 6, centerY - 6, x + 6, centerY + 6, x + 13, centerY)
     end
-    local text, value, trophy, favorite = label(items[index])
+    local text, value, trophy, favorite, dimmed = label(items[index])
     local valueWidth = value and f:getWidth(value) + 12 or 0
     -- The star keeps its own column left of the trophy's, so stars line up down the list.
     local iconsWidth = favorite and 36 or trophy and 18 or 0
-    ui.setColor("text")
+    if dimmed then
+      ui.setColor("muted", 0.7)
+    else
+      ui.setColor("text")
+    end
     love.graphics.print(ui.truncate(f, text, width - 28 - valueWidth - iconsWidth), x + 20, textY)
     local trophyX = x + width - 8 - valueWidth - 14
-    if trophy then ui.trophy(trophyX, textY + ui.iconOffset(11), trophy == "gold") end
+    if trophy then ui.trophy(trophyX, textY + ui.iconOffset(11), trophy) end
     if favorite then ui.star(trophyX - 18, textY) end
     if value then
       ui.setColor("coin")
@@ -390,6 +435,20 @@ function ui.list(items, cursor, scroll, x, y, width, height, label)
     end
   end
   return scroll
+end
+
+-- How many rows a ui.list `height` tall shows.
+function ui.listRows(height)
+  return math.floor(height / ui.LIST_ROW)
+end
+
+-- A list's `cursor` and `scroll` a page of `rows` further (`delta` 1) or back (-1), the cursor keeping
+-- its place on the screen; at either end, the cursor goes to the first or last of the `count` rows.
+function ui.page(cursor, scroll, count, rows, delta)
+  if count == 0 then return cursor, scroll end
+  local paged = math.max(0, math.min(math.max(0, count - rows), scroll + delta * rows))
+  if paged == scroll then return delta > 0 and count or 1, scroll end
+  return math.max(1, math.min(count, cursor + paged - scroll)), paged
 end
 
 function ui.drawCover(path, x, y, width, height)

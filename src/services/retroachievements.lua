@@ -9,7 +9,11 @@ local retroachievements = {}
 
 -- Lives next to retrotownstory.love so players can edit it on the SD card.
 retroachievements.CONFIG = "retroachievements.txt"
-retroachievements.PROGRESS_URL = "https://retroachievements.org/API/API_GetGameInfoAndUserProgress.php?g=%d&u=%s&y=%s"
+-- With the game's award (a=1), for its trophy.
+retroachievements.PROGRESS_URL = "https://retroachievements.org/API/API_GetGameInfoAndUserProgress.php?g=%d&u=%s&y=%s&a=1"
+-- Every game the player has played, with its award, a page (of up to 500) at a time.
+retroachievements.AWARDS_URL = "https://retroachievements.org/API/API_GetUserCompletionProgress.php?u=%s&y=%s&c=500&o=%d"
+retroachievements.AWARDS_PAGE = 500
 -- A console's games that have achievements, with their ROM hashes.
 retroachievements.GAME_LIST_URL = "https://retroachievements.org/API/API_GetGameList.php?i=%d&h=1&f=1&y=%s"
 -- The player's recently played games, to learn the ids of games with no hash (see achievements.matchPlays).
@@ -115,6 +119,30 @@ function retroachievements.credit(app, gameId, progress)
   return coins
 end
 
+-- Once a day, notes the award of every game the player has played (beaten or mastered, here or
+-- anywhere else), for their trophies; the games played here are noted as they're checked.
+local function fetchAwards(app, user)
+  local state, today = app.state, os.date("%Y-%m-%d")
+  if state.awardsFetched == today then return end
+  local awards = {}
+  local function page(offset)
+    http.get(retroachievements.AWARDS_URL:format(urlEncode(user.username), urlEncode(user.apikey), offset), function(result)
+      if not result then
+        log("retroachievements: couldn't get the games' awards, will retry next launch")
+        return
+      end
+      for id, award in pairs(result.awards) do awards[id] = award end
+      if offset + retroachievements.AWARDS_PAGE < result.total then return page(offset + retroachievements.AWARDS_PAGE) end
+      -- Trophies read the state as they're drawn, so they show the new awards at once.
+      achievements.noteAwards(state, awards)
+      state.awardsFetched = today
+      app:persist()
+      log("retroachievements: noted the awards of %d games", result.total)
+    end, "core.achievements:decodeAwards")
+  end
+  page(0)
+end
+
 -- Fetches every pending game in the background; games that fail (e.g. offline) stay pending.
 -- First, owned consoles with games that have a ROM hash but no id get their game lists (see
 -- core/achievements), which can turn pending hashes into games to check.
@@ -162,6 +190,7 @@ function retroachievements.sync(app, firstSession)
   for _ in pairs(state.pendingAchievementGames) do count = count + 1 end
   log("retroachievements: checking %d games as %s, counting unlocks since %s", count, user.username, state.achievementsSince)
   for gameId in pairs(state.pendingAchievementGames) do check(gameId) end
+  fetchAwards(app, user)
 
   local games = catalog.allGames(app.backend)
   if next(state.pendingAchievementPlays) then

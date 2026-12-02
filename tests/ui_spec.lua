@@ -35,3 +35,17 @@ describe("ui.truncate", function()
     end
   end)
 end)
+
+describe("ui.page", function()
+  it("moves a page at a time, the cursor keeping its place on the screen", function()
+    assert.same({ 13, 10 }, { ui.page(3, 0, 50, 10, 1) })
+    assert.same({ 3, 0 }, { ui.page(13, 10, 50, 10, -1) })
+  end)
+
+  it("stops at the last page, and then goes to the ends", function()
+    assert.same({ 37, 40 }, { ui.page(32, 35, 50, 10, 1) })
+    assert.same({ 50, 40 }, { ui.page(45, 40, 50, 10, 1) })
+    assert.same({ 1, 0 }, { ui.page(4, 0, 50, 10, -1) })
+    assert.same({ 8, 0 }, { ui.page(5, 0, 8, 10, 1) })
+  end)
+end)

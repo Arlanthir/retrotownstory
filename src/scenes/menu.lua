@@ -1,9 +1,12 @@
 local scenes = require("core.scenes")
 local battery = require("services.battery")
+local favorites = require("services.favorites")
+local marks = require("services.marks")
 local ui = require("ui")
 local Confirm = require("scenes.confirm")
 
--- A small menu over whatever is below: the Start menu (Settings, Quit), and Settings itself.
+-- A small menu over whatever is below: the Start menu (Settings, Quit), Settings itself, and a game's
+-- marks (X).
 -- Items are { label, run(), value() (optional) }; an item with a value shows it on the right, and
 -- Left/Right change it as A does. `onClose` (optional) runs when the menu closes.
 local Menu = { drawBelow = true }
@@ -36,6 +39,22 @@ function Menu.settings(app)
       if (settings[setting.key] == true) ~= before[setting.key] then return app:applySettings() end
     end
   end)
+end
+
+-- What X opens on a game the player can play (only those get marks): whether it's a favorite, and
+-- whether it's Up next or archived (one or the other; see services/marks). `onClose` (optional) runs
+-- when it closes, for lists to catch up.
+function Menu.mark(app, game, onClose)
+  local function yes(on) return on and "Yes" or "No" end
+  local items = {
+    { label = "Favorite", value = function() return yes(game.favorite) end,
+      run = function() favorites.toggle(app.backend, game) end },
+  }
+  for _, mark in ipairs({ { "next", "Up next" }, { "archived", "Archived" } }) do
+    table.insert(items, { label = mark[2], value = function() return yes(game.mark == mark[1]) end,
+      run = function() marks.set(game, game.mark ~= mark[1] and mark[1] or nil) end })
+  end
+  return Menu.new(ui.truncate(ui.fonts.body, game.name, 300), items, 340, "A: change   B: back", onClose)
 end
 
 -- What Start opens, wherever the player walks, with the time and the battery under its options.
